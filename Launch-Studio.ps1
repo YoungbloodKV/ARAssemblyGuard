@@ -8,15 +8,12 @@ $launched = @()
 if (-not $FrontendOnly) {
     $python = Join-Path $studioRoot '.venv-app/Scripts/python.exe'
     if (-not (Test-Path -LiteralPath $python)) { throw 'Existing .venv-app Python environment was not found.' }
-    $listener = Get-NetTCPConnection -LocalPort 8000 -State Listen -ErrorAction SilentlyContinue
-    if ($listener) {
-        $health = Invoke-RestMethod 'http://127.0.0.1:8000/api/health'
-        if ($health.application -ne 'ARAssemblyGuard Studio') { throw 'Port 8000 belongs to another application. Stop it manually or use the documented direct commands with alternate ports.' }
-        Write-Output 'Backend already running.'
-    } else {
-        $process = Start-Process -FilePath $python -ArgumentList '-m','uvicorn','Backend.studio:app','--host','127.0.0.1','--port','8000' -WorkingDirectory $studioRoot -WindowStyle Hidden -RedirectStandardOutput (Join-Path $logFolder "backend_$stamp.out.log") -RedirectStandardError (Join-Path $logFolder "backend_$stamp.err.log") -PassThru
-        $launched += @{ role='backend'; pid=$process.Id }
-    }
+    Push-Location $studioRoot
+    try {
+        & $python -X utf8 -m Backend.launcher start --no-browser
+        if ($LASTEXITCODE -ne 0) { throw 'Backend launcher failed; inspect Saved/Studio/server.log.' }
+    } finally { Pop-Location }
+
 }
 if (-not $BackendOnly) {
     $listener = Get-NetTCPConnection -LocalPort 5173 -State Listen -ErrorAction SilentlyContinue

@@ -59,8 +59,8 @@
       "sha256": "116e72c7f3c841bad563b518e4ccdfcce4ae0e4e6521c10a818985f1f2888c40"
     },
     "Backend/launcher.py": {
-      "bytes": 3334,
-      "sha256": "04aa5b0ce694593834035ae5d5d3e7fcb80eeba4ecdd9ce0664884f7a945b762"
+      "bytes": 5509,
+      "sha256": "6eeed2a70e4e5d8672bbeea2afae845cc8598d648c69b8b485bebc263819cafd"
     },
     "Backend/model_evaluation.py": {
       "bytes": 12381,
@@ -2419,8 +2419,8 @@
       "sha256": "26a063d7d33431f042a9670f82e6c3a705889fe6571f74fbe4f1ef9f6b63eac8"
     },
     "Launch-Studio.ps1": {
-      "bytes": 2435,
-      "sha256": "0e4d9a68baa74a1c5c61d70dbd9347067ed7ef1fa904193d5e42074d381f30c2"
+      "bytes": 1856,
+      "sha256": "ee5931407956c3e68942291bdf2a3cb04660ce87abf0daa8f5ed111a2a68975e"
     },
     "Presentation/Final_04/01_registration/view_01.png": {
       "bytes": 2253786,
@@ -3787,8 +3787,16 @@
       "sha256": "ba5870e49953ff8e50ba3332d1cfcb64cadc5d86b27aee9db65d7665c978e32f"
     },
     "Documentation/LIVE_DEPLOYMENT_20261207.md": {
-      "bytes": 2835,
-      "sha256": "941aa47d0d7efe06f9ed98fd88fd6142bacde7b51340c014bb933eda23f372b0"
+      "bytes": 3794,
+      "sha256": "8107ececaf1b7969b842a4891ea4073a9e831f51edc9b565ef702b0de0287fed"
+    },
+    "Backend/test_launcher_environment.py": {
+      "bytes": 1750,
+      "sha256": "62f90e40417334317fa620acd866a20d4979250de2299078432d495c6dfc3d37"
+    },
+    "Reports/local_inference_fix_20261207.json": {
+      "bytes": 1378,
+      "sha256": "1aafc80d4dba3cf77e06885f0fff3826247d4319e6b638c4186114631c84f7d7"
     }
   },
   "deployment_hotfix": "2026-12-07; sealed revision 04 ZIPs unchanged"

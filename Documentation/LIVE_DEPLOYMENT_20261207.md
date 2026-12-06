@@ -17,3 +17,9 @@ Seventy-nine existing comparison attempts were imported without rerunning infere
 Runtime Caddy configuration omits the optional ACME email block and uses the free sslip.io hostname. Named Results/Reports volumes persist, Docker is enabled at boot, and both services use restart unless-stopped. The server path is ~/aag-release-04/ARAssemblyGuard. Use the existing Compose commands with --env-file .env.cloud -f compose.yaml -f compose.https.yaml. Never publish .env.cloud, delete production volumes, or reset the budget ledger.
 
 The owner records the walkthrough and submits the portal links. No additional rendering, VM creation or hosting purchase occurred.
+
+## Local launcher correction
+
+START.bat now loads the external file `%USERPROFILE%\ARAssemblyGuard.env.local` (or AAG_CREDENTIALS_FILE). Only OpenAI/Gemini key and model settings are accepted; file values take precedence, quoted values are supported, and no shell code is executed. A singular model in the file also supplies the corresponding model list. Changed configuration restarts only the launcher-owned PID/nonce-verified local server. Unowned processes are not stopped. The legacy PowerShell launcher uses the same implementation.
+
+Three loader tests passed. Both local models were selectable in the actual browser. Two additionally authorized localhost diagnostics completed with predictions, scoring and saved history. Combined estimates for all four cloud/local diagnostics were $0.00790875, below $0.10. Local diagnosis did not restart the cloud service or alter its separate judge allowance. See Reports/local_inference_fix_20261207.json.
