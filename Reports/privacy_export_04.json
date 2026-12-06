@@ -1,0 +1,869 @@
+{
+  "policy": "Only distribution copy changes; 128 questions/answers and ordered original image bytes equivalent. Source-provenance paths normalized, not scene measurements. Original source-file hashes in historical records remain provenance hashes, not hashes of sanitized copies.",
+  "files": [
+    {
+      "file": "Scripts/STAGE2_README.txt",
+      "original_sha256": "c0cae5ddd4d76e50d8db39e93067987b91d65f69f4536f2d9bc1cead543784b2",
+      "distribution_sha256": "f8d21b304972256981d2837892f7e7e04176f957c5ba4b44beec6048174473a8",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Scripts/STAGE3_README.txt",
+      "original_sha256": "fa78d0c388444502dd12130e10a8b5664c83391a5895de007787c5d396d36796",
+      "distribution_sha256": "07da155333a5788b668f22fff0f5045ce2dc0000d85dd36dd18e8b294a0c56bb",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Scripts/STAGE4_README.txt",
+      "original_sha256": "39ba9d6eafac9a501215920111cfbf061c3d55099eb28261b0b1c78d9eaa8afb",
+      "distribution_sha256": "87c9c4c5165baba5163c1870d40d4beecfd8e915ec9c307784afb8c0425b83bd",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Scripts/STAGE4_REVISION02_README.txt",
+      "original_sha256": "1b456aaca5c696a08ce1300a2c357de31cb6b4b758db10fadd342eab3d547bfb",
+      "distribution_sha256": "d6c1bfdedccc09ace751257d4f0ca0c5e13bb3c71095f8e80657df0e2cf34b18",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Scripts/STAGE4A_README.txt",
+      "original_sha256": "0fe96563e795310a1a2a5af9880b9bac134a1e34cc28a4b42fff4ad4f0329dc8",
+      "distribution_sha256": "ff2d4c69eb88741df31c4a8e3aef4375e43e306d996a8be329d53f3928ebca46",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Scripts/STAGE5A_README.txt",
+      "original_sha256": "6b843f158db3518c5dce57841e30750ec48807e8352641830a7feab07418ec55",
+      "distribution_sha256": "088a51aef02b2bf3e8236bac372d94b993695e63160f61b857ffee153b81e601",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_3871bfba722519f5cba0.json",
+      "original_sha256": "33bc260208f95fa25eb5c11b84023197647f0f02e15bd18b374bd8df884519d7",
+      "distribution_sha256": "b219fd272d23a2eda3ced6e33e439e3c7d9b9db853f1597f0a29cb5e73cb994a",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_40994e3458c35d27ba64.json",
+      "original_sha256": "5a3dd5a3b9c9c5dfbc3b5a395f7802608777f06e935a9dc4b6018988a0ea966a",
+      "distribution_sha256": "5d4faca94573b4df50bc051e107051d70dda6f55f664a7e80f03cf6923c336af",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_4440f6072c4f6c33e0d9.json",
+      "original_sha256": "9ff4cfcbfc9eec99486fceb70a835f232c1f1420324aef55332f7dcc505ea9f3",
+      "distribution_sha256": "099bcc527bc86a5c636f4fa9e6056c8579ecc4e8ddb42af35568ab70d434345f",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_8d41d21759072b429026.json",
+      "original_sha256": "b7c6666550c4127082c0d85aa0fe88e4859e10a9699704302a44ff5c2c2d7461",
+      "distribution_sha256": "2a49c66a29978e435489eafdf605d6d4b6c402869c81174f097a4d91ecf2d0b5",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_377e867e16bae38f36f6.json",
+      "original_sha256": "f2f2c759075e70c7ee9676ee6452cf48d6062a274e4f26be200d6e7ebfb248cd",
+      "distribution_sha256": "439918f7770864e2ed2823e258cfd83f93f6846f2bb41293ac5d2dab8f54dccd",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_f5a0c1db997f04e4a405.json",
+      "original_sha256": "fd4a4c2d10e4de68eab17f8783ce32896dacd09563b556c1b3607387f78bfa9d",
+      "distribution_sha256": "bd2821ce366ec7cee2fc29890af28a9f2cdd296ffc779f1a713c41b4d70abcb4",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_17c34f711e6f2cb121f7.json",
+      "original_sha256": "74997765f76fd9f002024830a8e11efa3d783251a38458afbf49adb06aa86c8e",
+      "distribution_sha256": "f70828187735eebefb709075f0a172cea70992b7b813b22aa99a6b08ed181583",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_55c737e1c2d85a85bbd9.json",
+      "original_sha256": "49d38e4d6753a795f6fe40f185f6299b9bf1d759a8276f30949651907f98ae14",
+      "distribution_sha256": "200e03db45a5d9dd279c12e1116e8b77e5c836652f7f489f1e3c832195f7a88b",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_51cf3e04867919b83417.json",
+      "original_sha256": "f585c5380ce18bbbde008e47b6ae1dbb7bc7db32a157fda7db8b5bab1d60b07c",
+      "distribution_sha256": "9979b7f4e6e022c14cdad7297844c0ca2c82f94d878e7b7af9e8ab08dc53c730",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_61b311add42eada2a2e5.json",
+      "original_sha256": "19b2f7c8057dbee824fc63e607f956c688a707c4ff68355e4d68b026f704b93a",
+      "distribution_sha256": "1e590d3b482eb504ddd68ee91fd80d6a26901e85e6b1087b87c66f39227edea5",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_4208d75fcb3bf0a4bbeb.json",
+      "original_sha256": "4bf6ab63eedee21e239fe4c6b19f5d7ac169ca57fe2ba9bbda5f85417d687145",
+      "distribution_sha256": "2ffdcc2ea246d3f108b39730667436363cd2948bc207c941141763ee7a7bd4ef",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_a432a7c2654620680d5b.json",
+      "original_sha256": "9cdf494a16c1374b168d3cbd403e587134ab107e0b75cab78bf63406759a2b7d",
+      "distribution_sha256": "94c3d06f707456c141167ea661e55e3b22367ba50410f62cd85dd76574bf22ca",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_f3ca2a53a0888d6cf4bd.json",
+      "original_sha256": "b44ba51d5f414007cbbf5df73cccfd0e896b91d6d454920641de2a5bde09089b",
+      "distribution_sha256": "199ed953db20ead9ae5c3210a432f5a8f25d5a9370d58cd3b212a547e7888397",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_5f6e35ba1c01c90f748c.json",
+      "original_sha256": "6f5ed523a5376ad2606e1260f44fa0d1399298c35c9c81c8ef54125a509d3141",
+      "distribution_sha256": "cd2e3404e28d4cf548129647a0b852246342aee9ced9c7b3033acf31c7850962",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_c3729a69252c1719be83.json",
+      "original_sha256": "f5b39c098833789a25a4a332e75021ac3a1432c0e9add8a35202f66493b7773b",
+      "distribution_sha256": "51fa70cac0be5fce5f5bb3862cbc28ebd7d1d3275ae2b59effd00c19222e6a18",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_4e75b1ba7fa1957bda4a.json",
+      "original_sha256": "b86fab43099429ddea4e1696de624599a663074560b42f6fdbb1f2f28734100f",
+      "distribution_sha256": "729c41a284f1e9d0bad29033d132041d129f1158cdf5ae19a9ce3f2f2905893e",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_07cc30fe59451cec20c6.json",
+      "original_sha256": "6f89a16403891e30864f642f4e2476b3a411a4776405819c9f49bb8bf01714e1",
+      "distribution_sha256": "3ae7908324950b4815c6b9a2df7c08ba7fd156ecfeec1968e6c4cba1d215bfb7",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_da7715d948cb8040c7e0.json",
+      "original_sha256": "cf05f98abec65468d57e8f117defa10b865a952f158fc5763d12c372fef37414",
+      "distribution_sha256": "7be4bd5ea68f3ec0cc1aec53368e46fbbe9ba02d9c726e3dba657c5fa055a434",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_72ca72f69441f8661811.json",
+      "original_sha256": "449073d3b5814be3e4bbd232ee89368ce0061a8eeaf75e01659430d8174281f0",
+      "distribution_sha256": "ac610b00a9f0d0a1310eb6ddae8b3738de78b949c1589574f430eae2621b4125",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_6b8ae4858748ef9c6bda.json",
+      "original_sha256": "226d683a51b7b029417b7aa39f90a1dedca18b533339445cfc9eb14daae54eb8",
+      "distribution_sha256": "19b94424bf72abd9b48d07558b1f24469f304263770e3223520639995e54e7ee",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_e49bd8875ebc7336a272.json",
+      "original_sha256": "806742e91891b957eb9790a5960879fbf86c5611fb37e7df1d6409c15a7d38ea",
+      "distribution_sha256": "0eb2c5ead5427174aae9ca730eb13605428968372e7ad39de54d31a29623ebad",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_efe60b569ded4f71f27d.json",
+      "original_sha256": "b49a87396d2e5e856bd2feb3ce3215d5c43e7fb4e918f346a0f432f7b14b700c",
+      "distribution_sha256": "3d55ef9f6fce19c942501a67d9a4d61012cc6c73564a274207fbd89b97173950",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_407043df7675bf803caa.json",
+      "original_sha256": "fd90fee77a3e81ad180486603a048d85334dcc8889bee25b589a60d8ddc35fd1",
+      "distribution_sha256": "e6283a5d4a2bae5a828448e3a9cacb7601d8bd8a5f87521eb916b9fc7cbbdae1",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_0f01644f98fe7815b8cf.json",
+      "original_sha256": "3ee2410e677f9c34ad9f4a6935e71217da14345541768b1c55064a43b2a8e86b",
+      "distribution_sha256": "eae27df27199d66f727c769754aefc10ad4a952bd1afb338ad6e7c3fc5051f38",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_0ecc26bfb6652bf2442d.json",
+      "original_sha256": "6e6ef6f12cacdd556cbc5d93a9b896bf741779c338f4f384a432f3d503b4680d",
+      "distribution_sha256": "651bcafb729ad2d5e8e8e95f5286f7db09800ab90013d9c36e0a47d3371c0659",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_b8490bc83e0f04cc1741.json",
+      "original_sha256": "5459fc356d4794f4a76ba0a57cab9af2e6d04a902d0d08b2b0d4d48e1768df1e",
+      "distribution_sha256": "2240b5d5bbe32c6b50538259405016dfa34dcfea73c0ad2eb23583181fc5fb6d",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_29ec21303166c2911829.json",
+      "original_sha256": "937f4bd13d1f7b51640db1e1137b508723a0e2330a5f1c5487ee14d70e194968",
+      "distribution_sha256": "3d00c404e50da4b7f8162b507017ae96e9ebbea216ba659d410988f4a4f427c4",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_29984533c7b8e3f2ffd7.json",
+      "original_sha256": "fb598e6c2ce7ccef2e83a612bbad2976256d36751817ef97be76960f24e63a14",
+      "distribution_sha256": "7e7aed2f287f5828058ed3717fa2c86f8ff59de5d0f8bc61fe5a5f9d71b8007e",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_df5601d03bb1a21d4e49.json",
+      "original_sha256": "e21c303ab34596eed87322d058fcd3b5997d3ddac6d416d5143a429a6bea9116",
+      "distribution_sha256": "b589f137f1086304ab6cf33bd26d17d77554e870cf8933a6168f282f3fda2921",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_e622c1d0a7736b501d97.json",
+      "original_sha256": "47a4918fe8d1d205ba126edff9653a0f897cc5ce800677867f4f20279ef29851",
+      "distribution_sha256": "7370cbe15337a94db4dbf764bb4469f065a3c2392fb7f4f19d004d9ad6bf7c85",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_e727d81f37f2385d1a78.json",
+      "original_sha256": "9dc68aeb752603b602ba1de391b3ec8ea987a92a3317d806205fedd357bce886",
+      "distribution_sha256": "b4b5aac3416ed3a6b0b694b7f1473f36aef1dde81363d64334e7ac861c50b756",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_73fd11bdbe92f4ba0a7e.json",
+      "original_sha256": "3e0d1ee900ec69e0e7c820109e6d4ba9aa04ec2b340ccc1a009978835580ac76",
+      "distribution_sha256": "26dd768545b657e3f027589cdfe25913f6625ca6aa3cd83cfde5638620e3f334",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_de966b7d108bcacc586f.json",
+      "original_sha256": "80dd3e463532ebc20ff1354987488733b0080ff8ec9affb6017f9e48fa477625",
+      "distribution_sha256": "b051c881d5d6ec42cf2c520d1847d4de39e9fa78c2e0a3df945d317d480ccfc6",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_eb1af7f813009e615136.json",
+      "original_sha256": "be763df4f3d8dcf42552f0864c5e36874425a2004d9bca8521e8e5d19f47427e",
+      "distribution_sha256": "a1b18b7e2fee54988a1c2e2c4049283385db7b68fd9ce62e2b1dcfb79eb3afa9",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_83d33d0a41d042cecf8f.json",
+      "original_sha256": "56f5a544b8bc2bd88e7cfe5394e4dda576767d9ab3e77398833a927c98cf83fb",
+      "distribution_sha256": "14ac1a91ccef02b46be1295e931ca17d92a468c5fd71c764a132ff6cc0c5a313",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_192f305fab8ee88b1841.json",
+      "original_sha256": "82514e0b3bff0f54f9ee3bf5880218a958e3d08d6814093a3b073ed6fdf6b469",
+      "distribution_sha256": "dda6981807fe64ca14b0c8cbe407efd6a3b936279cb71c43a70c58f993c2e82e",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_97e993ebe6756d182344.json",
+      "original_sha256": "37d6de44e8f654a8f80958d549dee3d1128188a9d94d7586c3d39fc668aed85e",
+      "distribution_sha256": "6142644f7d511ce45f9a326275549840f76affac933a2ab055df9dd5a57b70f9",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_fd844deeef4df33dd376.json",
+      "original_sha256": "ddd76681cb1983bdab8bb2e22cf37aba7683ea485570db2ddbddb1d79b16984e",
+      "distribution_sha256": "46870fde99136fcc1db0e4e465613fb56c69791573f9723f1c91ec019e619199",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_98c3ccd32bc00af254ff.json",
+      "original_sha256": "9152d35ccb2b123f6fe4a2e03a33b0b6973f6b6ca8217c5717290362a4f5da2d",
+      "distribution_sha256": "8f1871371eefd79341216508ae42210355af0486aaa33088c93c2b4b0768f5ef",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_6e787bd11e4c9fae3199.json",
+      "original_sha256": "8273a8cf1863a0e25b953410fa7558ccc3b7142b4150dfc600a79d8aabd5f656",
+      "distribution_sha256": "d75f722c06302cb3153fb501eb90d1b695454770cee83c5aaf1fe02d7b87c175",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_1773df45d5861b2ebb35.json",
+      "original_sha256": "3db4a66da4003601b33753e46c95ed4da63c37497eac1c3806f959532aa9d59b",
+      "distribution_sha256": "215b6fa0955e2400135044276f444f9d2cd778b53cd8c499e939c582bb0be678",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_d3afe7936e4228338513.json",
+      "original_sha256": "2885efaadcc9754fc17c4353b1b6265e5ea3bbc4a870a11d4d4893d33a8b3779",
+      "distribution_sha256": "18181ae1272601ccc8392ddd34b603cdca05594fcb57c70c4114a6999a470e43",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_345a3e488059e8929275.json",
+      "original_sha256": "17a52337c9f391115e535b9fab6240cd8e29b2473db6dc4f87910a9dcc044a15",
+      "distribution_sha256": "25205c921a9195b6ecef2c85304f9191df3307698f3ca7c3f9aa1f0eb9a4617b",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_a19fd1dc8ee562c0fba7.json",
+      "original_sha256": "44072089c136a00dab8e89ffd7e5498948c6c4b0531e0ea9744fbded2d491c19",
+      "distribution_sha256": "9c193bf4c7aa7c7912e81f3bf452a93b2208858838695114abe54df42999c434",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_d618237e5e224a359e1c.json",
+      "original_sha256": "2b8427c086ddf736b476d868144399852f68daad1126fa9e9aba4070314d0a83",
+      "distribution_sha256": "1f19e3fb6c50ad6617cbdac018db75c57d32e100ab756b92fe2bf6a1addce85e",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_ad81b4d435a455d048c7.json",
+      "original_sha256": "b47b44a8f60395273cb6bae82bf6ca939032c52764e5e032636bf1ac3dc05367",
+      "distribution_sha256": "d3a9caf9f8ac617658a2ff2e1b7f68f95ca5775c5da524952f59c59ea86e728c",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_52d9a73c3d5685f55cc0.json",
+      "original_sha256": "34a034c7ac79abeaf022526b43181f69d7f8916162119fdb590c9967edc36a61",
+      "distribution_sha256": "ebd389e6df6a0f7e177f6fd4d95564a046a7cb2877cb5cad3340f04c69a60084",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_73043f1188556f73722b.json",
+      "original_sha256": "a294a9919dce2b297d2ef1bd5baef96a48cc5e957159cedf956ddbbfef33c9ff",
+      "distribution_sha256": "bea8921fec19f5950bcd1753d2e462442be828aefa9e1cf0273821fc886014cd",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_aeacf6017e24f4f0fb30.json",
+      "original_sha256": "2545fe2f1f9d294942557e857c6f9df4d8ace8ca55783e2c117ed5ad53de27a2",
+      "distribution_sha256": "fc4207c2876a793a7cbbad64d6331baffdab874ae54e792938433ddd289ec644",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_d64998203f62a8ec373f.json",
+      "original_sha256": "ca4cf2c414123e639b95b5c7223a5394ad811c946b97dd2e9e9eb785cc17bcf6",
+      "distribution_sha256": "13b51de8231c4de3f64ed0b76a546323073f3f5cb00a62f22e3bd03b9050e557",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_d0a194efcfcbf978ac93.json",
+      "original_sha256": "d545644357cebb4546555ad0bc2afb046910e9576e1466f28bb91c3ba6c71428",
+      "distribution_sha256": "c20bea1a878fdf40d9bba5aee21145749a62f8cb838c65dccecd3098855010cc",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_720c5989fa89a5cef5e2.json",
+      "original_sha256": "c189bd145f0440e4e37502a61e87b154df7e76064d5d9ba4c129259088af6bc3",
+      "distribution_sha256": "84e11e0bd1be6cf5979e75074181f5c3933e6f004c6aa5271a884062104fe37e",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_9857e7632cef8bf0bbfd.json",
+      "original_sha256": "b0aeebafc117a333be7c44880a6543bba8a6e4ccffb01c83e5eedbaa5906b916",
+      "distribution_sha256": "7c052d899eba81364d31122cf333faeeaffdd2470fbe676d3050a47d1b90b325",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_ba777fbaeca88b983705.json",
+      "original_sha256": "b5e2f43cad0c1fc6e752311c98776da375ca0b610cb310368301cf7e20af71cb",
+      "distribution_sha256": "5029cedd4248ada080c7df7289cd00b05687885eba6ac928f2aa722eef4c29ad",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_74489397119babdad1dc.json",
+      "original_sha256": "db6c76d3321e5667c7bfbf3248c110e94bb86c7080b97fe4c0dab73f0a1f714b",
+      "distribution_sha256": "dfeb8053e88865d3e59a600030a9335bf1f11de900536c6d857cd3875fb0bdb5",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_9eb58cf655b54493dd77.json",
+      "original_sha256": "c4f82d688f6111ed08f7b708e31360f4cccb2dc98b8c776223ad2984c76ffb7b",
+      "distribution_sha256": "246a395ed4c2933a38282b942f64cea0d77328facff669b22d486360bb5fbea5",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_60fdac47f1f20564f718.json",
+      "original_sha256": "74fe6a2a72eca2a7d1698f59842ae3d7036d4906debb95ec505011a73eafb414",
+      "distribution_sha256": "5d449028be4efd73d3238889a0606926e84255f487175e8ae07a8a0f7d50c3c9",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_ca7e11632cc4d311dfe5.json",
+      "original_sha256": "5eb1d38f81ecef4ce20faf22ceb0fb17be8c2d2fe50932287045a7b390ef91e3",
+      "distribution_sha256": "1cbb686b147921f5c48a548ccf4d4dba4f0ca4976b50e2d0dd48702d72a05bce",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_099cb90faaf6c555595f.json",
+      "original_sha256": "b8f6c0e878bda6ab3092291ed9ed19de34d75792444faab91b4def548e9f7dc9",
+      "distribution_sha256": "2ed12bafe9c209230329a02597ffdc8997e977feea38df1482026a17aa2d2258",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_2c38b5d863da83f55e21.json",
+      "original_sha256": "1113ec3ca4a5bd6103f91ffd20f59fb2438bedf00808e285e5ccf2c2f40753c8",
+      "distribution_sha256": "c279f5a72c81edd5229a817ba5bdbffcf77d135764512378cce56131380a5ddb",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_77f1f18a9228ad3037c1.json",
+      "original_sha256": "0a04603033f1256b10c50dcd1905751f2baf06a27a7ebcfb4ef001a1e7f77d82",
+      "distribution_sha256": "72fe60a2dd7c085aafb7598d158477e91edfe1a81643fcced8500bd94a6ccbef",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_6c2ba0eb97fec0f91994.json",
+      "original_sha256": "c9b0d7ad677c93647ce8788cc4987a1e13c1325f90a560f3b6992ccd9d7bf96f",
+      "distribution_sha256": "8675378680a8a6fe7d27719d00165267a96bcd7dd1b3f7bbe4719123b60c0b00",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_c56e8315c9edd5ff412c.json",
+      "original_sha256": "29c242071a2893fc3e1d68fc04be76a62ab2c5b34a07b38033b0221dfd6b83e5",
+      "distribution_sha256": "7dc3a6678f0f2e0217dc3ba50dee708281cff02a84d9e24450c726e2b3d19349",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_30c536e5ab1a8dee99df.json",
+      "original_sha256": "bb36290ad68adac0e7271a1aadf2490818e55de2414684c48bc6e5a39169ce2e",
+      "distribution_sha256": "a3d8bebb3cfb70ed9160c1f63b40d8939595860b8d0ac15146d5c42aaad82d02",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_6ebdaeef9911fe954962.json",
+      "original_sha256": "102681feeec275a4b73ac61096ae853f8a83f96b1af9e1a1a82a28cb7d92a490",
+      "distribution_sha256": "9c69199ad92f235314eac81cfb882ce641b43ff18d85b0b431066b240462453c",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_98e0669049c3d10da62a.json",
+      "original_sha256": "2a32d13789c9f4366124e0c1420fbc77beef26cfe5cb438f7978846ba591dfd5",
+      "distribution_sha256": "a3964ca88b871cb0e4ff2e8864bc42210025cff14d05ca46b6640ad29e6f1936",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_071d7b4f51103886372f.json",
+      "original_sha256": "b9e53437ed3bbfb27c2b1c8153ca8ef1731141a1e2d086eed4a691107d735898",
+      "distribution_sha256": "01236c5098aa66265f8dd74ed5259fff1239ce4764be19b0101cc35bec378a84",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_3dcc63e4ee4348f9e0eb.json",
+      "original_sha256": "b606088f922178ccb5882477e261872356ab3a88efdf76a0189299f9ae3dea19",
+      "distribution_sha256": "0d63233634432995fddf505d8f54f8d00e36537ef3f37fea08edb0fc7f88aafd",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_00ebfdf337aebf388cb5.json",
+      "original_sha256": "3bb7c6e8021a2e58fe303bb552a6dd8a6891e4f200675da704274864a05bc8b5",
+      "distribution_sha256": "f3da9444f0c73528ac0cd06b4bac100ca04e7dee272be8c757b34d518f541894",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_17507ed975f4055e6b8b.json",
+      "original_sha256": "cba31e67c1f3916c6461b058672208e9cfe74989d984dfc9523dbdfc8b16d10f",
+      "distribution_sha256": "75f2bde61f8ceafe3d89d2a421b7112feb448bae92179d32571749bda41e0170",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_6c9a5a238e2681f5a34f.json",
+      "original_sha256": "8db99943914a4067b89c31d87927c009077f1078ebb944fd1bc144ec04a8c11a",
+      "distribution_sha256": "1d44d2dbc35a49b99ad2df3b9271178e9b06c5d90b010fafd6eb3ddd3bab92d5",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_c57178844150ac04835b.json",
+      "original_sha256": "6d904a6628118b1e5872f82bdc0ccf10f78446b6d5e6579576daaf0c16b32165",
+      "distribution_sha256": "0eb4598853b8e9db5b2e623392e52d9fc2ef87f4f4a67d85b920fd595a1e11b0",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_db35e76964bd23632d30.json",
+      "original_sha256": "3b60b9708b52a8a30982885b48089fc17fdc90212d430e26a59cceedd9b68913",
+      "distribution_sha256": "606254c97ead78a82ff2287733d4b1a9b562c57caf0c5a8f377fa688394609b0",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_69ab0f803d369fe3b3e2.json",
+      "original_sha256": "e8e04fa8ff96de020264284a435d8d70d80f1f06d19d4a3cf79c6ef24ba5d207",
+      "distribution_sha256": "a09f1224f5ed4356ad59f7b4425041d1d5a228744d2edfd8c31e18b714c2509e",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_c02c023624c028e0c978.json",
+      "original_sha256": "45b9c8762d96c98eb1731eb338eba91c0bdf6fbd769ba5aee945a141495bc274",
+      "distribution_sha256": "21ec3ef6fb90d493f050f121c34db31c475e5bef60cbaf8ba2efabf73d265186",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_96f2f8218a8a3e786b7a.json",
+      "original_sha256": "dd1ec6705a11c700654b5e2788f4f1067ef68884351295254cf35baa781af030",
+      "distribution_sha256": "f84b802f4d4ba98cd07dc929b08a990e7601b953352cb58a14b02c8deb085d01",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_41f038e9757c8902db23.json",
+      "original_sha256": "dea6d87e955eb3e32c9a4af740b20f2185aa9861a5e3b657fedb4c08a69373e7",
+      "distribution_sha256": "a67d27b7fd18b544a12bc6bf62e05199d2f391720feb0c4657db4541b68d4b34",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_1e22312baeda8193c1fc.json",
+      "original_sha256": "bda6f3864eb0d3b1667bee15950d9035841d6c44e2cdd84f7b97b9420a4eb18e",
+      "distribution_sha256": "238f60702e2c61f7f3095b3391151643e3bed18215a9fa829913932f6ab09cfc",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_5db3dd71b10f4f533da1.json",
+      "original_sha256": "21fc76c0254862aa36a5f5ce16362b772645e3a44978a5e1534bf272127269d1",
+      "distribution_sha256": "c5e499e770d903f3aed921f53ab403a1b6c229575375867b3d615b1fb8ef19fb",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_7c0a5c3acab0a9f5ea94.json",
+      "original_sha256": "ddb9827dd4c1feeff834700481eabfeae33e608e10c3ac206c4778dca03b4d0f",
+      "distribution_sha256": "133f89771628c772d0ea9062f4f82e559966cbc7fc414589f156c6a69ab1dcbc",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_fccb766f67c848b1f004.json",
+      "original_sha256": "3ce3aa16f5967e362c6fc11aaec0874864a4ae5cec6f4e06dea2416293cd7e99",
+      "distribution_sha256": "375e77f8479a371bb04f006986d94c2c811d6bec7d72cf6c225000d0a50be908",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_9e029d2f239bf96fb397.json",
+      "original_sha256": "1578d437d1dd509fd5534e88c62677529c014bdb205a690c401c56b685d1624f",
+      "distribution_sha256": "bf6da815190b2a1bdcee37268178ca8b798b749dae50857e3408ba05f60bb368",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_dd970289cca9a7276095.json",
+      "original_sha256": "98346808cb214532871ac279c45ccdd42cde6b77842c33b6c53d9f21083f48b9",
+      "distribution_sha256": "86364624562ae2c4f1cb130f09daa176de6deac0b86485868031109179c05acd",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_b1787216d675b55b6bd0.json",
+      "original_sha256": "f9bf79352e815d4e8b7ce25d2824784e32e8d66336d270ac134cfc42b1d1b90a",
+      "distribution_sha256": "6324e4eaec931559298b90e82d0ed6235cf5a33891465357bdd20c456ea228d9",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_032ec65facabaa8f6bff.json",
+      "original_sha256": "ecac04a3336e71e0c79a0f7334e939e1ee431d1093a0e4f8647836921c2f0d22",
+      "distribution_sha256": "6dd5b54ffb5eeacd977d8bb7cd953799409907bc53f7ac46cec3d9794606e488",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_fd9e94e7b5b798b941ea.json",
+      "original_sha256": "6928e875591751ce0176ce784db8c142afe880787f55c6b4eee66d4f7df0dd06",
+      "distribution_sha256": "3fa402a7740baf9dd4256d1a76b52f697e4c58ecd6eadd5254b4a721288fcb3c",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_297ca9aad4530ec86b4e.json",
+      "original_sha256": "0024681385f4da5d64504c356faba0ce60948fb18f990dca80195f0a3026d1fb",
+      "distribution_sha256": "ad25df160b83ffd3c14c91a2d65c4c2db1e8a8fbf5d84f7ce3dec2c4aabc7b81",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_531fa1d4a5b11c1055e1.json",
+      "original_sha256": "5ba99ca2d64031f511a969018fcb41834eefb2c8286df5bb160016dbcbc7a6bb",
+      "distribution_sha256": "6106f0ad8407b96358bd985044064af0c30cc5bc46e736ded19380ffd62990f8",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_fbc7b91b36a912b134af.json",
+      "original_sha256": "d2fa0d382da847a2bbc0f56b8fc2de26131838e051969acaa230b50d32d02d6f",
+      "distribution_sha256": "cf2ff769f721d81f7bc5b9978dd93588ffde0cbde7330813cecd65c543cb61d2",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_9526305bcb3035066ca1.json",
+      "original_sha256": "08f59cbe5997fdfea9570a1fcc15138874fea95f0ddbf0ce162471ae18030e1c",
+      "distribution_sha256": "284956d612353af874ee13a8ebcd1d3e6d5f7e041abf7829ae49cb3d1f7a4ced",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_1ab19c8a84bbbe3044e6.json",
+      "original_sha256": "593fde7162ba9258737871d54db641c6d81f14197f308cb40b4a0ceb2b3c441a",
+      "distribution_sha256": "2d1f2d1d7faf90a7ceab9a0d769c4664ebccc6d0ac50709fd0ff70655cfdbde6",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_487eb0e73feeac6092ed.json",
+      "original_sha256": "9bc7222fab8bace2c50c712b6615eaab753d62f8d5f354d751746cccad8744ab",
+      "distribution_sha256": "123e3a0b5ec99810ff6ef082c5f071acbf773ee33c886eb651e9db771f7914d5",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_3759a161b14470fd0e34.json",
+      "original_sha256": "d62587df24ac67adeedef8ce7063c1a7c19a8ac242290a275c80f267e2861a06",
+      "distribution_sha256": "fbee35eb26668d290d811f4292f0caa62ed3db980783a07649a8f40605b2b9fc",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_b62968f6ca40c435681a.json",
+      "original_sha256": "a303f136585b8c4302d31186f65e72ec4d07e4b18c6a485048ccdcad97bed6f2",
+      "distribution_sha256": "e7ebb5ac57b7ac53b04f2eda489d008c42aef7753f2b8359e535974fc9dedc56",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_f51fd0d6a002c0881132.json",
+      "original_sha256": "26d4915f9474c30aac7a0441721146e96d08b51da89a5fe0e106f6746690cb8e",
+      "distribution_sha256": "b79dc850e0aa33d2e72254f4e576bb27e853c4dfc8cb8988b6c4c66e2dee3512",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_b6e0f59f47c1b22fa454.json",
+      "original_sha256": "efc2b40e762fb8b7869811bad359005ea9f3d2186edcdedcd8ba2398a7f777bc",
+      "distribution_sha256": "fac2c21670772a5fa2ee115eebdf6be7df00000d5e6d6c94697ee0edc761e9cf",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_9c94d751b59303cc3dfa.json",
+      "original_sha256": "e14a73088d3611aa72bbd4fc4ebb4abdb9fca966a042ce12088b10ca320ce6c7",
+      "distribution_sha256": "4ddd987291214f3a0190cb4619fb7d2fa18b701bc1ab8d54d9b344fcf0e1fa24",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_22378eff50d48dc18b84.json",
+      "original_sha256": "84a96c1395bffcd82e6a9faa318748d9100117fbcefd8e171aa79fe2b4bc773f",
+      "distribution_sha256": "491eb140394b927d32d0afe575771e42abd3271b0194dbb69c4debab7df891c6",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_f6c1787127c09144b78c.json",
+      "original_sha256": "5ee62e0b034890bf722d3cdd3376737d3c9cc7a457d0331855e05c8a1a04d390",
+      "distribution_sha256": "80fc16088e1bd130d28582ecacc7f0aa03c50713d058648b6ba8c3f20682fed2",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_4b5619029418d08881d9.json",
+      "original_sha256": "6422328bc05dcc1918fb782ab4b661b94b462aa97739fa2cbf6259f8fb8178af",
+      "distribution_sha256": "19f2ab7f154adc5793dbac4f048d8adf0c914aeb45107e3e0a82c45c8c673b68",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_2239846e0de3cedf0524.json",
+      "original_sha256": "2e365e06abbe71f33657dc991e07722b4e6011d7b7ca126e721577f01196f524",
+      "distribution_sha256": "8bb33779dcbeb78e8f5c0810ad6e377b0e33e2bb1720d51123da34e6f72ba251",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_f7a91e3bd30dae97b90d.json",
+      "original_sha256": "61a5e24295fee60b630485a8a4d597d4ce8313691f83f084478fcc4bd8c4ebd9",
+      "distribution_sha256": "a916c7993d4b58b0b8db4c5425e354faf2c8ecb985d5a429286c531d11e6c071",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_cc3149d56428bd6587a4.json",
+      "original_sha256": "24026db52080950117d1159f4adc80e8fbec472f56a42f2c980a2f1fbd27b768",
+      "distribution_sha256": "1b0b3bcdd84b0628043f359670aff90253957426886f54273859e2d0c374ddd3",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_f13fc595c6fc7fe36929.json",
+      "original_sha256": "a4fbd61049e7a6b64663d9ccae347f3ce4a8b3844424596b90829b6c36ca1608",
+      "distribution_sha256": "b6d31bb6e70d739af1f06dfd8ebc741e6b1d6669046c12b3f25b19123d62cd24",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_b69b875e7f172321484f.json",
+      "original_sha256": "b67c714d317209450cd056697ad90a103b97da53b17540105f3b50b0235129ea",
+      "distribution_sha256": "2f2c689e95452b90af2b210700d977fe8b58a02355aedf819aa210ed084b2749",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_12591bb6d3c95171f0aa.json",
+      "original_sha256": "cfdc067560949a599b5943f6c29464757d5290d4310802618ffd09cee3654ce5",
+      "distribution_sha256": "34f723aca5997ed27027d097d621c9cf06c3f3237d4f8d467cea210d1b8e2f09",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_a0c8b508461694de3deb.json",
+      "original_sha256": "42648a337e043cbd338930041070e62e39523f7ff56134e16d4522125551df4f",
+      "distribution_sha256": "b02decf9a91f3cab0a275a342b7bd965db92c3d0919b3e319c0ce5b3d59c43cf",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_fb21e6207f75798151c7.json",
+      "original_sha256": "67ed454aeddbf0997ba4b8b6f153755272cbda5edb7bc266ad5b2a3dd2583dec",
+      "distribution_sha256": "3ffc3afb90194906f1775c180fef9f6434300354c171dd17f46ca77f3c96ec24",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_e12d117a3b8a5e8ccb9a.json",
+      "original_sha256": "06ae4edb8caa280c145d78076c4b2b921388cdea1f99f88cb3872dc940005a2b",
+      "distribution_sha256": "9f0af92433d33bc4bc6b9a85ce6c8b6e7d952f3fab7e3722cb76b91415428e2e",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_543df70f439cb4172859.json",
+      "original_sha256": "eee6c226861e34e76c394c409ae80b841725fd9a692d7c357e318bfd66b79296",
+      "distribution_sha256": "bf0beb60025f7af2533522ae972be08adbfc6fc42a6ae36c5928d97a962776d5",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/x_37e2f4ca8576fff7e2d6.json",
+      "original_sha256": "9a27aacea2469259707767713a71993f065cbbda3257e3f0971d7f70600d42b6",
+      "distribution_sha256": "88d03eed7d980c795ca966507b5b677f75af36c05311a0f58c53773ffb2a4cd2",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/x_46e42943488f72ee224d.json",
+      "original_sha256": "dcd9344d19b61cb67654d3f4107478e744d751de190fd151acbb50345317f65b",
+      "distribution_sha256": "6af22f47e9c52bef5cb56cfe7ce79c68d21396112c72cf3d585836e21b9feac2",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/x_3a6382339f760a6c16ae.json",
+      "original_sha256": "246c4e3c7630fcaa335920a800a23792db12158518563163721b243c0386c79d",
+      "distribution_sha256": "6e4b459fdd6512666bc84e9dd18c6c9266066032197990f9ed99410695c58882",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/x_92d3b2cfc9a05cdc1d2b.json",
+      "original_sha256": "cd5092d6df957f38c6bd1f2af0a92e2332b779446033a9e1da351332cc055e82",
+      "distribution_sha256": "15ecc1aab20b4881f45d18fc10307ef7df3f96d1aa1fca892632e30daef85921",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/x_e2b0821c063971d65c84.json",
+      "original_sha256": "7eace3b2fde0b69e04611e61408c8b2f8de0f69255530e341aa5c9d01a37edb5",
+      "distribution_sha256": "dbd6a5f0d537de633ba56e794865e584ac898b03b96fb94b812cf8aec4ebaa03",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/x_e067db900c3409919b1a.json",
+      "original_sha256": "ddfc86180bd0b6f66b233618e4004809b4740255c8b58cab033867feaa4c5ddd",
+      "distribution_sha256": "4a5531220c18150f2ed39ab518935f9584823402308d067d1f3c6989b2279534",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/x_7736c42e21fd75622415.json",
+      "original_sha256": "d6497f365132f4e3b923ece8f6d10e3edf7e1395404b89585c32cc090669181a",
+      "distribution_sha256": "01e8f7ee57c5ccd61350b78066713643e3451bf1900e8308e23af7ba337efd13",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/x_1fdc4f2dd4c66ab23168.json",
+      "original_sha256": "2bc0e2ddc2f9b028bb0efbc563ef076a9cc0e7e66ae7a62ef3f21ce9b0e51631",
+      "distribution_sha256": "a01a80da43d244fb5278ddfbf4b84cc64cc1e4257aacf2758b0bdc8a6d6a3464",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/x_2a80d57c33b2edc9998e.json",
+      "original_sha256": "caad00d969474f3c9f06d70d5e2d743a7d6eb75c64f9ac32cf608f2477cdfcdf",
+      "distribution_sha256": "6f7888b9f21316431bc8c26d5d2a7f1a52494bd8eb30cc87610c44cea95ba897",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/x_92531085999dc6be49ae.json",
+      "original_sha256": "ab4fb6f4a1249c89172a09aef2e828eea3ae4290d041911b3f60a455ff6eb3f5",
+      "distribution_sha256": "a4b5f4a4596ab52324caea63f9622e63f029a686b094c41884ea2b1a86332c56",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/x_2ad61bceff4f6c58cb47.json",
+      "original_sha256": "64b2050b0e968b342d7d8bddbb09cb89390f2bf225b1597799001dbe3065e5ba",
+      "distribution_sha256": "9a61183f5b899491d5a62c0ecc5bfd967a162fb9d0679a4935e6466f1b496cf2",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/x_463882849e5ab9f0db60.json",
+      "original_sha256": "9021364e6d70327947cc2e259909a2b0824c33c4295b8842310b8b597b6b8db2",
+      "distribution_sha256": "05d75c0430dc3de81ce411c8997da056fc5b1412d984e40d46664a3a3f7e345a",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/x_79a60d603aee25faf41b.json",
+      "original_sha256": "5e09e420acff1a2a3567afccfde3420d0e61459ebb7b0fa5535d61a207f395d0",
+      "distribution_sha256": "4cd6c21bfca1ab0c867784e23ad6bb9ae47aba672712b0a4c8a541310c3b7e4a",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/x_3f58da0235d07ded211c.json",
+      "original_sha256": "d74c196f7e840b2ee2f7b1e669aa4674e8b225a084ab2ccef322a1cb97b0f44b",
+      "distribution_sha256": "0d7eec7f1fd238d3f06076c5220c7aa41f258f3992bac62feeb18418e76c833d",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/x_ca1521fa079fcd7227f4.json",
+      "original_sha256": "cee0a07061483e7ad2dcb94c85a0cc8594dd03f14ad8233ca50111996ea4084f",
+      "distribution_sha256": "3ec592015023815eb44fd8bb25ff9c27748bea217e7b9a3ae797687924b57ece",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/x_98a5d93edada2c661d0d.json",
+      "original_sha256": "7e4cea39d959db84e7b2a76b17c642a02356be0300eca8285a5550723bd79855",
+      "distribution_sha256": "2643fef5cf5db69454d43bd742458be3d51e0f5dbb70a745f8b16186170268c6",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/x_5fea226da151d2259072.json",
+      "original_sha256": "296e4beefa185e293f23a982c3ad11d20816386862ce9f75ea6b4fe6cbefe4f7",
+      "distribution_sha256": "cdc9db3a0b46e4bbf17eb921868443b32db270bada233078241a1991be0e25d4",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Dataset/Imports/gen_31647d80ffaaf900/ground_truth/g_b1f2f0680ffec0af7141.json",
+      "original_sha256": "cf6d6e3f823d02c29ede52eaebc07ad0333aad575833f4e2527339ee9175794e",
+      "distribution_sha256": "7abdc7dbcec9625a5d70a78704ada3f6d76827292965c0fa19f3777ce8f75a90",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "UnrealGeneration/Scripts/STAGE2_README.txt",
+      "original_sha256": "c0cae5ddd4d76e50d8db39e93067987b91d65f69f4536f2d9bc1cead543784b2",
+      "distribution_sha256": "f8d21b304972256981d2837892f7e7e04176f957c5ba4b44beec6048174473a8",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "UnrealGeneration/Scripts/STAGE3_README.txt",
+      "original_sha256": "fa78d0c388444502dd12130e10a8b5664c83391a5895de007787c5d396d36796",
+      "distribution_sha256": "07da155333a5788b668f22fff0f5045ce2dc0000d85dd36dd18e8b294a0c56bb",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "UnrealGeneration/Scripts/STAGE4_README.txt",
+      "original_sha256": "39ba9d6eafac9a501215920111cfbf061c3d55099eb28261b0b1c78d9eaa8afb",
+      "distribution_sha256": "87c9c4c5165baba5163c1870d40d4beecfd8e915ec9c307784afb8c0425b83bd",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "UnrealGeneration/Scripts/STAGE4_REVISION02_README.txt",
+      "original_sha256": "1b456aaca5c696a08ce1300a2c357de31cb6b4b758db10fadd342eab3d547bfb",
+      "distribution_sha256": "d6c1bfdedccc09ace751257d4f0ca0c5e13bb3c71095f8e80657df0e2cf34b18",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "UnrealGeneration/Scripts/STAGE4A_README.txt",
+      "original_sha256": "0fe96563e795310a1a2a5af9880b9bac134a1e34cc28a4b42fff4ad4f0329dc8",
+      "distribution_sha256": "ff2d4c69eb88741df31c4a8e3aef4375e43e306d996a8be329d53f3928ebca46",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "UnrealGeneration/Scripts/STAGE5A_README.txt",
+      "original_sha256": "6b843f158db3518c5dce57841e30750ec48807e8352641830a7feab07418ec55",
+      "distribution_sha256": "088a51aef02b2bf3e8236bac372d94b993695e63160f61b857ffee153b81e601",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "UnrealGeneration/Config/DefaultEngine.ini",
+      "original_sha256": "adfe83f43693b17e69f8ce62fd444a4e32847b3e7ce4e6e28d06a49a2d127c6b",
+      "distribution_sha256": "b74aff934c25683a66b4e3213ec31b8167b0287442c88bb00d69202a380f480b",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Evidence/Factory/runtime/records/x_0ba186fa08ccff97f841.json",
+      "original_sha256": "ce98bc68ee88b349d0ab288b117148e49c523fe7a51d9f7c55a09453f38ea4f2",
+      "distribution_sha256": "4cdd1c3e3194ce3bfaa12a397988d0dd79c9e586218e61d4ed7a4e1da88be84c",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Evidence/Factory/runtime/records/x_2574484cc30a125f8fb8.json",
+      "original_sha256": "0ea8ac0bf117976373241e192b7923655fa4f1de72c42a95bedc4f5a7a899a06",
+      "distribution_sha256": "d2d373872b51225abbb1c756e02c0f8b36adc0e368a45433df5835e31981a427",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    },
+    {
+      "file": "Evidence/Factory/runtime/records/x_e3d423dd80b15cd33b0c.json",
+      "original_sha256": "c780103cd64923798a8c55b1ca6978b0cf92e095ae1c73a76a2c67950d26a172",
+      "distribution_sha256": "88608c5d2ecb59739df95967ad1f4a6dc49814cf877afb764ae9d0336b03eaff",
+      "change": "Private provenance paths / Android development token section removed; source untouched"
+    }
+  ]
+}

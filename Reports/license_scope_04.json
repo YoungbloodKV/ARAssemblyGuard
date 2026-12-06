@@ -1,0 +1,148 @@
+{
+  "excluded_tasks": [
+    {
+      "task_id": "u_ef758a1a18925d74ecf2",
+      "source_stage": "4D",
+      "source_id": "VR_002",
+      "images": [
+        "images/im_0ad10169511b050410064306.png"
+      ],
+      "ground_truth": "ground_truth/u_ef758a1a18925d74ecf2.json",
+      "environment": "infrastructure",
+      "difficulty": null,
+      "answerability": "visible"
+    },
+    {
+      "task_id": "u_b6cea6677e472661f091",
+      "source_stage": "4D",
+      "source_id": "VR_003",
+      "images": [
+        "images/im_4e134de91ac2c8f71ba34b08.png"
+      ],
+      "ground_truth": "ground_truth/u_b6cea6677e472661f091.json",
+      "environment": "infrastructure",
+      "difficulty": null,
+      "answerability": "visible"
+    },
+    {
+      "task_id": "u_60577bd9b4dc06999d6b",
+      "source_stage": "4D",
+      "source_id": "VR_006",
+      "images": [
+        "images/im_9d0ce4ce6e97cee351f1ca0d.png"
+      ],
+      "ground_truth": "ground_truth/u_60577bd9b4dc06999d6b.json",
+      "environment": "infrastructure",
+      "difficulty": null,
+      "answerability": "visible"
+    },
+    {
+      "task_id": "u_81679ebd0970e3b2ca41",
+      "source_stage": "4D",
+      "source_id": "VR_007",
+      "images": [
+        "images/im_5b4636e6fad0ce8a107a3845.png"
+      ],
+      "ground_truth": "ground_truth/u_81679ebd0970e3b2ca41.json",
+      "environment": "infrastructure",
+      "difficulty": null,
+      "answerability": "visible"
+    },
+    {
+      "task_id": "u_afd2b4a58b7d326e5180",
+      "source_stage": "4D",
+      "source_id": "HZ_003",
+      "images": [
+        "images/im_d842a72634f02a5d7026fbd8.png"
+      ],
+      "ground_truth": "ground_truth/u_afd2b4a58b7d326e5180.json",
+      "environment": "infrastructure",
+      "difficulty": null,
+      "answerability": "visible"
+    },
+    {
+      "task_id": "u_9d471d76211f944bcd38",
+      "source_stage": "4D",
+      "source_id": "HZ_003_B",
+      "images": [
+        "images/im_45e1e8380bd2deaa75fab309.png"
+      ],
+      "ground_truth": "ground_truth/u_9d471d76211f944bcd38.json",
+      "environment": "infrastructure",
+      "difficulty": null,
+      "answerability": "visible"
+    },
+    {
+      "task_id": "u_2b81f39baf56c4990f76",
+      "source_stage": "4D",
+      "source_id": "HZ_004",
+      "images": [
+        "images/im_262f65f119269a17cded6607.png"
+      ],
+      "ground_truth": "ground_truth/u_2b81f39baf56c4990f76.json",
+      "environment": "infrastructure",
+      "difficulty": null,
+      "answerability": "visible"
+    },
+    {
+      "task_id": "u_fe7a6cb561bdc18f88ca",
+      "source_stage": "4D",
+      "source_id": "HZ_004_B",
+      "images": [
+        "images/im_aa2650d976d7776d745714ee.png"
+      ],
+      "ground_truth": "ground_truth/u_fe7a6cb561bdc18f88ca.json",
+      "environment": "infrastructure",
+      "difficulty": null,
+      "answerability": "visible"
+    },
+    {
+      "task_id": "u_e6ea4371118969d0a1d8",
+      "source_stage": "4D",
+      "source_id": "HZ_006",
+      "images": [
+        "images/im_95dc2dac8467cb26f6184543.png"
+      ],
+      "ground_truth": "ground_truth/u_e6ea4371118969d0a1d8.json",
+      "environment": "infrastructure",
+      "difficulty": null,
+      "answerability": "visible"
+    },
+    {
+      "task_id": "u_5649f26ddeb8ab82651d",
+      "source_stage": "4D",
+      "source_id": "HZ_006_B",
+      "images": [
+        "images/im_2d1d03cb2be1d7e2439447a8.png"
+      ],
+      "ground_truth": "ground_truth/u_5649f26ddeb8ab82651d.json",
+      "environment": "infrastructure",
+      "difficulty": null,
+      "answerability": "visible"
+    }
+  ],
+  "eligible_tasks": 128,
+  "eligible_images": 134,
+  "excluded_count": 10,
+  "transformer_only_retained": [
+    "VR_001",
+    "VR_004",
+    "HZ_001",
+    "HZ_001_B",
+    "HZ_002",
+    "HZ_002_B",
+    "HZ_005",
+    "HZ_005_B",
+    "HZ_005_C",
+    "HZ_005_D",
+    "HZ_007"
+  ],
+  "additional_4D_retained": [
+    "VR_005",
+    "VR_008",
+    "HZ_008"
+  ],
+  "review": "All 144 evidence frames inspected in contact sheets; retained transformer and adjacent-view frames inspected full resolution. Stage4B asset inventory and Stage4D camera/task provenance cross-checked.",
+  "balanced_plan_excluded_overlap": [],
+  "presentation_restricted_overlap": []
+}

@@ -1,0 +1,20 @@
+{
+  "actual_browser_review": true,
+  "server": "Local public export, port 8014",
+  "observed": [
+    "128 visible challenges",
+    "short challenge titles with full original workspace question",
+    "three original registration images",
+    "independent reference reveal",
+    "3 disabled unconfigured model choices and Select all compatible control",
+    "seven genuine records and separate model-wise counts",
+    "nine-step guided demo"
+  ],
+  "paid_requests": 0,
+  "not_claimed": [
+    "live paid comparative calls",
+    "public HTTPS",
+    "second-network accessibility",
+    "Docker execution"
+  ]
+}

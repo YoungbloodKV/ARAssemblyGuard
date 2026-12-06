@@ -1,0 +1,77 @@
+{
+  "models": [
+    {
+      "id": "openai:gpt-5.4-mini",
+      "provider": "openai",
+      "model": "gpt-5.4-mini",
+      "configured": false,
+      "selectable": false,
+      "configuration_status": "not_configured",
+      "availability": "documented_account_unverified",
+      "image_input_documented": true,
+      "account_access_verified": false,
+      "documentation_checked": "2026-12-05",
+      "pricing": {
+        "input_per_million": 0.75,
+        "cached_input_per_million": 0.075,
+        "output_per_million": 4.5
+      },
+      "pricing_valid_through": "2026-12-31",
+      "note": "Backend key and explicit model ID are not configured.",
+      "genuine_existing_runs": 6,
+      "live_inference_verification": "historical actual image-input response exists; current account not probed",
+      "frontend_available": true,
+      "vision_evidence": "actual stored visual evaluation"
+    },
+    {
+      "id": "openai:gpt-5.4",
+      "provider": "openai",
+      "model": "gpt-5.4",
+      "configured": false,
+      "selectable": false,
+      "configuration_status": "not_configured",
+      "availability": "documented_account_unverified",
+      "image_input_documented": true,
+      "account_access_verified": false,
+      "documentation_checked": "2026-12-05",
+      "pricing": {
+        "input_per_million": 2.5,
+        "cached_input_per_million": 0.25,
+        "output_per_million": 15.0
+      },
+      "pricing_valid_through": "2026-12-31",
+      "note": "Backend key and explicit model ID are not configured.",
+      "genuine_existing_runs": 0,
+      "live_inference_verification": "no actual inference verified",
+      "frontend_available": true,
+      "vision_evidence": "existing documented catalog entry; no live verification"
+    },
+    {
+      "id": "gemini:gemini-3.8-flash",
+      "provider": "gemini",
+      "model": "gemini-3.8-flash",
+      "configured": false,
+      "selectable": false,
+      "configuration_status": "not_configured",
+      "availability": "documented_account_unverified",
+      "image_input_documented": true,
+      "account_access_verified": false,
+      "documentation_checked": "2026-12-05",
+      "pricing": {
+        "input_per_million": 0.75,
+        "cached_input_per_million": 0.075,
+        "output_per_million": 3.75
+      },
+      "pricing_valid_through": "2026-12-31",
+      "note": "Backend key and explicit model ID are not configured.",
+      "genuine_existing_runs": 1,
+      "live_inference_verification": "historical actual image-input response exists; current account not probed",
+      "frontend_available": true,
+      "vision_evidence": "actual stored visual evaluation"
+    }
+  ],
+  "unsupported_provider": "Claude: no integration, no UI entry, not verified",
+  "no_credentials_recorded": true,
+  "new_paid_calls": 0,
+  "configuration_scope": "Current shell environment; deployment keys must be configured separately"
+}

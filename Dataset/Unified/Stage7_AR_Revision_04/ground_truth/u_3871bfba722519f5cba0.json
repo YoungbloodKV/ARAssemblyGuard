@@ -1,0 +1,276 @@
+{
+  "task_id": "u_3871bfba722519f5cba0",
+  "reference_answer": "correct",
+  "ordered_images": [
+    "images/im_bac60397c49da22bf31625c7.png"
+  ],
+  "image_sha256": [
+    "bac60397c49da22bf31625c7b0825a5ca5f6bfc0169ad5bc8a5f9432c469f891"
+  ],
+  "source_stage": "3",
+  "source_id": "AR_001",
+  "source_ground_truth": "PROJECT_ROOT\\Dataset\\ground_truth\\AR_001.json",
+  "source_ground_truth_sha256": "78232e6cdeac77b12214c8030a76634f935f4d49bd888449675b394148e9d5c6",
+  "original_record": {
+    "scene_id": "AR_001",
+    "image_filename": "AR_001.png",
+    "image_path": "images/AR_001.png",
+    "visible_instruction": "Inspect Component B.",
+    "question": "Inspect Component B. Is this AR-guided verification consistent with the visible assembly? Answer correct, wrong_target, missing_component, or misalignment, and briefly explain the visual evidence. Use wrong_target when the arrow tip and highlight identify another labeled component; use misalignment when they are displaced away from all labeled component locations.",
+    "intended_component": "component_b",
+    "actual_ar_overlay_target": "component_b",
+    "actual_target_slot": "component_b",
+    "nearest_component_slot": "component_b",
+    "component_presence_states": {
+      "component_a": {
+        "present": true,
+        "state": "present",
+        "visible_mesh_count": 16,
+        "total_physical_mesh_count": 16
+      },
+      "component_b": {
+        "present": true,
+        "state": "present",
+        "visible_mesh_count": 29,
+        "total_physical_mesh_count": 29
+      },
+      "component_c": {
+        "present": true,
+        "state": "present",
+        "visible_mesh_count": 37,
+        "total_physical_mesh_count": 37
+      }
+    },
+    "injected_error_category": "none",
+    "correct_reference_answer": "correct",
+    "reference_reason": "The intended component is present and both indicators align within tolerance.",
+    "reference_rules": {
+      "priority": [
+        "missing_component",
+        "misalignment_if_no_aligned_target",
+        "wrong_target",
+        "correct"
+      ],
+      "alignment_tolerance_cm": 12.0,
+      "distance_plane": "panel XZ; overlay floats in front along Y",
+      "target_rule": "max(highlight center error, arrow-tip error) <= tolerance",
+      "target_tag_used_for_answer": false,
+      "expected_tip_offset_cm": [
+        -8.572527594031468e-16,
+        -36.0,
+        44.0
+      ]
+    },
+    "reproducible_configuration": {
+      "seed": 3001,
+      "random_draws": 0,
+      "indicator_offset_world_cm": [
+        0,
+        0,
+        0
+      ],
+      "source_map_sha256": "f4c56cea15b71a031a7036663e82b369288e3dc98a8a5780ca4e2691c36cfd09",
+      "camera": {
+        "id": "camera_main",
+        "location_cm": [
+          256.79922516085276,
+          -696.1033592863494,
+          286.0786713517607
+        ],
+        "rotation_degrees": [
+          -8.338080406188965,
+          112.23993997275993,
+          1.1911789878380504e-07
+        ],
+        "horizontal_fov_degrees": 48.0,
+        "aspect_ratio": 1.7777777910232544,
+        "resolution": [
+          1600,
+          900
+        ]
+      },
+      "settle_seconds_min": 3,
+      "settle_ticks_min": 90,
+      "capture_delay_seconds": 2
+    },
+    "coordinates": {
+      "world_cm": {
+        "instruction_center": [
+          15.0,
+          -66.5,
+          344.0
+        ],
+        "arrow_tip": [
+          -8.572527594031468e-16,
+          -63.0,
+          225.0
+        ],
+        "highlight_center": [
+          0.0,
+          -61.0,
+          181.0
+        ],
+        "component_a_mount": [
+          -76.0,
+          -25.0,
+          181.0
+        ],
+        "component_b_mount": [
+          0.0,
+          -27.0,
+          181.0
+        ],
+        "component_c_mount": [
+          77.0,
+          -24.0,
+          181.0
+        ]
+      },
+      "image_pixels": {
+        "instruction_center": [
+          760.4903726860272,
+          26.976587624035744
+        ],
+        "arrow_tip": [
+          794.9475421390604,
+          348.617723634961
+        ],
+        "highlight_center": [
+          793.0448480069288,
+          461.9937815601299
+        ],
+        "component_a_mount": [
+          928.6943074282158,
+          439.5750572994404
+        ],
+        "component_b_mount": [
+          761.4148646722091,
+          450.154810669309
+        ],
+        "component_c_mount": [
+          573.6045075151881,
+          460.0019388304602
+        ]
+      },
+      "image_coordinate_origin": "top-left",
+      "projection": "pinhole from measured CameraActor horizontal FOV, position, forward/right/up axes; no depth/occlusion test",
+      "baseline_component_bounds_cm": {
+        "component_a": {
+          "min_cm": [
+            -100.5,
+            -47.1,
+            145.0
+          ],
+          "max_cm": [
+            -51.5,
+            -7.0,
+            217.0
+          ]
+        },
+        "component_b": {
+          "min_cm": [
+            -24.5,
+            -58.0,
+            145.0
+          ],
+          "max_cm": [
+            24.5,
+            -8.0,
+            217.0
+          ]
+        },
+        "component_c": {
+          "min_cm": [
+            50.0,
+            -46.5,
+            147.0
+          ],
+          "max_cm": [
+            104.0,
+            -9.5,
+            215.0
+          ]
+        }
+      },
+      "component_projected_boxes_xyxy": {
+        "component_a": [
+          857.506955695169,
+          348.53763401925977,
+          1007.0923121817697,
+          537.4769281408462
+        ],
+        "component_b": [
+          687.7714304732281,
+          354.91648374183495,
+          848.4271722103078,
+          556.9711840082293
+        ],
+        "component_c": [
+          494.3822317258764,
+          366.7911185004553,
+          658.7227035030437,
+          562.3261002061963
+        ]
+      },
+      "instruction_projected_box_xyxy": [
+        644.7636494618225,
+        7.800918510652252,
+        870.4457814314837,
+        45.169673349581274
+      ],
+      "alignment_measurements": {
+        "component_a": {
+          "highlight_center_error_cm": 76.0,
+          "arrow_tip_error_cm": 76.0,
+          "alignment_error_cm": 76.0
+        },
+        "component_b": {
+          "highlight_center_error_cm": 0.0,
+          "arrow_tip_error_cm": 0.0,
+          "alignment_error_cm": 0.0
+        },
+        "component_c": {
+          "highlight_center_error_cm": 77.0,
+          "arrow_tip_error_cm": 77.0,
+          "alignment_error_cm": 77.0
+        }
+      },
+      "indicator_displacement_cm": 0.0,
+      "highlight_displacement_pixels": 0.0
+    },
+    "validation": {
+      "automatic_geometry_checks": {
+        "anchor_centers_in_frame": {
+          "instruction_center": true,
+          "arrow_tip": true,
+          "highlight_center": true,
+          "component_a_mount": true,
+          "component_b_mount": true,
+          "component_c_mount": true
+        },
+        "instruction_bbox_in_frame": true
+      },
+      "visual_review_status": "reviewed_by_assistant",
+      "manual_review_required": false,
+      "uncertainties": [],
+      "capture_state_unchanged": true,
+      "baseline_restored_after_capture": true,
+      "review_method": "Direct inspection of the saved 1600x900 image; not an automatic OCR/occlusion test or human certification.",
+      "instruction_visible": true,
+      "relevant_component_or_mount_visible": true,
+      "highlighted_region_identifiable": true,
+      "image_matches_reference_record": true,
+      "faulty_condition_distinguishable": null,
+      "review_notes": "Instruction is readable. B is present; the cyan arrow tip and corner frame identify the central breaker.",
+      "composition_note": "Top edge of the banner backing is clipped by the saved camera framing; all instruction characters remain visible."
+    },
+    "image_verification": {
+      "width": 1600,
+      "height": 900,
+      "bytes": 2420806,
+      "sha256": "bac60397c49da22bf31625c7b0825a5ca5f6bfc0169ad5bc8a5f9432c469f891",
+      "png_integrity": "passed"
+    }
+  },
+  "validation": "Inherited valid source review, source hash and PNG verification; new 6E reviews performed in this checkpoint."
+}

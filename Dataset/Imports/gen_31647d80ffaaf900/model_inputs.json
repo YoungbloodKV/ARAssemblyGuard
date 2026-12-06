@@ -1,0 +1,18 @@
+[
+  {
+    "task_id": "g_b1f2f0680ffec0af7141",
+    "question": "For each image, identify whether a 3D AR reference is present for A07. For each virtual component, classify its registration as correct or incorrect and list position, orientation or scale errors.",
+    "fictional_rules": "Cyan translucent mesh geometry is virtual, never proof of physical installation. A registered reference matches its physical anchor within 5 cm, orientation within 5 degrees and scale within 5%. A 5 cm front-surface offset is permitted.",
+    "images": [
+      "images/im_1384260206237681ccd0027a.png",
+      "images/im_dc78c3e5fbce65b6e7fc982e.png",
+      "images/im_bede3a70c8acd9b5c5bf89e9.png"
+    ],
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": {
+        "views": "Ordered objects: AR_present (boolean), components (list of objects with component identifier, classification correct/incorrect and errors list containing position/orientation/scale as applicable). Use an empty components list if no AR exists."
+      }
+    }
+  }
+]

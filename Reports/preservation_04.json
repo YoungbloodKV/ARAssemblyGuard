@@ -1,0 +1,9 @@
+{
+  "protected_files": 554,
+  "changed": [],
+  "passed": true,
+  "already_absent_at_start": [
+    "Submission/ARAssemblyGuard_2026-12-04_01.zip"
+  ],
+  "historical_exception": "M_Surface unchanged during this work; prior exception documented in REPRODUCIBILITY.md"
+}

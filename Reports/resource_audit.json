@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-04",
+  "validated_tasks": 138,
+  "unique_image_files": 144,
+  "image_bytes": 303800379,
+  "folders": {
+    "Dataset/Unified/Stage7_AR_Revision_04": {
+      "files": 281,
+      "bytes": 330890057
+    },
+    "Dataset/Imports": {
+      "files": 6,
+      "bytes": 8025999
+    },
+    "Frontend/studio/dist": {
+      "files": 5,
+      "bytes": 287054
+    },
+    "Backend": {
+      "files": 38,
+      "bytes": 325534
+    },
+    "Scripts": {
+      "files": 161,
+      "bytes": 1748879
+    },
+    "Results": {
+      "files": 3,
+      "bytes": 32438
+    },
+    ".venv-app": {
+      "files": 9167,
+      "bytes": 83983045
+    }
+  },
+  "factory_game_packages": 55,
+  "factory_assets": {
+    "found": 55,
+    "bytes": 5232597,
+    "missing_packages": 0
+  }
+}

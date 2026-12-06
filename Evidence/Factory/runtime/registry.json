@@ -1,0 +1,255 @@
+{
+  "revision": "gen_31647d80ffaaf900",
+  "render_ceiling": 5,
+  "camera_presets": {
+    "front": [
+      [
+        0,
+        -690,
+        90
+      ],
+      50,
+      0
+    ],
+    "left": [
+      [
+        -380,
+        -370,
+        80
+      ],
+      57,
+      0
+    ],
+    "right": [
+      [
+        380,
+        -370,
+        80
+      ],
+      57,
+      0
+    ],
+    "rear": [
+      [
+        0,
+        165,
+        55
+      ],
+      100,
+      0
+    ],
+    "front_left": [
+      [
+        -240,
+        -570,
+        110
+      ],
+      53,
+      0
+    ],
+    "front_right": [
+      [
+        240,
+        -570,
+        110
+      ],
+      53,
+      0
+    ],
+    "rear_left": [
+      [
+        -190,
+        150,
+        70
+      ],
+      90,
+      0
+    ],
+    "rear_right": [
+      [
+        190,
+        150,
+        70
+      ],
+      90,
+      0
+    ],
+    "elevated_front": [
+      [
+        0,
+        -480,
+        350
+      ],
+      58,
+      0
+    ],
+    "elevated_side": [
+      [
+        320,
+        -260,
+        310
+      ],
+      65,
+      0
+    ],
+    "top_down": [
+      [
+        0,
+        -12,
+        480
+      ],
+      58,
+      0
+    ],
+    "low": [
+      [
+        30,
+        -520,
+        -165
+      ],
+      58,
+      0
+    ],
+    "bottom_up": [
+      [
+        70,
+        -250,
+        -190
+      ],
+      85,
+      0
+    ],
+    "ground": [
+      [
+        0,
+        -680,
+        -205
+      ],
+      58,
+      0
+    ],
+    "close": [
+      [
+        30,
+        -270,
+        35
+      ],
+      47,
+      0
+    ],
+    "medium": [
+      [
+        0,
+        -680,
+        80
+      ],
+      55,
+      0
+    ],
+    "wide": [
+      [
+        30,
+        -1150,
+        160
+      ],
+      70,
+      0
+    ],
+    "offcentre": [
+      [
+        200,
+        -650,
+        80
+      ],
+      62,
+      0
+    ],
+    "tilted": [
+      [
+        50,
+        -650,
+        100
+      ],
+      55,
+      12
+    ],
+    "partial": [
+      [
+        190,
+        -230,
+        45
+      ],
+      42,
+      0
+    ],
+    "obstructed": [
+      [
+        0,
+        -650,
+        70
+      ],
+      55,
+      0
+    ]
+  },
+  "camera_sequences": {
+    "left_centre_right": [
+      "left",
+      "front",
+      "right"
+    ],
+    "bottom_middle_top": [
+      "bottom_up",
+      "front",
+      "elevated_side"
+    ]
+  },
+  "ar_types": [
+    "multi_mesh_component_ghost",
+    "multi_component_ghost_assembly",
+    "exploded_virtual_component",
+    "competing_virtual_components"
+  ],
+  "virtual_controls": [
+    "presence",
+    "source_geometry",
+    "translation",
+    "rotation",
+    "scale",
+    "world_stale_tracking",
+    "camera_dependent_drift",
+    "depth_test",
+    "explosion_distance"
+  ],
+  "layers": [
+    "physical",
+    "environment_background",
+    "environment_foreground",
+    "optical",
+    "virtual_geometry",
+    "camera"
+  ],
+  "classification_policy": "AR-specific requires actual independently controlled virtual geometry. Non-AR visual tasks remain baseline controls.",
+  "dimensions": [
+    "physical_geometry",
+    "spatial_perspective",
+    "background_distraction",
+    "foreground_obstruction",
+    "optical_interference",
+    "lighting",
+    "transparency_reflections",
+    "fine_detail",
+    "physical_virtual_confusion",
+    "ar_registration",
+    "numerical",
+    "symbolic",
+    "logical",
+    "temporal",
+    "multi_image",
+    "surface_inspection",
+    "similar_object_discrimination",
+    "multiple_faults",
+    "uncertainty"
+  ],
+  "difficulty_policy": "Intended reasoning requirements, not empirically measured model difficulty."
+}

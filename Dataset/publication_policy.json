@@ -1,0 +1,36 @@
+{
+  "schema": "aag.publication-policy.v1",
+  "revision": "Public_04",
+  "eligible_tasks": 128,
+  "eligible_images": 134,
+  "offline_checks": 282,
+  "active_thumbnails": 110,
+  "local_preserved_tasks": 138,
+  "local_preserved_images": 144,
+  "excluded_task_ids": [
+    "u_2b81f39baf56c4990f76",
+    "u_5649f26ddeb8ab82651d",
+    "u_60577bd9b4dc06999d6b",
+    "u_81679ebd0970e3b2ca41",
+    "u_9d471d76211f944bcd38",
+    "u_afd2b4a58b7d326e5180",
+    "u_b6cea6677e472661f091",
+    "u_e6ea4371118969d0a1d8",
+    "u_ef758a1a18925d74ecf2",
+    "u_fe7a6cb561bdc18f88ca"
+  ],
+  "excluded_image_sha256": [
+    "0ad10169511b0504100643061dc5feba5eda6bf9937afdfb30c934e15fc423a4",
+    "4e134de91ac2c8f71ba34b08fd2dce8facc47093dc004152e1cf0e64a3d3d9a8",
+    "9d0ce4ce6e97cee351f1ca0dd7cd05d0726fd4312d5f3bdde5582a604f7a19da",
+    "5b4636e6fad0ce8a107a38450b1375624e354aa2c8244061ace2289fcb5a499e",
+    "d842a72634f02a5d7026fbd80cb7d79b690116ca42a021d1035b205ad643ff97",
+    "45e1e8380bd2deaa75fab309c5d4dcfa43612e21fcc579cc0b753ba7fc53b580",
+    "262f65f119269a17cded6607ec5fa5607ff45516b7c41458bcc0ba17cab27d1a",
+    "aa2650d976d7776d745714ee2dbba2aecc66e781f063219be233c69f37cd48dd",
+    "95dc2dac8467cb26f6184543b89d584580302964801365c817bcebc393c193b8",
+    "2d1d03cb2be1d7e2439447a816f47194bd05c779c09a096b8c83995d61720879"
+  ],
+  "reason": "Owner directs exclusion of Electrical Wire asset with AI usage marked No",
+  "original_images_and_answers_unchanged": true
+}

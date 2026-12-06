@@ -1,0 +1,5788 @@
+{
+  "level": "/Game/ARAssemblyGuard/Stage5C/Prototype_Aviation_Avionics",
+  "actor_count": 689,
+  "parts": {
+    "A01": {
+      "kind": "module",
+      "baseline_position_cm": [
+        175,
+        0,
+        60
+      ]
+    },
+    "A01_J2": {
+      "kind": "socket",
+      "baseline_position_cm": [
+        153,
+        -35,
+        55
+      ]
+    },
+    "A01_J1": {
+      "kind": "socket",
+      "baseline_position_cm": [
+        197,
+        -35,
+        55
+      ]
+    },
+    "A01_L": {
+      "kind": "indicator",
+      "baseline_position_cm": [
+        145,
+        -35,
+        73
+      ]
+    },
+    "A01_F1": {
+      "kind": "fastener",
+      "baseline_position_cm": [
+        142,
+        -35,
+        43
+      ]
+    },
+    "A01_F2": {
+      "kind": "fastener",
+      "baseline_position_cm": [
+        208,
+        -35,
+        43
+      ]
+    },
+    "A02": {
+      "kind": "module",
+      "baseline_position_cm": [
+        85,
+        0,
+        60
+      ]
+    },
+    "A02_J2": {
+      "kind": "socket",
+      "baseline_position_cm": [
+        63,
+        -35,
+        55
+      ]
+    },
+    "A02_J1": {
+      "kind": "socket",
+      "baseline_position_cm": [
+        107,
+        -35,
+        55
+      ]
+    },
+    "A02_L": {
+      "kind": "indicator",
+      "baseline_position_cm": [
+        55,
+        -35,
+        73
+      ]
+    },
+    "A02_F1": {
+      "kind": "fastener",
+      "baseline_position_cm": [
+        52,
+        -35,
+        43
+      ]
+    },
+    "A02_F2": {
+      "kind": "fastener",
+      "baseline_position_cm": [
+        118,
+        -35,
+        43
+      ]
+    },
+    "A03": {
+      "kind": "module",
+      "baseline_position_cm": [
+        175,
+        0,
+        120
+      ]
+    },
+    "A03_J2": {
+      "kind": "socket",
+      "baseline_position_cm": [
+        153,
+        -35,
+        115
+      ]
+    },
+    "A03_J1": {
+      "kind": "socket",
+      "baseline_position_cm": [
+        197,
+        -35,
+        115
+      ]
+    },
+    "A03_L": {
+      "kind": "indicator",
+      "baseline_position_cm": [
+        145,
+        -35,
+        133
+      ]
+    },
+    "A03_F1": {
+      "kind": "fastener",
+      "baseline_position_cm": [
+        142,
+        -35,
+        103
+      ]
+    },
+    "A03_F2": {
+      "kind": "fastener",
+      "baseline_position_cm": [
+        208,
+        -35,
+        103
+      ]
+    },
+    "A04": {
+      "kind": "module",
+      "baseline_position_cm": [
+        85,
+        0,
+        120
+      ]
+    },
+    "A04_J2": {
+      "kind": "socket",
+      "baseline_position_cm": [
+        63,
+        -35,
+        115
+      ]
+    },
+    "A04_J1": {
+      "kind": "socket",
+      "baseline_position_cm": [
+        107,
+        -35,
+        115
+      ]
+    },
+    "A04_L": {
+      "kind": "indicator",
+      "baseline_position_cm": [
+        55,
+        -35,
+        133
+      ]
+    },
+    "A04_F1": {
+      "kind": "fastener",
+      "baseline_position_cm": [
+        52,
+        -35,
+        103
+      ]
+    },
+    "A04_F2": {
+      "kind": "fastener",
+      "baseline_position_cm": [
+        118,
+        -35,
+        103
+      ]
+    },
+    "A05": {
+      "kind": "module",
+      "baseline_position_cm": [
+        175,
+        0,
+        180
+      ]
+    },
+    "A05_J2": {
+      "kind": "socket",
+      "baseline_position_cm": [
+        153,
+        -35,
+        175
+      ]
+    },
+    "A05_J1": {
+      "kind": "socket",
+      "baseline_position_cm": [
+        197,
+        -35,
+        175
+      ]
+    },
+    "A05_L": {
+      "kind": "indicator",
+      "baseline_position_cm": [
+        145,
+        -35,
+        193
+      ]
+    },
+    "A05_F1": {
+      "kind": "fastener",
+      "baseline_position_cm": [
+        142,
+        -35,
+        163
+      ]
+    },
+    "A05_F2": {
+      "kind": "fastener",
+      "baseline_position_cm": [
+        208,
+        -35,
+        163
+      ]
+    },
+    "A06": {
+      "kind": "module",
+      "baseline_position_cm": [
+        85,
+        0,
+        180
+      ]
+    },
+    "A06_J2": {
+      "kind": "socket",
+      "baseline_position_cm": [
+        63,
+        -35,
+        175
+      ]
+    },
+    "A06_J1": {
+      "kind": "socket",
+      "baseline_position_cm": [
+        107,
+        -35,
+        175
+      ]
+    },
+    "A06_L": {
+      "kind": "indicator",
+      "baseline_position_cm": [
+        55,
+        -35,
+        193
+      ]
+    },
+    "A06_F1": {
+      "kind": "fastener",
+      "baseline_position_cm": [
+        52,
+        -35,
+        163
+      ]
+    },
+    "A06_F2": {
+      "kind": "fastener",
+      "baseline_position_cm": [
+        118,
+        -35,
+        163
+      ]
+    },
+    "A07": {
+      "kind": "module",
+      "baseline_position_cm": [
+        175,
+        0,
+        240
+      ]
+    },
+    "A07_J2": {
+      "kind": "socket",
+      "baseline_position_cm": [
+        153,
+        -35,
+        235
+      ]
+    },
+    "A07_J1": {
+      "kind": "socket",
+      "baseline_position_cm": [
+        197,
+        -35,
+        235
+      ]
+    },
+    "A07_L": {
+      "kind": "indicator",
+      "baseline_position_cm": [
+        145,
+        -35,
+        253
+      ]
+    },
+    "A07_F1": {
+      "kind": "fastener",
+      "baseline_position_cm": [
+        142,
+        -35,
+        223
+      ]
+    },
+    "A07_F2": {
+      "kind": "fastener",
+      "baseline_position_cm": [
+        208,
+        -35,
+        223
+      ]
+    },
+    "A08": {
+      "kind": "module",
+      "baseline_position_cm": [
+        85,
+        0,
+        240
+      ]
+    },
+    "A08_J2": {
+      "kind": "socket",
+      "baseline_position_cm": [
+        63,
+        -35,
+        235
+      ]
+    },
+    "A08_J1": {
+      "kind": "socket",
+      "baseline_position_cm": [
+        107,
+        -35,
+        235
+      ]
+    },
+    "A08_L": {
+      "kind": "indicator",
+      "baseline_position_cm": [
+        55,
+        -35,
+        253
+      ]
+    },
+    "A08_F1": {
+      "kind": "fastener",
+      "baseline_position_cm": [
+        52,
+        -35,
+        223
+      ]
+    },
+    "A08_F2": {
+      "kind": "fastener",
+      "baseline_position_cm": [
+        118,
+        -35,
+        223
+      ]
+    },
+    "B01": {
+      "kind": "module",
+      "baseline_position_cm": [
+        -85,
+        0,
+        60
+      ]
+    },
+    "B01_J2": {
+      "kind": "socket",
+      "baseline_position_cm": [
+        -107,
+        -35,
+        55
+      ]
+    },
+    "B01_J1": {
+      "kind": "socket",
+      "baseline_position_cm": [
+        -63,
+        -35,
+        55
+      ]
+    },
+    "B01_L": {
+      "kind": "indicator",
+      "baseline_position_cm": [
+        -115,
+        -35,
+        73
+      ]
+    },
+    "B01_F1": {
+      "kind": "fastener",
+      "baseline_position_cm": [
+        -118,
+        -35,
+        43
+      ]
+    },
+    "B01_F2": {
+      "kind": "fastener",
+      "baseline_position_cm": [
+        -52,
+        -35,
+        43
+      ]
+    },
+    "B02": {
+      "kind": "module",
+      "baseline_position_cm": [
+        -175,
+        0,
+        60
+      ]
+    },
+    "B02_J2": {
+      "kind": "socket",
+      "baseline_position_cm": [
+        -197,
+        -35,
+        55
+      ]
+    },
+    "B02_J1": {
+      "kind": "socket",
+      "baseline_position_cm": [
+        -153,
+        -35,
+        55
+      ]
+    },
+    "B02_L": {
+      "kind": "indicator",
+      "baseline_position_cm": [
+        -205,
+        -35,
+        73
+      ]
+    },
+    "B02_F1": {
+      "kind": "fastener",
+      "baseline_position_cm": [
+        -208,
+        -35,
+        43
+      ]
+    },
+    "B02_F2": {
+      "kind": "fastener",
+      "baseline_position_cm": [
+        -142,
+        -35,
+        43
+      ]
+    },
+    "B03": {
+      "kind": "module",
+      "baseline_position_cm": [
+        -85,
+        0,
+        120
+      ]
+    },
+    "B03_J2": {
+      "kind": "socket",
+      "baseline_position_cm": [
+        -107,
+        -35,
+        115
+      ]
+    },
+    "B03_J1": {
+      "kind": "socket",
+      "baseline_position_cm": [
+        -63,
+        -35,
+        115
+      ]
+    },
+    "B03_L": {
+      "kind": "indicator",
+      "baseline_position_cm": [
+        -115,
+        -35,
+        133
+      ]
+    },
+    "B03_F1": {
+      "kind": "fastener",
+      "baseline_position_cm": [
+        -118,
+        -35,
+        103
+      ]
+    },
+    "B03_F2": {
+      "kind": "fastener",
+      "baseline_position_cm": [
+        -52,
+        -35,
+        103
+      ]
+    },
+    "B04": {
+      "kind": "module",
+      "baseline_position_cm": [
+        -175,
+        0,
+        120
+      ]
+    },
+    "B04_J2": {
+      "kind": "socket",
+      "baseline_position_cm": [
+        -197,
+        -35,
+        115
+      ]
+    },
+    "B04_J1": {
+      "kind": "socket",
+      "baseline_position_cm": [
+        -153,
+        -35,
+        115
+      ]
+    },
+    "B04_L": {
+      "kind": "indicator",
+      "baseline_position_cm": [
+        -205,
+        -35,
+        133
+      ]
+    },
+    "B04_F1": {
+      "kind": "fastener",
+      "baseline_position_cm": [
+        -208,
+        -35,
+        103
+      ]
+    },
+    "B04_F2": {
+      "kind": "fastener",
+      "baseline_position_cm": [
+        -142,
+        -35,
+        103
+      ]
+    },
+    "B05": {
+      "kind": "module",
+      "baseline_position_cm": [
+        -85,
+        0,
+        180
+      ]
+    },
+    "B05_J2": {
+      "kind": "socket",
+      "baseline_position_cm": [
+        -107,
+        -35,
+        175
+      ]
+    },
+    "B05_J1": {
+      "kind": "socket",
+      "baseline_position_cm": [
+        -63,
+        -35,
+        175
+      ]
+    },
+    "B05_L": {
+      "kind": "indicator",
+      "baseline_position_cm": [
+        -115,
+        -35,
+        193
+      ]
+    },
+    "B05_F1": {
+      "kind": "fastener",
+      "baseline_position_cm": [
+        -118,
+        -35,
+        163
+      ]
+    },
+    "B05_F2": {
+      "kind": "fastener",
+      "baseline_position_cm": [
+        -52,
+        -35,
+        163
+      ]
+    },
+    "B06": {
+      "kind": "module",
+      "baseline_position_cm": [
+        -175,
+        0,
+        180
+      ]
+    },
+    "B06_J2": {
+      "kind": "socket",
+      "baseline_position_cm": [
+        -197,
+        -35,
+        175
+      ]
+    },
+    "B06_J1": {
+      "kind": "socket",
+      "baseline_position_cm": [
+        -153,
+        -35,
+        175
+      ]
+    },
+    "B06_L": {
+      "kind": "indicator",
+      "baseline_position_cm": [
+        -205,
+        -35,
+        193
+      ]
+    },
+    "B06_F1": {
+      "kind": "fastener",
+      "baseline_position_cm": [
+        -208,
+        -35,
+        163
+      ]
+    },
+    "B06_F2": {
+      "kind": "fastener",
+      "baseline_position_cm": [
+        -142,
+        -35,
+        163
+      ]
+    },
+    "B07": {
+      "kind": "module",
+      "baseline_position_cm": [
+        -85,
+        0,
+        240
+      ]
+    },
+    "B07_J2": {
+      "kind": "socket",
+      "baseline_position_cm": [
+        -107,
+        -35,
+        235
+      ]
+    },
+    "B07_J1": {
+      "kind": "socket",
+      "baseline_position_cm": [
+        -63,
+        -35,
+        235
+      ]
+    },
+    "B07_L": {
+      "kind": "indicator",
+      "baseline_position_cm": [
+        -115,
+        -35,
+        253
+      ]
+    },
+    "B07_F1": {
+      "kind": "fastener",
+      "baseline_position_cm": [
+        -118,
+        -35,
+        223
+      ]
+    },
+    "B07_F2": {
+      "kind": "fastener",
+      "baseline_position_cm": [
+        -52,
+        -35,
+        223
+      ]
+    },
+    "B08": {
+      "kind": "module",
+      "baseline_position_cm": [
+        -175,
+        0,
+        240
+      ]
+    },
+    "B08_J2": {
+      "kind": "socket",
+      "baseline_position_cm": [
+        -197,
+        -35,
+        235
+      ]
+    },
+    "B08_J1": {
+      "kind": "socket",
+      "baseline_position_cm": [
+        -153,
+        -35,
+        235
+      ]
+    },
+    "B08_L": {
+      "kind": "indicator",
+      "baseline_position_cm": [
+        -205,
+        -35,
+        253
+      ]
+    },
+    "B08_F1": {
+      "kind": "fastener",
+      "baseline_position_cm": [
+        -208,
+        -35,
+        223
+      ]
+    },
+    "B08_F2": {
+      "kind": "fastener",
+      "baseline_position_cm": [
+        -142,
+        -35,
+        223
+      ]
+    },
+    "H01": {
+      "kind": "harness",
+      "baseline_position_cm": [
+        0,
+        0,
+        0
+      ]
+    },
+    "H01_source": {
+      "kind": "plug",
+      "baseline_position_cm": [
+        0,
+        0,
+        0
+      ]
+    },
+    "H01_destination": {
+      "kind": "plug",
+      "baseline_position_cm": [
+        0,
+        0,
+        0
+      ]
+    },
+    "H02": {
+      "kind": "harness",
+      "baseline_position_cm": [
+        0,
+        0,
+        0
+      ]
+    },
+    "H02_source": {
+      "kind": "plug",
+      "baseline_position_cm": [
+        0,
+        0,
+        0
+      ]
+    },
+    "H02_destination": {
+      "kind": "plug",
+      "baseline_position_cm": [
+        0,
+        0,
+        0
+      ]
+    },
+    "H03": {
+      "kind": "harness",
+      "baseline_position_cm": [
+        0,
+        0,
+        0
+      ]
+    },
+    "H03_source": {
+      "kind": "plug",
+      "baseline_position_cm": [
+        0,
+        0,
+        0
+      ]
+    },
+    "H03_destination": {
+      "kind": "plug",
+      "baseline_position_cm": [
+        0,
+        0,
+        0
+      ]
+    },
+    "H04": {
+      "kind": "harness",
+      "baseline_position_cm": [
+        0,
+        0,
+        0
+      ]
+    },
+    "H04_source": {
+      "kind": "plug",
+      "baseline_position_cm": [
+        0,
+        0,
+        0
+      ]
+    },
+    "H04_destination": {
+      "kind": "plug",
+      "baseline_position_cm": [
+        0,
+        0,
+        0
+      ]
+    },
+    "H05": {
+      "kind": "harness",
+      "baseline_position_cm": [
+        0,
+        0,
+        0
+      ]
+    },
+    "H05_source": {
+      "kind": "plug",
+      "baseline_position_cm": [
+        0,
+        0,
+        0
+      ]
+    },
+    "H05_destination": {
+      "kind": "plug",
+      "baseline_position_cm": [
+        0,
+        0,
+        0
+      ]
+    },
+    "H06": {
+      "kind": "harness",
+      "baseline_position_cm": [
+        0,
+        0,
+        0
+      ]
+    },
+    "H06_source": {
+      "kind": "plug",
+      "baseline_position_cm": [
+        0,
+        0,
+        0
+      ]
+    },
+    "H06_destination": {
+      "kind": "plug",
+      "baseline_position_cm": [
+        0,
+        0,
+        0
+      ]
+    },
+    "H07": {
+      "kind": "harness",
+      "baseline_position_cm": [
+        0,
+        0,
+        0
+      ]
+    },
+    "H07_source": {
+      "kind": "plug",
+      "baseline_position_cm": [
+        0,
+        0,
+        0
+      ]
+    },
+    "H07_destination": {
+      "kind": "plug",
+      "baseline_position_cm": [
+        0,
+        0,
+        0
+      ]
+    },
+    "H08": {
+      "kind": "harness",
+      "baseline_position_cm": [
+        0,
+        0,
+        0
+      ]
+    },
+    "H08_source": {
+      "kind": "plug",
+      "baseline_position_cm": [
+        0,
+        0,
+        0
+      ]
+    },
+    "H08_destination": {
+      "kind": "plug",
+      "baseline_position_cm": [
+        0,
+        0,
+        0
+      ]
+    },
+    "H09": {
+      "kind": "harness",
+      "baseline_position_cm": [
+        0,
+        0,
+        0
+      ]
+    },
+    "H09_source": {
+      "kind": "plug",
+      "baseline_position_cm": [
+        0,
+        0,
+        0
+      ]
+    },
+    "H09_destination": {
+      "kind": "plug",
+      "baseline_position_cm": [
+        0,
+        0,
+        0
+      ]
+    },
+    "H10": {
+      "kind": "harness",
+      "baseline_position_cm": [
+        0,
+        0,
+        0
+      ]
+    },
+    "H10_source": {
+      "kind": "plug",
+      "baseline_position_cm": [
+        0,
+        0,
+        0
+      ]
+    },
+    "H10_destination": {
+      "kind": "plug",
+      "baseline_position_cm": [
+        0,
+        0,
+        0
+      ]
+    },
+    "H11": {
+      "kind": "harness",
+      "baseline_position_cm": [
+        0,
+        0,
+        0
+      ]
+    },
+    "H11_source": {
+      "kind": "plug",
+      "baseline_position_cm": [
+        0,
+        0,
+        0
+      ]
+    },
+    "H11_destination": {
+      "kind": "plug",
+      "baseline_position_cm": [
+        0,
+        0,
+        0
+      ]
+    },
+    "H12": {
+      "kind": "harness",
+      "baseline_position_cm": [
+        0,
+        0,
+        0
+      ]
+    },
+    "H12_source": {
+      "kind": "plug",
+      "baseline_position_cm": [
+        0,
+        0,
+        0
+      ]
+    },
+    "H12_destination": {
+      "kind": "plug",
+      "baseline_position_cm": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "ports": {
+    "A01_J2": {
+      "parent": "A01"
+    },
+    "A01_J1": {
+      "parent": "A01"
+    },
+    "A02_J2": {
+      "parent": "A02"
+    },
+    "A02_J1": {
+      "parent": "A02"
+    },
+    "A03_J2": {
+      "parent": "A03"
+    },
+    "A03_J1": {
+      "parent": "A03"
+    },
+    "A04_J2": {
+      "parent": "A04"
+    },
+    "A04_J1": {
+      "parent": "A04"
+    },
+    "A05_J2": {
+      "parent": "A05"
+    },
+    "A05_J1": {
+      "parent": "A05"
+    },
+    "A06_J2": {
+      "parent": "A06"
+    },
+    "A06_J1": {
+      "parent": "A06"
+    },
+    "A07_J2": {
+      "parent": "A07"
+    },
+    "A07_J1": {
+      "parent": "A07"
+    },
+    "A08_J2": {
+      "parent": "A08"
+    },
+    "A08_J1": {
+      "parent": "A08"
+    },
+    "B01_J2": {
+      "parent": "B01"
+    },
+    "B01_J1": {
+      "parent": "B01"
+    },
+    "B02_J2": {
+      "parent": "B02"
+    },
+    "B02_J1": {
+      "parent": "B02"
+    },
+    "B03_J2": {
+      "parent": "B03"
+    },
+    "B03_J1": {
+      "parent": "B03"
+    },
+    "B04_J2": {
+      "parent": "B04"
+    },
+    "B04_J1": {
+      "parent": "B04"
+    },
+    "B05_J2": {
+      "parent": "B05"
+    },
+    "B05_J1": {
+      "parent": "B05"
+    },
+    "B06_J2": {
+      "parent": "B06"
+    },
+    "B06_J1": {
+      "parent": "B06"
+    },
+    "B07_J2": {
+      "parent": "B07"
+    },
+    "B07_J1": {
+      "parent": "B07"
+    },
+    "B08_J2": {
+      "parent": "B08"
+    },
+    "B08_J1": {
+      "parent": "B08"
+    }
+  },
+  "lamps": {
+    "A01_L": true,
+    "A02_L": true,
+    "A03_L": true,
+    "A04_L": true,
+    "A05_L": true,
+    "A06_L": true,
+    "A07_L": true,
+    "A08_L": true,
+    "B01_L": true,
+    "B02_L": true,
+    "B03_L": true,
+    "B04_L": true,
+    "B05_L": true,
+    "B06_L": true,
+    "B07_L": true,
+    "B08_L": true
+  },
+  "cameras": [
+    "Camera_front",
+    "Camera_angle",
+    "Camera_detail"
+  ],
+  "rules": {
+    "notice": "Fictional assembly, not certified aviation equipment or actual maintenance instructions.",
+    "required_parts": [
+      "A01",
+      "A01_J2",
+      "A01_J1",
+      "A01_L",
+      "A01_F1",
+      "A01_F2",
+      "A02",
+      "A02_J2",
+      "A02_J1",
+      "A02_L",
+      "A02_F1",
+      "A02_F2",
+      "A03",
+      "A03_J2",
+      "A03_J1",
+      "A03_L",
+      "A03_F1",
+      "A03_F2",
+      "A04",
+      "A04_J2",
+      "A04_J1",
+      "A04_L",
+      "A04_F1",
+      "A04_F2",
+      "A05",
+      "A05_J2",
+      "A05_J1",
+      "A05_L",
+      "A05_F1",
+      "A05_F2",
+      "A06",
+      "A06_J2",
+      "A06_J1",
+      "A06_L",
+      "A06_F1",
+      "A06_F2",
+      "A07",
+      "A07_J2",
+      "A07_J1",
+      "A07_L",
+      "A07_F1",
+      "A07_F2",
+      "A08",
+      "A08_J2",
+      "A08_J1",
+      "A08_L",
+      "A08_F1",
+      "A08_F2",
+      "B01",
+      "B01_J2",
+      "B01_J1",
+      "B01_L",
+      "B01_F1",
+      "B01_F2",
+      "B02",
+      "B02_J2",
+      "B02_J1",
+      "B02_L",
+      "B02_F1",
+      "B02_F2",
+      "B03",
+      "B03_J2",
+      "B03_J1",
+      "B03_L",
+      "B03_F1",
+      "B03_F2",
+      "B04",
+      "B04_J2",
+      "B04_J1",
+      "B04_L",
+      "B04_F1",
+      "B04_F2",
+      "B05",
+      "B05_J2",
+      "B05_J1",
+      "B05_L",
+      "B05_F1",
+      "B05_F2",
+      "B06",
+      "B06_J2",
+      "B06_J1",
+      "B06_L",
+      "B06_F1",
+      "B06_F2",
+      "B07",
+      "B07_J2",
+      "B07_J1",
+      "B07_L",
+      "B07_F1",
+      "B07_F2",
+      "B08",
+      "B08_J2",
+      "B08_J1",
+      "B08_L",
+      "B08_F1",
+      "B08_F2",
+      "H01",
+      "H01_source",
+      "H01_destination",
+      "H02",
+      "H02_source",
+      "H02_destination",
+      "H03",
+      "H03_source",
+      "H03_destination",
+      "H04",
+      "H04_source",
+      "H04_destination",
+      "H05",
+      "H05_source",
+      "H05_destination",
+      "H06",
+      "H06_source",
+      "H06_destination",
+      "H07",
+      "H07_source",
+      "H07_destination",
+      "H08",
+      "H08_source",
+      "H08_destination",
+      "H09",
+      "H09_source",
+      "H09_destination",
+      "H10",
+      "H10_source",
+      "H10_destination",
+      "H11",
+      "H11_source",
+      "H11_destination",
+      "H12",
+      "H12_source",
+      "H12_destination"
+    ],
+    "nominal_transforms": {
+      "A01": {
+        "location": [
+          175.0,
+          0.0,
+          60.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": null,
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:A01"
+        ],
+        "label": "AAG_A01",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "A01_J2": {
+        "location": [
+          153.0,
+          -35.0,
+          55.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "A01",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:A01_J2"
+        ],
+        "label": "AAG_A01_J2",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "A01_J1": {
+        "location": [
+          197.0,
+          -35.0,
+          55.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "A01",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:A01_J1"
+        ],
+        "label": "AAG_A01_J1",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "A01_L": {
+        "location": [
+          145.0,
+          -35.0,
+          73.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "A01",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:A01_L"
+        ],
+        "label": "AAG_A01_L",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "A01_F1": {
+        "location": [
+          142.0,
+          -35.0,
+          43.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "A01",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:A01_F1"
+        ],
+        "label": "AAG_A01_F1",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "A01_F2": {
+        "location": [
+          208.0,
+          -35.0,
+          43.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "A01",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:A01_F2"
+        ],
+        "label": "AAG_A01_F2",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "A02": {
+        "location": [
+          85.0,
+          0.0,
+          60.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": null,
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:A02"
+        ],
+        "label": "AAG_A02",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "A02_J2": {
+        "location": [
+          63.0,
+          -35.0,
+          55.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "A02",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:A02_J2"
+        ],
+        "label": "AAG_A02_J2",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "A02_J1": {
+        "location": [
+          107.0,
+          -35.0,
+          55.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "A02",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:A02_J1"
+        ],
+        "label": "AAG_A02_J1",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "A02_L": {
+        "location": [
+          55.0,
+          -35.0,
+          73.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "A02",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:A02_L"
+        ],
+        "label": "AAG_A02_L",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "A02_F1": {
+        "location": [
+          52.0,
+          -35.0,
+          43.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "A02",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:A02_F1"
+        ],
+        "label": "AAG_A02_F1",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "A02_F2": {
+        "location": [
+          118.0,
+          -35.0,
+          43.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "A02",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:A02_F2"
+        ],
+        "label": "AAG_A02_F2",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "A03": {
+        "location": [
+          175.0,
+          0.0,
+          120.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": null,
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:A03"
+        ],
+        "label": "AAG_A03",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "A03_J2": {
+        "location": [
+          153.0,
+          -35.0,
+          115.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "A03",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:A03_J2"
+        ],
+        "label": "AAG_A03_J2",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "A03_J1": {
+        "location": [
+          197.0,
+          -35.0,
+          115.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "A03",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:A03_J1"
+        ],
+        "label": "AAG_A03_J1",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "A03_L": {
+        "location": [
+          145.0,
+          -35.0,
+          133.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "A03",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:A03_L"
+        ],
+        "label": "AAG_A03_L",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "A03_F1": {
+        "location": [
+          142.0,
+          -35.0,
+          103.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "A03",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:A03_F1"
+        ],
+        "label": "AAG_A03_F1",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "A03_F2": {
+        "location": [
+          208.0,
+          -35.0,
+          103.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "A03",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:A03_F2"
+        ],
+        "label": "AAG_A03_F2",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "A04": {
+        "location": [
+          85.0,
+          0.0,
+          120.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": null,
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:A04"
+        ],
+        "label": "AAG_A04",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "A04_J2": {
+        "location": [
+          63.0,
+          -35.0,
+          115.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "A04",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:A04_J2"
+        ],
+        "label": "AAG_A04_J2",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "A04_J1": {
+        "location": [
+          107.0,
+          -35.0,
+          115.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "A04",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:A04_J1"
+        ],
+        "label": "AAG_A04_J1",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "A04_L": {
+        "location": [
+          55.0,
+          -35.0,
+          133.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "A04",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:A04_L"
+        ],
+        "label": "AAG_A04_L",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "A04_F1": {
+        "location": [
+          52.0,
+          -35.0,
+          103.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "A04",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:A04_F1"
+        ],
+        "label": "AAG_A04_F1",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "A04_F2": {
+        "location": [
+          118.0,
+          -35.0,
+          103.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "A04",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:A04_F2"
+        ],
+        "label": "AAG_A04_F2",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "A05": {
+        "location": [
+          175.0,
+          0.0,
+          180.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": null,
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:A05"
+        ],
+        "label": "AAG_A05",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "A05_J2": {
+        "location": [
+          153.0,
+          -35.0,
+          175.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "A05",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:A05_J2"
+        ],
+        "label": "AAG_A05_J2",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "A05_J1": {
+        "location": [
+          197.0,
+          -35.0,
+          175.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "A05",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:A05_J1"
+        ],
+        "label": "AAG_A05_J1",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "A05_L": {
+        "location": [
+          145.0,
+          -35.0,
+          193.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "A05",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:A05_L"
+        ],
+        "label": "AAG_A05_L",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "A05_F1": {
+        "location": [
+          142.0,
+          -35.0,
+          163.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "A05",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:A05_F1"
+        ],
+        "label": "AAG_A05_F1",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "A05_F2": {
+        "location": [
+          208.0,
+          -35.0,
+          163.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "A05",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:A05_F2"
+        ],
+        "label": "AAG_A05_F2",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "A06": {
+        "location": [
+          85.0,
+          0.0,
+          180.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": null,
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:A06"
+        ],
+        "label": "AAG_A06",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "A06_J2": {
+        "location": [
+          63.0,
+          -35.0,
+          175.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "A06",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:A06_J2"
+        ],
+        "label": "AAG_A06_J2",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "A06_J1": {
+        "location": [
+          107.0,
+          -35.0,
+          175.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "A06",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:A06_J1"
+        ],
+        "label": "AAG_A06_J1",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "A06_L": {
+        "location": [
+          55.0,
+          -35.0,
+          193.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "A06",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:A06_L"
+        ],
+        "label": "AAG_A06_L",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "A06_F1": {
+        "location": [
+          52.0,
+          -35.0,
+          163.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "A06",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:A06_F1"
+        ],
+        "label": "AAG_A06_F1",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "A06_F2": {
+        "location": [
+          118.0,
+          -35.0,
+          163.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "A06",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:A06_F2"
+        ],
+        "label": "AAG_A06_F2",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "A07": {
+        "location": [
+          175.0,
+          0.0,
+          240.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": null,
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:A07"
+        ],
+        "label": "AAG_A07",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "A07_J2": {
+        "location": [
+          153.0,
+          -35.0,
+          235.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "A07",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:A07_J2"
+        ],
+        "label": "AAG_A07_J2",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "A07_J1": {
+        "location": [
+          197.0,
+          -35.0,
+          235.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "A07",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:A07_J1"
+        ],
+        "label": "AAG_A07_J1",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "A07_L": {
+        "location": [
+          145.0,
+          -35.0,
+          253.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "A07",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:A07_L"
+        ],
+        "label": "AAG_A07_L",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "A07_F1": {
+        "location": [
+          142.0,
+          -35.0,
+          223.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "A07",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:A07_F1"
+        ],
+        "label": "AAG_A07_F1",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "A07_F2": {
+        "location": [
+          208.0,
+          -35.0,
+          223.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "A07",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:A07_F2"
+        ],
+        "label": "AAG_A07_F2",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "A08": {
+        "location": [
+          85.0,
+          0.0,
+          240.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": null,
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:A08"
+        ],
+        "label": "AAG_A08",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "A08_J2": {
+        "location": [
+          63.0,
+          -35.0,
+          235.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "A08",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:A08_J2"
+        ],
+        "label": "AAG_A08_J2",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "A08_J1": {
+        "location": [
+          107.0,
+          -35.0,
+          235.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "A08",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:A08_J1"
+        ],
+        "label": "AAG_A08_J1",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "A08_L": {
+        "location": [
+          55.0,
+          -35.0,
+          253.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "A08",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:A08_L"
+        ],
+        "label": "AAG_A08_L",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "A08_F1": {
+        "location": [
+          52.0,
+          -35.0,
+          223.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "A08",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:A08_F1"
+        ],
+        "label": "AAG_A08_F1",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "A08_F2": {
+        "location": [
+          118.0,
+          -35.0,
+          223.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "A08",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:A08_F2"
+        ],
+        "label": "AAG_A08_F2",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "B01": {
+        "location": [
+          -85.0,
+          0.0,
+          60.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": null,
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:B01"
+        ],
+        "label": "AAG_B01",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "B01_J2": {
+        "location": [
+          -107.0,
+          -35.0,
+          55.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "B01",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:B01_J2"
+        ],
+        "label": "AAG_B01_J2",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "B01_J1": {
+        "location": [
+          -63.0,
+          -35.0,
+          55.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "B01",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:B01_J1"
+        ],
+        "label": "AAG_B01_J1",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "B01_L": {
+        "location": [
+          -115.0,
+          -35.0,
+          73.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "B01",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:B01_L"
+        ],
+        "label": "AAG_B01_L",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "B01_F1": {
+        "location": [
+          -118.0,
+          -35.0,
+          43.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "B01",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:B01_F1"
+        ],
+        "label": "AAG_B01_F1",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "B01_F2": {
+        "location": [
+          -52.0,
+          -35.0,
+          43.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "B01",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:B01_F2"
+        ],
+        "label": "AAG_B01_F2",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "B02": {
+        "location": [
+          -175.0,
+          0.0,
+          60.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": null,
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:B02"
+        ],
+        "label": "AAG_B02",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "B02_J2": {
+        "location": [
+          -197.0,
+          -35.0,
+          55.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "B02",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:B02_J2"
+        ],
+        "label": "AAG_B02_J2",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "B02_J1": {
+        "location": [
+          -153.0,
+          -35.0,
+          55.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "B02",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:B02_J1"
+        ],
+        "label": "AAG_B02_J1",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "B02_L": {
+        "location": [
+          -205.0,
+          -35.0,
+          73.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "B02",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:B02_L"
+        ],
+        "label": "AAG_B02_L",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "B02_F1": {
+        "location": [
+          -208.0,
+          -35.0,
+          43.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "B02",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:B02_F1"
+        ],
+        "label": "AAG_B02_F1",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "B02_F2": {
+        "location": [
+          -142.0,
+          -35.0,
+          43.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "B02",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:B02_F2"
+        ],
+        "label": "AAG_B02_F2",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "B03": {
+        "location": [
+          -85.0,
+          0.0,
+          120.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": null,
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:B03"
+        ],
+        "label": "AAG_B03",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "B03_J2": {
+        "location": [
+          -107.0,
+          -35.0,
+          115.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "B03",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:B03_J2"
+        ],
+        "label": "AAG_B03_J2",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "B03_J1": {
+        "location": [
+          -63.0,
+          -35.0,
+          115.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "B03",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:B03_J1"
+        ],
+        "label": "AAG_B03_J1",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "B03_L": {
+        "location": [
+          -115.0,
+          -35.0,
+          133.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "B03",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:B03_L"
+        ],
+        "label": "AAG_B03_L",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "B03_F1": {
+        "location": [
+          -118.0,
+          -35.0,
+          103.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "B03",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:B03_F1"
+        ],
+        "label": "AAG_B03_F1",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "B03_F2": {
+        "location": [
+          -52.0,
+          -35.0,
+          103.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "B03",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:B03_F2"
+        ],
+        "label": "AAG_B03_F2",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "B04": {
+        "location": [
+          -175.0,
+          0.0,
+          120.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": null,
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:B04"
+        ],
+        "label": "AAG_B04",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "B04_J2": {
+        "location": [
+          -197.0,
+          -35.0,
+          115.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "B04",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:B04_J2"
+        ],
+        "label": "AAG_B04_J2",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "B04_J1": {
+        "location": [
+          -153.0,
+          -35.0,
+          115.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "B04",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:B04_J1"
+        ],
+        "label": "AAG_B04_J1",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "B04_L": {
+        "location": [
+          -205.0,
+          -35.0,
+          133.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "B04",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:B04_L"
+        ],
+        "label": "AAG_B04_L",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "B04_F1": {
+        "location": [
+          -208.0,
+          -35.0,
+          103.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "B04",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:B04_F1"
+        ],
+        "label": "AAG_B04_F1",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "B04_F2": {
+        "location": [
+          -142.0,
+          -35.0,
+          103.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "B04",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:B04_F2"
+        ],
+        "label": "AAG_B04_F2",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "B05": {
+        "location": [
+          -85.0,
+          0.0,
+          180.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": null,
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:B05"
+        ],
+        "label": "AAG_B05",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "B05_J2": {
+        "location": [
+          -107.0,
+          -35.0,
+          175.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "B05",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:B05_J2"
+        ],
+        "label": "AAG_B05_J2",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "B05_J1": {
+        "location": [
+          -63.0,
+          -35.0,
+          175.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "B05",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:B05_J1"
+        ],
+        "label": "AAG_B05_J1",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "B05_L": {
+        "location": [
+          -115.0,
+          -35.0,
+          193.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "B05",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:B05_L"
+        ],
+        "label": "AAG_B05_L",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "B05_F1": {
+        "location": [
+          -118.0,
+          -35.0,
+          163.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "B05",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:B05_F1"
+        ],
+        "label": "AAG_B05_F1",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "B05_F2": {
+        "location": [
+          -52.0,
+          -35.0,
+          163.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "B05",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:B05_F2"
+        ],
+        "label": "AAG_B05_F2",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "B06": {
+        "location": [
+          -175.0,
+          0.0,
+          180.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": null,
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:B06"
+        ],
+        "label": "AAG_B06",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "B06_J2": {
+        "location": [
+          -197.0,
+          -35.0,
+          175.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "B06",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:B06_J2"
+        ],
+        "label": "AAG_B06_J2",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "B06_J1": {
+        "location": [
+          -153.0,
+          -35.0,
+          175.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "B06",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:B06_J1"
+        ],
+        "label": "AAG_B06_J1",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "B06_L": {
+        "location": [
+          -205.0,
+          -35.0,
+          193.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "B06",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:B06_L"
+        ],
+        "label": "AAG_B06_L",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "B06_F1": {
+        "location": [
+          -208.0,
+          -35.0,
+          163.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "B06",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:B06_F1"
+        ],
+        "label": "AAG_B06_F1",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "B06_F2": {
+        "location": [
+          -142.0,
+          -35.0,
+          163.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "B06",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:B06_F2"
+        ],
+        "label": "AAG_B06_F2",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "B07": {
+        "location": [
+          -85.0,
+          0.0,
+          240.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": null,
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:B07"
+        ],
+        "label": "AAG_B07",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "B07_J2": {
+        "location": [
+          -107.0,
+          -35.0,
+          235.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "B07",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:B07_J2"
+        ],
+        "label": "AAG_B07_J2",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "B07_J1": {
+        "location": [
+          -63.0,
+          -35.0,
+          235.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "B07",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:B07_J1"
+        ],
+        "label": "AAG_B07_J1",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "B07_L": {
+        "location": [
+          -115.0,
+          -35.0,
+          253.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "B07",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:B07_L"
+        ],
+        "label": "AAG_B07_L",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "B07_F1": {
+        "location": [
+          -118.0,
+          -35.0,
+          223.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "B07",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:B07_F1"
+        ],
+        "label": "AAG_B07_F1",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "B07_F2": {
+        "location": [
+          -52.0,
+          -35.0,
+          223.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "B07",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:B07_F2"
+        ],
+        "label": "AAG_B07_F2",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "B08": {
+        "location": [
+          -175.0,
+          0.0,
+          240.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": null,
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:B08"
+        ],
+        "label": "AAG_B08",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "B08_J2": {
+        "location": [
+          -197.0,
+          -35.0,
+          235.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "B08",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:B08_J2"
+        ],
+        "label": "AAG_B08_J2",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "B08_J1": {
+        "location": [
+          -153.0,
+          -35.0,
+          235.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "B08",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:B08_J1"
+        ],
+        "label": "AAG_B08_J1",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "B08_L": {
+        "location": [
+          -205.0,
+          -35.0,
+          253.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "B08",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:B08_L"
+        ],
+        "label": "AAG_B08_L",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "B08_F1": {
+        "location": [
+          -208.0,
+          -35.0,
+          223.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "B08",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:B08_F1"
+        ],
+        "label": "AAG_B08_F1",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "B08_F2": {
+        "location": [
+          -142.0,
+          -35.0,
+          223.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "B08",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:B08_F2"
+        ],
+        "label": "AAG_B08_F2",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "H01": {
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": null,
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:H01"
+        ],
+        "label": "AAG_H01",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "H01_source": {
+        "location": [
+          197.0,
+          -43.0,
+          55.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "H01",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:H01_source"
+        ],
+        "label": "AAG_H01_source",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "H01_destination": {
+        "location": [
+          -197.0,
+          -43.0,
+          55.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "H01",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:H01_destination"
+        ],
+        "label": "AAG_H01_destination",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "H02": {
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": null,
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:H02"
+        ],
+        "label": "AAG_H02",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "H02_source": {
+        "location": [
+          107.0,
+          -43.0,
+          55.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "H02",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:H02_source"
+        ],
+        "label": "AAG_H02_source",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "H02_destination": {
+        "location": [
+          -107.0,
+          -43.0,
+          115.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "H02",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:H02_destination"
+        ],
+        "label": "AAG_H02_destination",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "H03": {
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": null,
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:H03"
+        ],
+        "label": "AAG_H03",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "H03_source": {
+        "location": [
+          197.0,
+          -43.0,
+          115.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "H03",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:H03_source"
+        ],
+        "label": "AAG_H03_source",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "H03_destination": {
+        "location": [
+          -197.0,
+          -43.0,
+          115.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "H03",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:H03_destination"
+        ],
+        "label": "AAG_H03_destination",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "H04": {
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": null,
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:H04"
+        ],
+        "label": "AAG_H04",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "H04_source": {
+        "location": [
+          107.0,
+          -43.0,
+          115.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "H04",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:H04_source"
+        ],
+        "label": "AAG_H04_source",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "H04_destination": {
+        "location": [
+          -107.0,
+          -43.0,
+          175.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "H04",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:H04_destination"
+        ],
+        "label": "AAG_H04_destination",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "H05": {
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": null,
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:H05"
+        ],
+        "label": "AAG_H05",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "H05_source": {
+        "location": [
+          197.0,
+          -43.0,
+          175.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "H05",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:H05_source"
+        ],
+        "label": "AAG_H05_source",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "H05_destination": {
+        "location": [
+          -197.0,
+          -43.0,
+          175.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "H05",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:H05_destination"
+        ],
+        "label": "AAG_H05_destination",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "H06": {
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": null,
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:H06"
+        ],
+        "label": "AAG_H06",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "H06_source": {
+        "location": [
+          107.0,
+          -43.0,
+          175.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "H06",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:H06_source"
+        ],
+        "label": "AAG_H06_source",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "H06_destination": {
+        "location": [
+          -107.0,
+          -43.0,
+          235.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "H06",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:H06_destination"
+        ],
+        "label": "AAG_H06_destination",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "H07": {
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": null,
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:H07"
+        ],
+        "label": "AAG_H07",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "H07_source": {
+        "location": [
+          197.0,
+          -43.0,
+          235.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "H07",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:H07_source"
+        ],
+        "label": "AAG_H07_source",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "H07_destination": {
+        "location": [
+          -197.0,
+          -43.0,
+          235.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "H07",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:H07_destination"
+        ],
+        "label": "AAG_H07_destination",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "H08": {
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": null,
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:H08"
+        ],
+        "label": "AAG_H08",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "H08_source": {
+        "location": [
+          107.0,
+          -43.0,
+          235.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "H08",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:H08_source"
+        ],
+        "label": "AAG_H08_source",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "H08_destination": {
+        "location": [
+          153.0,
+          -43.0,
+          55.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "H08",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:H08_destination"
+        ],
+        "label": "AAG_H08_destination",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "H09": {
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": null,
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:H09"
+        ],
+        "label": "AAG_H09",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "H09_source": {
+        "location": [
+          -63.0,
+          -43.0,
+          55.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "H09",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:H09_source"
+        ],
+        "label": "AAG_H09_source",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "H09_destination": {
+        "location": [
+          63.0,
+          -43.0,
+          55.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "H09",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:H09_destination"
+        ],
+        "label": "AAG_H09_destination",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "H10": {
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": null,
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:H10"
+        ],
+        "label": "AAG_H10",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "H10_source": {
+        "location": [
+          -153.0,
+          -43.0,
+          55.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "H10",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:H10_source"
+        ],
+        "label": "AAG_H10_source",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "H10_destination": {
+        "location": [
+          153.0,
+          -43.0,
+          115.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "H10",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:H10_destination"
+        ],
+        "label": "AAG_H10_destination",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "H11": {
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": null,
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:H11"
+        ],
+        "label": "AAG_H11",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "H11_source": {
+        "location": [
+          -63.0,
+          -43.0,
+          115.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "H11",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:H11_source"
+        ],
+        "label": "AAG_H11_source",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "H11_destination": {
+        "location": [
+          63.0,
+          -43.0,
+          115.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "H11",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:H11_destination"
+        ],
+        "label": "AAG_H11_destination",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "H12": {
+        "location": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": null,
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:H12"
+        ],
+        "label": "AAG_H12",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "H12_source": {
+        "location": [
+          -153.0,
+          -43.0,
+          115.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "H12",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:H12_source"
+        ],
+        "label": "AAG_H12_source",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      },
+      "H12_destination": {
+        "location": [
+          153.0,
+          -43.0,
+          175.0
+        ],
+        "rotation": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "scale": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "parent": "H12",
+        "hidden": false,
+        "hidden_editor": false,
+        "tags": [
+          "ARAssemblyGuard.Checkpoint.v1",
+          "AAG.ID:H12_destination"
+        ],
+        "label": "AAG_H12_destination",
+        "components": {
+          "StaticMeshComponent0": {
+            "visible": true,
+            "hidden_in_game": false
+          }
+        },
+        "text": null,
+        "text_size": null
+      }
+    },
+    "position_tolerance_cm": 3.0,
+    "orientation_tolerance_degrees": 5.0,
+    "connector_mating_tolerance_cm": 3.0,
+    "required_connections": {
+      "H01": {
+        "source": "A01_J1",
+        "destination": "B02_J2",
+        "lane": 0,
+        "material": "Orange"
+      },
+      "H02": {
+        "source": "A02_J1",
+        "destination": "B03_J2",
+        "lane": 1,
+        "material": "Blue"
+      },
+      "H03": {
+        "source": "A03_J1",
+        "destination": "B04_J2",
+        "lane": 2,
+        "material": "Black"
+      },
+      "H04": {
+        "source": "A04_J1",
+        "destination": "B05_J2",
+        "lane": 3,
+        "material": "Orange"
+      },
+      "H05": {
+        "source": "A05_J1",
+        "destination": "B06_J2",
+        "lane": 4,
+        "material": "Blue"
+      },
+      "H06": {
+        "source": "A06_J1",
+        "destination": "B07_J2",
+        "lane": 5,
+        "material": "Black"
+      },
+      "H07": {
+        "source": "A07_J1",
+        "destination": "B08_J2",
+        "lane": 6,
+        "material": "Orange"
+      },
+      "H08": {
+        "source": "A08_J1",
+        "destination": "A01_J2",
+        "lane": 7,
+        "material": "Blue"
+      },
+      "H09": {
+        "source": "B01_J1",
+        "destination": "A02_J2",
+        "lane": 8,
+        "material": "Black"
+      },
+      "H10": {
+        "source": "B02_J1",
+        "destination": "A03_J2",
+        "lane": 9,
+        "material": "Orange"
+      },
+      "H11": {
+        "source": "B03_J1",
+        "destination": "A04_J2",
+        "lane": 10,
+        "material": "Blue"
+      },
+      "H12": {
+        "source": "B04_J1",
+        "destination": "A05_J2",
+        "lane": 11,
+        "material": "Black"
+      }
+    },
+    "potential_impact_policy": {
+      "missing_fastener": "synthetic_retention_concern",
+      "missing_locking_pin": "synthetic_locking_concern",
+      "wrong_endpoint": "synthetic_routing_concern",
+      "module_offset": "synthetic_fit_concern",
+      "unknown_visibility": "manual_review"
+    },
+    "rules": "Each required part is present at its nominal transform; each named cable end mates with its specified port. Multiple violations are independent; a shadow is not absence."
+  },
+  "controls": [
+    "parts.present",
+    "parts.offset",
+    "parts.rotation",
+    "connections.source/destination",
+    "connections.source_connected/destination_connected",
+    "indicators",
+    "temporal_indicators",
+    "timestamp_ms",
+    "lighting",
+    "occlusion",
+    "distraction",
+    "ar_target",
+    "instruction",
+    "seed"
+  ],
+  "double_build_same_actor_paths": true,
+  "checks": {
+    "transform_visibility_connection_restore": "passed",
+    "temporal_state_function": "passed_not_rendered"
+  },
+  "preservation": {
+    "files_checked": 271,
+    "unchanged": true
+  }
+}

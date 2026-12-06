@@ -1,0 +1,82 @@
+{
+  "x_37e2f4ca8576fff7e2d6": {
+    "view_index": 1,
+    "reason": "Show the actual registered 3D reference from this matched triplet"
+  },
+  "x_46e42943488f72ee224d": {
+    "view_index": 1,
+    "reason": "Left oblique registration evidence"
+  },
+  "x_3a6382339f760a6c16ae": {
+    "view_index": 1,
+    "reason": "Left oblique viewpoint in the same task"
+  },
+  "x_e2b0821c063971d65c84": {
+    "view_index": 1,
+    "reason": "Second physical/virtual comparison state"
+  },
+  "x_e067db900c3409919b1a": {
+    "view_index": 1,
+    "reason": "Three-dimensional exploded reference"
+  },
+  "x_7736c42e21fd75622415": {
+    "view_index": 1,
+    "reason": "Depth inspection from the oblique view"
+  },
+  "x_92531085999dc6be49ae": {
+    "view_index": 1,
+    "reason": "Elevated mechanical view with actual virtual assembly"
+  },
+  "x_98a5d93edada2c661d0d": {
+    "view_index": 1,
+    "reason": "Angled PCB ghost-reference view"
+  },
+  "x_5fea226da151d2259072": {
+    "view_index": 1,
+    "reason": "Angled PCB supplementary population view"
+  },
+  "u_071d7b4f51103886372f": {
+    "view_index": 1,
+    "reason": "Lower connector inspection view"
+  },
+  "u_17507ed975f4055e6b8b": {
+    "view_index": 1,
+    "reason": "Supplementary side view of the same pin"
+  },
+  "u_e12d117a3b8a5e8ccb9a": {
+    "view_index": 1,
+    "reason": "Side inspection view retains surrounding complexity"
+  },
+  "u_7c0a5c3acab0a9f5ea94": {
+    "view_index": 1,
+    "reason": "Detailed cabinet view paired with overview"
+  },
+  "u_1ab19c8a84bbbe3044e6": {
+    "view_index": 1,
+    "reason": "Avionics supplementary inspection detail"
+  },
+  "u_12591bb6d3c95171f0aa": {
+    "view_index": 1,
+    "reason": "Mechanical supplementary inspection detail"
+  },
+  "u_f13fc595c6fc7fe36929": {
+    "view_index": 1,
+    "reason": "Wheel fastener inspection view"
+  },
+  "x_2ad61bceff4f6c58cb47": {
+    "view_index": 1,
+    "reason": "Elevated reflective-console glare view"
+  },
+  "u_2239846e0de3cedf0524": {
+    "view_index": 1,
+    "reason": "Low-light comparison view"
+  },
+  "u_69ab0f803d369fe3b3e2": {
+    "view_index": 3,
+    "reason": "Actual final timestamp sample; order unchanged in workspace"
+  },
+  "u_1e22312baeda8193c1fc": {
+    "view_index": 2,
+    "reason": "Actual temporal AR sample; order unchanged in workspace"
+  }
+}

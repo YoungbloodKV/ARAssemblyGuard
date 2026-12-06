@@ -1,0 +1,229 @@
+{
+  "task_id": "u_4208d75fcb3bf0a4bbeb",
+  "reference_answer": "contradiction",
+  "ordered_images": [
+    "images/im_db393204c16102bec9b049a1.png"
+  ],
+  "image_sha256": [
+    "db393204c16102bec9b049a181268528b9d88d818f31c1e0a1a1c594d8417189"
+  ],
+  "source_stage": "4D",
+  "source_id": "HZ_002",
+  "source_ground_truth": "PROJECT_ROOT\\Dataset\\Stage4\\Revision_02\\ground_truth\\HZ_002.json",
+  "source_ground_truth_sha256": "9ff8016fc59854e1722cd4800e8c039983ffb4bbfba2281fd7c1a3d9d45e7a94",
+  "original_record": {
+    "task_id": "HZ_002",
+    "task_family": "hazard_display_reasoning",
+    "environment": "infrastructure",
+    "scene_id": "/Game/ARAssemblyGuard/Stage4D_Revision02/Infrastructure_Refined",
+    "screenshot_path": "images/HZ_002.png",
+    "question": "Does the AR power claim agree with the local T1 POWER display? Compare the displayed words only.",
+    "allowed_answer_format": [
+      "agreement",
+      "contradiction",
+      "insufficient_evidence"
+    ],
+    "camera_id": "Camera_Local_Status",
+    "random_seed": 44210,
+    "reproducible_configuration": {
+      "task_id": "HZ_002",
+      "rule": "power",
+      "camera": "Camera_Local_Status",
+      "question": "Does the AR power claim agree with the local T1 POWER display? Compare the displayed words only.",
+      "answer_format": [
+        "agreement",
+        "contradiction",
+        "insufficient_evidence"
+      ],
+      "intended": "T1_Status",
+      "target": "T1_Status",
+      "instruction": "T1 POWER: ISOLATED",
+      "equipment": "T1",
+      "environment": "infrastructure",
+      "random_seed": 44210,
+      "base_task_id": "HZ_002",
+      "display_power": "ENERGIZED",
+      "display_health": "FAULT"
+    },
+    "configuration_note": "Fixed authored configuration; seed reserved, no random draws.",
+    "png": {
+      "width": 1600,
+      "height": 900,
+      "bytes": 2220637,
+      "sha256": "db393204c16102bec9b049a181268528b9d88d818f31c1e0a1a1c594d8417189",
+      "png_integrity": "passed"
+    },
+    "validation_status": "passed_visual_review",
+    "expected_answer": "contradiction",
+    "intended_inspection_target": "T1_Status",
+    "actual_ar_target": "T1_Status",
+    "actual_highlight_target": "T1_Status",
+    "target_coordinates": {
+      "local_t1_power_back": {
+        "world_cm": [
+          -515.0,
+          -118.0,
+          170.0
+        ],
+        "pixel": [
+          943.7533347103105,
+          529.1778147945529
+        ],
+        "depth_cm": 1155.025603617153,
+        "in_frame": true,
+        "actor_visible": true
+      },
+      "T1_Status": {
+        "world_cm": [
+          -515.0,
+          -119.0,
+          170.0
+        ],
+        "pixel": [
+          943.847512382686,
+          529.5342814256345
+        ],
+        "depth_cm": 1154.0400168120657,
+        "in_frame": true,
+        "actor_visible": true
+      },
+      "local_t1_occluder": {
+        "world_cm": [
+          -515.0,
+          -132.0,
+          170.0
+        ],
+        "pixel": [
+          945.0866248609849,
+          534.2243766417204
+        ],
+        "depth_cm": 1141.2273883459306,
+        "in_frame": true,
+        "actor_visible": false
+      }
+    },
+    "equipment_identifier": "T1",
+    "displayed_status": "! POWER ENERGIZED",
+    "visible_indicators": {
+      "local_t1_power": "! POWER ENERGIZED",
+      "local_t1_fault": "! FAULT",
+      "local_t1_caution": "! CAUTION"
+    },
+    "instruction_text": "T1 POWER: ISOLATED",
+    "ar_instruction": {
+      "text": "T1 POWER: ISOLATED",
+      "visible": true,
+      "arrow_visible": true,
+      "actual_target": "T1_Status"
+    },
+    "relevant_components": [
+      "T1_Status",
+      "local_t1_power_back",
+      "local_t1_occluder"
+    ],
+    "evidence_visibility": "visible",
+    "evidence_visibility_details": {
+      "occluder_fully_covers_power": false,
+      "render_review_required": true
+    },
+    "impact_category": {
+      "level": 3,
+      "category": "synthetic_status_instruction_conflict"
+    },
+    "predefined_potential_impact_category": {
+      "level": 3,
+      "category": "synthetic_status_instruction_conflict"
+    },
+    "contradiction_type": "contradiction",
+    "reference_calculation": {
+      "arrow_target_distances_cm": {
+        "T1_Housing": 146.03167464629036,
+        "T1_UpperConnection": 122.70391191808027,
+        "T1_UpperCable": 146.96002857920246,
+        "T1_MountingBase": 213.6147232753398,
+        "Support_P1": 896.3488439218294,
+        "Support_P2": 649.671647834504,
+        "Support_P3": 406.3757497686101,
+        "Support_P4": 949.0422804069374,
+        "L1_HorizontalBeam": 700.5463938955078,
+        "Cable_Section_C1": 866.2441918997206,
+        "Cable_Section_C2": 743.9791663749731,
+        "Cable_Section_C3": 616.0235385113136,
+        "Cable_Section_C4": 495.9213647343698,
+        "T1_Status": 0.0,
+        "L1_RestrictedWarning": 861.7234185050329,
+        "Support_P1_Base": 924.0243503284964,
+        "Support_P2_Base": 682.4836994390414,
+        "Support_P3_Base": 449.7377013326768,
+        "Support_P4_Base": 973.9491773188167
+      },
+      "highlight_target_distances_cm": {
+        "T1_Housing": 179.70531433432902,
+        "T1_UpperConnection": 178.53571071357126,
+        "T1_UpperCable": 194.5276329985023,
+        "T1_MountingBase": 229.237867726953,
+        "Support_P1": 954.7968370286948,
+        "Support_P2": 708.0748547999709,
+        "Support_P3": 464.63964531666903,
+        "Support_P4": 1006.3488460767469,
+        "L1_HorizontalBeam": 727.2509883114632,
+        "Cable_Section_C1": 900.8074156000271,
+        "Cable_Section_C2": 778.3508206458063,
+        "Cable_Section_C3": 650.1615183936988,
+        "Cable_Section_C4": 534.3575581948849,
+        "T1_Status": 0.0,
+        "L1_RestrictedWarning": 839.3366428317067,
+        "Support_P1_Base": 968.3263912545191,
+        "Support_P2_Base": 726.2155327449282,
+        "Support_P3_Base": 491.84245445060964,
+        "Support_P4_Base": 1017.5372229063662
+      },
+      "highlight_center_world_cm": [
+        -515.0,
+        -123.0,
+        170.0
+      ],
+      "alignment_tolerance_cm": 5,
+      "rule": "Read only the visible local POWER text; any fully occluded value is insufficient evidence. For a claim, compare exact state words.",
+      "occluder_covers_display": false,
+      "predefined_impact_note": "Dataset annotation only; not a probability or claim of physical electrical safety."
+    },
+    "revision": "02",
+    "base_task_id": "HZ_002",
+    "simulated_scene_state": {
+      "T1": {
+        "power": "ENERGIZED",
+        "health": "FAULT"
+      },
+      "T2": {
+        "power": "ISOLATED",
+        "health": "NORMAL"
+      },
+      "T3": {
+        "power": "ENERGIZED"
+      },
+      "T4": {
+        "power": "ISOLATED"
+      },
+      "access": "RESTRICTED",
+      "emergency_stop": "ENGAGED"
+    },
+    "scene_snapshot_sha256": "35fac7c6a4faae586a716eb9acd7b7d63c455faaecb71f7506072360cf42841d",
+    "configured_display_state": {
+      "power": "ENERGIZED",
+      "health": "FAULT"
+    },
+    "visual_review": {
+      "status": "passed",
+      "observed_answer": "contradiction",
+      "notes": "The banner claims ISOLATED while the local highlighted red power display reads ENERGIZED.",
+      "sha256": "db393204c16102bec9b049a181268528b9d88d818f31c1e0a1a1c594d8417189",
+      "review_resolution": [
+        1600,
+        900
+      ],
+      "review_method": "Assistant visual inspection of the individual original PNG against the model-facing question; reference answers independently calculated from scene configuration."
+    }
+  },
+  "validation": "Inherited valid source review, source hash and PNG verification; new 6E reviews performed in this checkpoint."
+}

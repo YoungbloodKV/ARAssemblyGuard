@@ -1,0 +1,14 @@
+{
+  "executed": true,
+  "tests": 64,
+  "passed": true,
+  "elapsed_seconds": 15.595,
+  "runtime": "Existing Windows Python 3.10.9, public-copy working directory; no source dataset fallback",
+  "adaptation": "Two development-only preservation/counterfactual tests use the retained public capture records; all original assertions preserved for private workspace.",
+  "prior_attempt": "Two checks initially required unbundled private checkpoints; corrected portable evidence path, all 64 passed on rerun.",
+  "frontend_assertions": 18,
+  "frontend_production_build": true,
+  "docker_executed": false,
+  "new_paid_requests": 0,
+  "new_renders": 0
+}

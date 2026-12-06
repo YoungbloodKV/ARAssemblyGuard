@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "same_seed_measured_state_equal": true,
+  "same_seed_reference_equal": true,
+  "different_seed_actual_background_and_virtual_positions": true,
+  "lighting_preserves_physical_state": true,
+  "seed_a": 20261204,
+  "seed_b": 20261205,
+  "background_a": [
+    20.75429397913524,
+    -24.608266594757456,
+    0.0
+  ],
+  "background_b": [
+    -43.69847703485146,
+    -4.607710755154805,
+    0.0
+  ],
+  "virtual_a": [
+    80.19586670262127,
+    -5.0,
+    233.3254310135975
+  ],
+  "virtual_b": [
+    -8.145017215580822,
+    -5.0,
+    241.97182655605056
+  ],
+  "renderer_pixel_identical_tested": false,
+  "method": "Actual editor apply/readback, no additional renders."
+}

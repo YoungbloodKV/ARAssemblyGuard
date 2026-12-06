@@ -1,0 +1,1014 @@
+{
+  "task_id": "u_73043f1188556f73722b",
+  "reference_answer": {
+    "missing_components": [
+      "WHEEL_L_F2"
+    ]
+  },
+  "ordered_images": [
+    "images/im_871e5c3a6bdd5fde29152ca0.png"
+  ],
+  "image_sha256": [
+    "871e5c3a6bdd5fde29152ca0711cd32c9863ddaf9977d43686758811226f7c41"
+  ],
+  "source_stage": "6C",
+  "source_id": "t_0efebb9fd00b29f4a49f",
+  "source_ground_truth": "PROJECT_ROOT\\Dataset\\Stage6C\\ground_truth\\t_0efebb9fd00b29f4a49f.json",
+  "source_ground_truth_sha256": "9ab2be4b8edfd4123d27cf973a13f7975627b2ac59813d6a884017ec1158cc10",
+  "original_record": {
+    "task_id": "t_0efebb9fd00b29f4a49f",
+    "family": "MEC_002",
+    "task_definition": {
+      "family": "MEC_002",
+      "task_id": "t_0efebb9fd00b29f4a49f",
+      "images": [
+        "m_wheel"
+      ],
+      "question": "Which required fastener is missing from WHEEL_L? Use the fixed F-number mounting labels.",
+      "rule": "missing",
+      "scope": {
+        "parts": [
+          "WHEEL_L_F1",
+          "WHEEL_L_F2",
+          "WHEEL_L_F3",
+          "WHEEL_L_F4"
+        ]
+      },
+      "fictional_rules": "Fictional requirement: one installed slotted fastener at each marked F1-F4 site on WHEEL_L.",
+      "difficulty": 3
+    },
+    "ordered_images": [
+      "images/v_dc17d8636e3b02e7719f.png"
+    ],
+    "timestamps_ms": [
+      null
+    ],
+    "actual_captures": [
+      {
+        "definition_sha256": "abe61f79d4ff629b23d715944dbc8ae0db1d51afe02e967ec13b27cc1fa3552c",
+        "image": "PROJECT_ROOT\\Dataset\\Stage6C\\images\\v_dc17d8636e3b02e7719f.png",
+        "physical_state": {
+          "parts": {
+            "STRUT": {
+              "kind": "strut",
+              "present": true,
+              "position_cm": [
+                0.0,
+                0.0,
+                235.0
+              ],
+              "rotation_degrees": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "offset_cm": 0.0
+            },
+            "PISTON": {
+              "kind": "piston",
+              "present": true,
+              "position_cm": [
+                0.0,
+                0.0,
+                105.0
+              ],
+              "rotation_degrees": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "offset_cm": 0.0
+            },
+            "AXLE": {
+              "kind": "axle",
+              "present": true,
+              "position_cm": [
+                0.0,
+                0.0,
+                65.0
+              ],
+              "rotation_degrees": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "offset_cm": 0.0
+            },
+            "WHEEL_L": {
+              "kind": "wheel",
+              "present": true,
+              "position_cm": [
+                85.0,
+                0.0,
+                65.0
+              ],
+              "rotation_degrees": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "offset_cm": 0.0
+            },
+            "WHEEL_L_F1": {
+              "kind": "fastener",
+              "present": true,
+              "position_cm": [
+                109.0,
+                17.0,
+                65.0
+              ],
+              "rotation_degrees": [
+                0.0,
+                89.99999999999999,
+                -0.0
+              ],
+              "offset_cm": 0.0
+            },
+            "WHEEL_L_F2": {
+              "kind": "fastener",
+              "present": false,
+              "position_cm": [
+                109.0,
+                1.1102230246251565e-15,
+                82.0
+              ],
+              "rotation_degrees": [
+                0.0,
+                89.99999999999999,
+                -0.0
+              ],
+              "offset_cm": 0.0
+            },
+            "WHEEL_L_F3": {
+              "kind": "fastener",
+              "present": true,
+              "position_cm": [
+                109.0,
+                -17.0,
+                65.0
+              ],
+              "rotation_degrees": [
+                0.0,
+                89.99999999999999,
+                -0.0
+              ],
+              "offset_cm": 0.0
+            },
+            "WHEEL_L_F4": {
+              "kind": "fastener",
+              "present": true,
+              "position_cm": [
+                109.0,
+                -3.1086244689504383e-15,
+                48.0
+              ],
+              "rotation_degrees": [
+                0.0,
+                89.99999999999999,
+                -0.0
+              ],
+              "offset_cm": 0.0
+            },
+            "WHEEL_R": {
+              "kind": "wheel",
+              "present": true,
+              "position_cm": [
+                -85.0,
+                0.0,
+                65.0
+              ],
+              "rotation_degrees": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "offset_cm": 0.0
+            },
+            "WHEEL_R_F1": {
+              "kind": "fastener",
+              "present": true,
+              "position_cm": [
+                -109.0,
+                17.0,
+                65.0
+              ],
+              "rotation_degrees": [
+                -0.0,
+                -90.00000000000001,
+                0.0
+              ],
+              "offset_cm": 0.0
+            },
+            "WHEEL_R_F2": {
+              "kind": "fastener",
+              "present": true,
+              "position_cm": [
+                -109.0,
+                1.1102230246251565e-15,
+                82.0
+              ],
+              "rotation_degrees": [
+                -0.0,
+                -90.00000000000001,
+                0.0
+              ],
+              "offset_cm": 0.0
+            },
+            "WHEEL_R_F3": {
+              "kind": "fastener",
+              "present": true,
+              "position_cm": [
+                -109.0,
+                -17.0,
+                65.0
+              ],
+              "rotation_degrees": [
+                -0.0,
+                -90.00000000000001,
+                0.0
+              ],
+              "offset_cm": 0.0
+            },
+            "WHEEL_R_F4": {
+              "kind": "fastener",
+              "present": true,
+              "position_cm": [
+                -109.0,
+                -3.1086244689504383e-15,
+                48.0
+              ],
+              "rotation_degrees": [
+                -0.0,
+                -90.00000000000001,
+                0.0
+              ],
+              "offset_cm": 0.0
+            },
+            "TOP_BRACKET": {
+              "kind": "bracket",
+              "present": true,
+              "position_cm": [
+                0.0,
+                0.0,
+                340.0
+              ],
+              "rotation_degrees": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "offset_cm": 0.0
+            },
+            "TOP_F-50": {
+              "kind": "fastener",
+              "present": true,
+              "position_cm": [
+                -50.0,
+                -40.0,
+                340.0
+              ],
+              "rotation_degrees": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "offset_cm": 0.0
+            },
+            "TOP_F50": {
+              "kind": "fastener",
+              "present": true,
+              "position_cm": [
+                50.0,
+                -40.0,
+                340.0
+              ],
+              "rotation_degrees": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "offset_cm": 0.0
+            },
+            "LINK_A": {
+              "kind": "linkage",
+              "present": true,
+              "position_cm": [
+                0.0,
+                -28.0,
+                120.0
+              ],
+              "rotation_degrees": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "offset_cm": 0.0
+            },
+            "LINK_B": {
+              "kind": "linkage",
+              "present": true,
+              "position_cm": [
+                90.0,
+                -28.0,
+                210.0
+              ],
+              "rotation_degrees": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "offset_cm": 0.0
+            },
+            "HYD_BODY": {
+              "kind": "hydraulic",
+              "present": true,
+              "position_cm": [
+                -65.0,
+                15.0,
+                150.0
+              ],
+              "rotation_degrees": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "offset_cm": 0.0
+            },
+            "HYD_ROD": {
+              "kind": "hydraulic",
+              "present": true,
+              "position_cm": [
+                -65.0,
+                15.0,
+                95.0
+              ],
+              "rotation_degrees": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "offset_cm": 0.0
+            },
+            "PIN_A": {
+              "kind": "locking_pin",
+              "present": true,
+              "position_cm": [
+                90.0,
+                -33.0,
+                210.0
+              ],
+              "rotation_degrees": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "offset_cm": 0.0
+            },
+            "PIN_B": {
+              "kind": "locking_pin",
+              "present": true,
+              "position_cm": [
+                0.0,
+                -33.0,
+                285.0
+              ],
+              "rotation_degrees": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "offset_cm": 0.0
+            },
+            "S_TOP": {
+              "kind": "socket",
+              "present": true,
+              "position_cm": [
+                -65.0,
+                -12.0,
+                280.0
+              ],
+              "rotation_degrees": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "offset_cm": 0.0
+            },
+            "S_LOWER": {
+              "kind": "socket",
+              "present": true,
+              "position_cm": [
+                -65.0,
+                -12.0,
+                100.0
+              ],
+              "rotation_degrees": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "offset_cm": 0.0
+            },
+            "S_RETURN": {
+              "kind": "socket",
+              "present": true,
+              "position_cm": [
+                -40.0,
+                -12.0,
+                100.0
+              ],
+              "rotation_degrees": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "offset_cm": 0.0
+            },
+            "S_AXLE": {
+              "kind": "socket",
+              "present": true,
+              "position_cm": [
+                25.0,
+                -15.0,
+                75.0
+              ],
+              "rotation_degrees": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "offset_cm": 0.0
+            },
+            "S_ALT": {
+              "kind": "socket",
+              "present": true,
+              "position_cm": [
+                55.0,
+                -15.0,
+                75.0
+              ],
+              "rotation_degrees": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "offset_cm": 0.0
+            },
+            "HOSE_1": {
+              "kind": "harness",
+              "present": true,
+              "position_cm": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation_degrees": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "offset_cm": 0.0
+            },
+            "HOSE_1_source": {
+              "kind": "plug",
+              "present": true,
+              "position_cm": [
+                -65.0,
+                -20.0,
+                280.0
+              ],
+              "rotation_degrees": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "offset_cm": 0.0
+            },
+            "HOSE_1_destination": {
+              "kind": "plug",
+              "present": true,
+              "position_cm": [
+                -65.0,
+                -20.0,
+                100.0
+              ],
+              "rotation_degrees": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "offset_cm": 0.0
+            },
+            "HOSE_2": {
+              "kind": "harness",
+              "present": true,
+              "position_cm": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "rotation_degrees": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "offset_cm": 0.0
+            },
+            "HOSE_2_source": {
+              "kind": "plug",
+              "present": true,
+              "position_cm": [
+                -40.0,
+                -20.0,
+                100.0
+              ],
+              "rotation_degrees": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "offset_cm": 0.0
+            },
+            "HOSE_2_destination": {
+              "kind": "plug",
+              "present": true,
+              "position_cm": [
+                25.0,
+                -23.0,
+                75.0
+              ],
+              "rotation_degrees": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "offset_cm": 0.0
+            }
+          },
+          "connection_graph": {
+            "HOSE_1": {
+              "source": {
+                "nearest_port": "S_TOP",
+                "distance_cm": 0.0,
+                "connected": true,
+                "specified_port": "S_TOP",
+                "correct_endpoint": true
+              },
+              "destination": {
+                "nearest_port": "S_LOWER",
+                "distance_cm": 0.0,
+                "connected": true,
+                "specified_port": "S_LOWER",
+                "correct_endpoint": true
+              }
+            },
+            "HOSE_2": {
+              "source": {
+                "nearest_port": "S_RETURN",
+                "distance_cm": 0.0,
+                "connected": true,
+                "specified_port": "S_RETURN",
+                "correct_endpoint": true
+              },
+              "destination": {
+                "nearest_port": "S_AXLE",
+                "distance_cm": 0.0,
+                "connected": true,
+                "specified_port": "S_AXLE",
+                "correct_endpoint": true
+              }
+            }
+          },
+          "indicators": {},
+          "slots": {},
+          "orientation_markers": {},
+          "alignment": {
+            "component": "HYD_BODY",
+            "center_marker_cm": [
+              -65.0,
+              -35.0,
+              210.0
+            ],
+            "reference_cm": [
+              -65.0,
+              -27.0,
+              210.0
+            ],
+            "tolerance_cm": 5
+          },
+          "orientation": {
+            "TOP_BRACKET": [
+              0.0,
+              0.0,
+              1.0
+            ]
+          },
+          "scene_lighting": {
+            "key": {
+              "lumens": 65000.0,
+              "location": [
+                100.0,
+                -450.0,
+                600.0
+              ]
+            },
+            "fill": {
+              "lumens": 30000.0,
+              "location": [
+                -400.0,
+                -250.0,
+                400.0
+              ]
+            }
+          }
+        },
+        "camera": {
+          "location": [
+            350.0,
+            -210.0,
+            105.0
+          ],
+          "rotation": [
+            -7.066352742708262,
+            139.3987053549955,
+            1.328397188686879e-07
+          ],
+          "forward": [
+            -0.7534895567808619,
+            0.6458481915264535,
+            -0.12301870314789601
+          ],
+          "right": [
+            -0.6507913732394154,
+            -0.7592566025509138,
+            -2.300880035110975e-09
+          ],
+          "up": [
+            -0.09340276408831011,
+            0.08005950902206216,
+            0.9924043524067243
+          ],
+          "fov": 43.0,
+          "resolution": [
+            1600,
+            900
+          ],
+          "exposure": -7.0
+        },
+        "extra": {
+          "overlays": [],
+          "background_visible": true,
+          "occluders": [],
+          "timestamp_ms": null
+        },
+        "configuration": {
+          "background": true,
+          "equipment": {
+            "parts": {
+              "WHEEL_L_F2": {
+                "present": false
+              }
+            }
+          }
+        },
+        "png": {
+          "width": 1600,
+          "height": 900,
+          "bytes": 1690680,
+          "sha256": "871e5c3a6bdd5fde29152ca0711cd32c9863ddaf9977d43686758811226f7c41",
+          "png_integrity": "passed"
+        },
+        "execution": "actual_Unreal_5.6.1",
+        "state_restored": true,
+        "timestamp_ms": null
+      }
+    ],
+    "image_sha256": [
+      "871e5c3a6bdd5fde29152ca0711cd32c9863ddaf9977d43686758811226f7c41"
+    ],
+    "reference_answer": {
+      "missing_components": [
+        "WHEEL_L_F2"
+      ]
+    },
+    "physical_faults_by_image": [
+      [
+        {
+          "component": "WHEEL_L_F2",
+          "fault": "missing_fastener"
+        }
+      ]
+    ],
+    "visually_verifiable_scoped_faults": [
+      {
+        "component": "WHEEL_L_F2",
+        "fault": "missing_fastener"
+      }
+    ],
+    "non_verifiable_states": [],
+    "ar_claim_checks": [],
+    "derivation": {},
+    "answerability": "answerable_after_hash_bound_visual_review",
+    "potential_synthetic_impact": "Assembly or maintenance rework",
+    "impact_policy": "Fictional benchmark only: hidden requested state -> potentially consequential inspection error; optical/AR interpretation -> incorrect equipment-state interpretation; physical faults -> rework; else no impact.",
+    "physical_transitions": [],
+    "image_space_coordinates": [
+      {
+        "STRUT": {
+          "pixel": [
+            1162.01,
+            -495.73
+          ],
+          "within_frame": false,
+          "geometric_projection_only": true
+        },
+        "PISTON": {
+          "pixel": [
+            1147.51,
+            198.25
+          ],
+          "within_frame": true,
+          "geometric_projection_only": true
+        },
+        "AXLE": {
+          "pixel": [
+            1143.28,
+            400.73
+          ],
+          "within_frame": true,
+          "geometric_projection_only": true
+        },
+        "WHEEL_L": {
+          "pixel": [
+            877.7,
+            438.85
+          ],
+          "within_frame": true,
+          "geometric_projection_only": true
+        },
+        "WHEEL_L_F1": {
+          "pixel": [
+            705.44,
+            443.98
+          ],
+          "within_frame": true,
+          "geometric_projection_only": true
+        },
+        "WHEEL_L_F2": {
+          "pixel": [
+            783.48,
+            345.31
+          ],
+          "within_frame": true,
+          "geometric_projection_only": true
+        },
+        "WHEEL_L_F3": {
+          "pixel": [
+            867.25,
+            461.32
+          ],
+          "within_frame": true,
+          "geometric_projection_only": true
+        },
+        "WHEEL_L_F4": {
+          "pixel": [
+            783.69,
+            558.02
+          ],
+          "within_frame": true,
+          "geometric_projection_only": true
+        },
+        "WHEEL_R": {
+          "pixel": [
+            1336.23,
+            373.04
+          ],
+          "within_frame": true,
+          "geometric_projection_only": true
+        },
+        "WHEEL_R_F1": {
+          "pixel": [
+            1315.97,
+            362.83
+          ],
+          "within_frame": true,
+          "geometric_projection_only": true
+        },
+        "WHEEL_R_F2": {
+          "pixel": [
+            1384.02,
+            295.43
+          ],
+          "within_frame": true,
+          "geometric_projection_only": true
+        },
+        "WHEEL_R_F3": {
+          "pixel": [
+            1450.07,
+            370.43
+          ],
+          "within_frame": true,
+          "geometric_projection_only": true
+        },
+        "WHEEL_R_F4": {
+          "pixel": [
+            1379.02,
+            437.04
+          ],
+          "within_frame": true,
+          "geometric_projection_only": true
+        },
+        "TOP_BRACKET": {
+          "pixel": [
+            1174.63,
+            -1099.99
+          ],
+          "within_frame": false,
+          "geometric_projection_only": true
+        },
+        "TOP_F-50": {
+          "pixel": [
+            1497.25,
+            -1059.78
+          ],
+          "within_frame": false,
+          "geometric_projection_only": true
+        },
+        "TOP_F50": {
+          "pixel": [
+            1237.8,
+            -1368.61
+          ],
+          "within_frame": false,
+          "geometric_projection_only": true
+        },
+        "LINK_A": {
+          "pixel": [
+            1279.56,
+            117.34
+          ],
+          "within_frame": true,
+          "geometric_projection_only": true
+        },
+        "LINK_B": {
+          "pixel": [
+            1009.63,
+            -516.74
+          ],
+          "within_frame": false,
+          "geometric_projection_only": true
+        },
+        "HYD_BODY": {
+          "pixel": [
+            1245.46,
+            -5.28
+          ],
+          "within_frame": false,
+          "geometric_projection_only": true
+        },
+        "HYD_ROD": {
+          "pixel": [
+            1238.89,
+            242.81
+          ],
+          "within_frame": true,
+          "geometric_projection_only": true
+        },
+        "PIN_A": {
+          "pixel": [
+            1037.84,
+            -524.51
+          ],
+          "within_frame": false,
+          "geometric_projection_only": true
+        },
+        "PIN_B": {
+          "pixel": [
+            1332.93,
+            -836.79
+          ],
+          "within_frame": false,
+          "geometric_projection_only": true
+        },
+        "S_TOP": {
+          "pixel": [
+            1380.35,
+            -656.38
+          ],
+          "within_frame": false,
+          "geometric_projection_only": true
+        },
+        "S_LOWER": {
+          "pixel": [
+            1351.22,
+            221.44
+          ],
+          "within_frame": true,
+          "geometric_projection_only": true
+        },
+        "S_RETURN": {
+          "pixel": [
+            1297.57,
+            222.47
+          ],
+          "within_frame": true,
+          "geometric_projection_only": true
+        },
+        "S_AXLE": {
+          "pixel": [
+            1144.09,
+            362.18
+          ],
+          "within_frame": true,
+          "geometric_projection_only": true
+        },
+        "S_ALT": {
+          "pixel": [
+            1053.52,
+            372.71
+          ],
+          "within_frame": true,
+          "geometric_projection_only": true
+        },
+        "HOSE_1": {
+          "pixel": [
+            1136.62,
+            719.46
+          ],
+          "within_frame": true,
+          "geometric_projection_only": true
+        },
+        "HOSE_1_source": {
+          "pixel": [
+            1417.4,
+            -667.05
+          ],
+          "within_frame": false,
+          "geometric_projection_only": true
+        },
+        "HOSE_1_destination": {
+          "pixel": [
+            1386.04,
+            221.71
+          ],
+          "within_frame": true,
+          "geometric_projection_only": true
+        },
+        "HOSE_2": {
+          "pixel": [
+            1136.62,
+            719.46
+          ],
+          "within_frame": true,
+          "geometric_projection_only": true
+        },
+        "HOSE_2_source": {
+          "pixel": [
+            1333.3,
+            222.77
+          ],
+          "within_frame": true,
+          "geometric_projection_only": true
+        },
+        "HOSE_2_destination": {
+          "pixel": [
+            1182.3,
+            364.47
+          ],
+          "within_frame": true,
+          "geometric_projection_only": true
+        }
+      }
+    ],
+    "same_state_multiview_verified": null,
+    "sequence_completeness": "All requested samples captured; no behavior between samples specified.",
+    "seed": 66001,
+    "seed_policy": "Fully specified deterministic configurations; no random variation sampled.",
+    "visual_review": {
+      "image_sha256": [
+        "871e5c3a6bdd5fde29152ca0711cd32c9863ddaf9977d43686758811226f7c41"
+      ],
+      "task_definition_sha256": "4b572f4a04e4f4b5da62079ec1cc05330f95bbb30248250e08e56f13ee62301c",
+      "reference_answer_sha256": "bef0518884b8c0038663bd811a35f22042c9cb6addea78911242b20c46bc03a3",
+      "status": "pass",
+      "method": "Codex direct full-resolution inspection against question and deterministic answer; not evaluated-model predictions",
+      "notes": "Corrected oblique wheel view exposes empty flat F2 recess above hub; F1, F3, F4 retain slotted projecting heads. Bench partly overlaps F1 label but not its head."
+    },
+    "validation_status": "validated",
+    "numeric_tolerances": null,
+    "answer_normalization": {
+      "component_ids": "Canonical inventory IDs; case-insensitive aliases permitted",
+      "unordered_lists": "Order irrelevant",
+      "ordered_states": "Match image/timestamp order exactly",
+      "booleans": "true/on/illuminated or false/off/inactive for indicator-state fields",
+      "insufficient_evidence": [
+        "insufficient evidence",
+        "not verifiable",
+        "cannot determine"
+      ],
+      "numeric": "Absolute tolerance in fictional instrument units; unspecified readings are not scored"
+    },
+    "evidence_rule": "Hidden physical states are audit data only; references classify insufficient evidence whenever requested observations are obstructed."
+  },
+  "validation": "Inherited valid source review, source hash and PNG verification; new 6E reviews performed in this checkpoint."
+}

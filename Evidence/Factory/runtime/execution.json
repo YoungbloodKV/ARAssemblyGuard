@@ -1,0 +1,14 @@
+{
+  "status": "captures_complete_pending_visual_review",
+  "phase": "proof",
+  "new_captures": 0,
+  "checked_definitions": 3,
+  "actual_capture_records": 3,
+  "render_attempts": 3,
+  "render_ceiling": 5,
+  "preservation": {
+    "files_checked": 1242,
+    "all_byte_identical": true,
+    "includes_frozen_120_task_benchmark": true
+  }
+}

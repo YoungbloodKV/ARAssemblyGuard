@@ -1,0 +1,374 @@
+ACTUAL OFFLINE VALIDATION
+{
+  "schema": "aag.validation.v1",
+  "timestamp_utc": "2026-12-06T13:36:16.706668+00:00",
+  "dataset": "Stage7_AR_Revision_04",
+  "validated_records": 128,
+  "unique_images": 134,
+  "mutation_tests": [
+    {
+      "name": "missing_image",
+      "passed": true,
+      "rejection": "missing_image"
+    },
+    {
+      "name": "incorrect_image_hash",
+      "passed": true,
+      "rejection": "reference_image_hash"
+    },
+    {
+      "name": "duplicate_task_id",
+      "passed": true,
+      "rejection": "duplicate_task_id"
+    },
+    {
+      "name": "missing_metadata",
+      "passed": true,
+      "rejection": "missing_metadata"
+    },
+    {
+      "name": "reference_answer_leakage",
+      "passed": true,
+      "rejection": "reference_leak_or_unknown_input_field"
+    },
+    {
+      "name": "invalid_timestamps",
+      "passed": true,
+      "rejection": "timestamp_order"
+    },
+    {
+      "name": "unsafe_path",
+      "passed": true,
+      "rejection": "unsafe_path"
+    },
+    {
+      "name": "incorrect_independent_reference",
+      "passed": true,
+      "rejection": "independent_reference_mismatch"
+    },
+    {
+      "name": "inconsistent_matched_states",
+      "passed": true,
+      "rejection": "Matched AR comparison changed physical equipment"
+    },
+    {
+      "name": "malformed_prediction",
+      "passed": true,
+      "rejection": "Expecting value: line 1 column 11 (char 10)"
+    },
+    {
+      "name": "corrupted_image",
+      "passed": true,
+      "rejection": "png_truncated_payload"
+    }
+  ],
+  "scoring_tests": [
+    {
+      "name": "strict_boolean_missing_extra",
+      "passed": true
+    },
+    {
+      "name": "controlled_wrapper_normalization",
+      "passed": true
+    },
+    {
+      "name": "ordered_frame_accuracy",
+      "passed": true
+    },
+    {
+      "name": "narrow_fault_alias_separate_from_strict",
+      "passed": true
+    },
+    {
+      "name": "parse_fenced_json",
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "summary": {
+    "passed": 282,
+    "failed": 0
+  },
+  "duration_seconds": 4.113,
+  "independent_reference_recalculation": {
+    "AR4_or_generated": 18,
+    "legacy_120": "Source validation retained; legacy reference recalculation not rerun by this portable command."
+  },
+  "manual_checks": [
+    "Visual answerability uses prior hash-bound review; PNG decoding cannot establish semantics.",
+    "New rendering and renderer reproducibility require Unreal Editor; not performed by offline validation."
+  ],
+  "png_decode_scope": "CRC, complete bounded zlib scanline decompression and filter validation; no visual interpretation.",
+  "datasets": [
+    "Stage7_AR_Revision_04",
+    "gen_31647d80ffaaf900"
+  ],
+  "catalog_warnings": []
+}
+
+PASS model_input_hash
+PASS unique_ids_and_counts
+PASS image:images/im_bac60397c49da22bf31625c7.png
+PASS image:images/im_8381ad368ce13b9245006ac8.png
+PASS image:images/im_68d3da60d6a9f55a53433e1d.png
+PASS image:images/im_686d26691693bc64bc3300a0.png
+PASS image:images/im_808ad91e76caad7a8aceff22.png
+PASS image:images/im_23ab54195ca16e6fc0810aa9.png
+PASS image:images/im_89bba321f46255081462c574.png
+PASS image:images/im_4390a0a77adee98cba1bff0b.png
+PASS image:images/im_79f4f40dfa2affcf2f2adf47.png
+PASS image:images/im_4faf95b70580569240125a11.png
+PASS image:images/im_db393204c16102bec9b049a1.png
+PASS image:images/im_4ed704e84ff84ef8ce1c7179.png
+PASS image:images/im_c9c99013d0cc6e0015c84f50.png
+PASS image:images/im_d1a52f251d44e51c41c81c98.png
+PASS image:images/im_953c8b5c28349c932d6cce57.png
+PASS image:images/im_e633424cad0e571caa807f00.png
+PASS image:images/im_149e5e8dbc6fdd56487e23d0.png
+PASS image:images/im_383e22ca008f2182cd138985.png
+PASS image:images/im_9eb12ac1753eea1c00d84a5b.png
+PASS image:images/im_1be9a94bda6b1ab8ef550bc0.png
+PASS image:images/im_95ce008dd44868ff51b0b83d.png
+PASS image:images/im_676225bb2010cfc66604da18.png
+PASS image:images/im_073d0cacf2f9688a4f9a50f9.png
+PASS image:images/im_40a9dbc2737e143e91869138.png
+PASS image:images/im_19a2eaba3d2252518025cd1a.png
+PASS image:images/im_b9f73c7aabc369b1fe138b50.png
+PASS image:images/im_63dba7a1b40625b969bc57ff.png
+PASS image:images/im_646ee9c4cea651fc800ad217.png
+PASS image:images/im_428df5dfd525afddcdfac645.png
+PASS image:images/im_18f0ffa347b7a22061758024.png
+PASS image:images/im_30baeae584e045d041c4b533.png
+PASS image:images/im_21aea5fd01f9890ee5adee1d.png
+PASS image:images/im_e9537c5e060eabe20cb4898d.png
+PASS image:images/im_b26b2a0b476eceb2931307ee.png
+PASS image:images/im_afcded9c4097aa37bf56675b.png
+PASS image:images/im_cf0a5b08abf8447f0cc2af4a.png
+PASS image:images/im_e80d1070bda5b37a4e8e9915.png
+PASS image:images/im_05d23062e06fbd7076749c94.png
+PASS image:images/im_07ae200995b2a3ed856d41b8.png
+PASS image:images/im_71cd6288b4b48af281b06196.png
+PASS image:images/im_94d6cde2b9726ea67fdf5e2e.png
+PASS image:images/im_f859880815486d725b26f385.png
+PASS image:images/im_9334453e1b0b2ce82e01f25a.png
+PASS image:images/im_e8da2452e91790e47a411cef.png
+PASS image:images/im_ce3ea4c540a4d3952c1e759d.png
+PASS image:images/im_871e5c3a6bdd5fde29152ca0.png
+PASS image:images/im_121269f936e82e2530c592e3.png
+PASS image:images/im_200b383e0e4efa5a0ef243a7.png
+PASS image:images/im_f58aa31e70f04590dc6c7bd2.png
+PASS image:images/im_0172ccbb8efa40deccd850de.png
+PASS image:images/im_22f8e6cfffd4ea63d5edfa59.png
+PASS image:images/im_76b032b85f528ce8098f81e5.png
+PASS image:images/im_f57952a60a581a88faec0b3d.png
+PASS image:images/im_bf260b63aa96f09c381ac618.png
+PASS image:images/im_8a420323ba38e33ea9e5ebd7.png
+PASS image:images/im_45587b62a9a3f6e504423a1c.png
+PASS image:images/im_15c46007a5df17913d8f5db5.png
+PASS image:images/im_93ca850c69067f0856184aff.png
+PASS image:images/im_04c0ff3fe8c504d0b4610290.png
+PASS image:images/im_590fb71a65f703f08ad07a1c.png
+PASS image:images/im_61cd671dbb901cf8f9a2aafd.png
+PASS image:images/im_b7676ef3b9752c6a43ae31cc.png
+PASS image:images/im_9311fda2b58f117b0286faae.png
+PASS image:images/im_699d6a89fc73e1bfe71cd794.png
+PASS image:images/im_148764ac3d931adc2d2bcaac.png
+PASS image:images/im_b8a956249dd3b67211b1c5e9.png
+PASS image:images/im_dbcde681f53d827aeaaadb8d.png
+PASS image:images/im_bcdaed5f66dc6edb0e4dde09.png
+PASS image:images/im_85b6f1d7a4f1eb97f8f6d931.png
+PASS image:images/im_124e847ab1ce402a3f84cbb0.png
+PASS image:images/im_bd2d2f4baee7db67d2e0df46.png
+PASS image:images/im_a2dee7d9e49807911beb018a.png
+PASS image:images/im_add100a8b5d6bba40b48c5f9.png
+PASS image:images/im_00aaf4e42840c99a7d6cccd5.png
+PASS image:images/im_de110b93973e3ad65b4f1958.png
+PASS image:images/im_ffd694559e8c8412a8012022.png
+PASS image:images/im_8488f8a48d325140fa3cee68.png
+PASS image:images/im_1fb46be80bd05c5ed311bde7.png
+PASS image:images/im_7f91e1689ad43c7cfec98687.png
+PASS image:images/im_50c78a4ee4409536481ea8e0.png
+PASS image:images/im_8cd109fea1254e65cbf99619.png
+PASS image:images/im_c16983b08f964bfd48a5e33a.png
+PASS image:images/im_32027de202f8b95b2ee2397b.png
+PASS image:images/im_562edbd6cc197dcb8855f7e8.png
+PASS image:images/im_47ba5fcd3ffd75f4bd07422c.png
+PASS image:images/im_449361cfafa09846b028944f.png
+PASS image:images/im_bc1ab3f3f357beb26348c7c0.png
+PASS image:images/im_7e0817f49ad2d0e9b993c7d5.png
+PASS image:images/im_b2581c8d5c154ed31849fd8e.png
+PASS image:images/im_ec92c5c8657fd88a6cc6a1ec.png
+PASS image:images/im_0335bb5ec01c0c63d20c0a7f.png
+PASS image:images/im_1a4bb3ecfd6d33ecf128c29d.png
+PASS image:images/im_770c7b9af8fac862f6253ff1.png
+PASS image:images/im_54296aed494e33b3c41b81c7.png
+PASS image:images/im_e4b8a3d9904450c11ad1138b.png
+PASS image:images/im_889129caa6260430f1191fc2.png
+PASS image:images/im_50da69e68b83407cb610f034.png
+PASS image:images/im_067f399136af63eef19fb741.png
+PASS image:images/im_c87d4636ff5cdb8db2ef4efe.png
+PASS image:images/im_1ee8a084c620d15a6d905f9b.png
+PASS image:images/im_8f7b38799a78ea0f7138a5a6.png
+PASS image:images/im_6a3701209d9ac1fe24103aa9.png
+PASS image:images/im_c73cb8d3c57ce7d9f35d7ec3.png
+PASS image:images/im_9fc6d54c64cfbb9be3f63526.png
+PASS image:images/im_f95038923282dd7a57027890.png
+PASS image:images/im_a8e6d5d183964f21d2d453e1.png
+PASS image:images/im_229f4556050f753af3c65069.png
+PASS image:images/im_80825bcff98010ff6b70.png
+PASS image:images/im_e313ea2b75007ca2378a.png
+PASS image:images/im_981ea4eda738d9f996fa.png
+PASS image:images/im_401ca34adc04928d3343.png
+PASS image:images/im_f7b801d4d70682402894.png
+PASS image:images/im_86c2106cee15b8441303.png
+PASS image:images/im_4a622028925c2c3a45b7.png
+PASS image:images/im_61ce79656195bb55840e.png
+PASS image:images/im_4c43b65784c6e606c573.png
+PASS image:images/im_cacbdba98dfe80795fc6.png
+PASS image:images/im_ceb7e6b523a3356277a1.png
+PASS image:images/im_de5cf44432b046237359.png
+PASS image:images/im_01fcbf19bdaeaecf0b12.png
+PASS image:images/im_38891b945d4df58ee499.png
+PASS image:images/im_9260f3ecc396cf3f0095.png
+PASS image:images/im_4f553129a80ee6c55684.png
+PASS image:images/im_b57223a842bbf650d2c1.png
+PASS image:images/im_1b8b8eee6b4b007268a6.png
+PASS image:images/im_5c20af28894e3672c93f.png
+PASS image:images/im_bb7eb1e74c38f845c518.png
+PASS image:images/im_6134da030b0cff572fbd.png
+PASS image:images/im_39ec6685862243a9a4a5.png
+PASS image:images/im_95c3cb638e190a651523.png
+PASS image:images/im_3d5ece1460951fa86803.png
+PASS task:u_3871bfba722519f5cba0
+PASS task:u_40994e3458c35d27ba64
+PASS task:u_4440f6072c4f6c33e0d9
+PASS task:u_8d41d21759072b429026
+PASS task:u_377e867e16bae38f36f6
+PASS task:u_f5a0c1db997f04e4a405
+PASS task:u_17c34f711e6f2cb121f7
+PASS task:u_55c737e1c2d85a85bbd9
+PASS task:u_51cf3e04867919b83417
+PASS task:u_61b311add42eada2a2e5
+PASS task:u_4208d75fcb3bf0a4bbeb
+PASS task:u_a432a7c2654620680d5b
+PASS task:u_f3ca2a53a0888d6cf4bd
+PASS task:u_5f6e35ba1c01c90f748c
+PASS task:u_c3729a69252c1719be83
+PASS task:u_4e75b1ba7fa1957bda4a
+PASS task:u_07cc30fe59451cec20c6
+PASS task:u_da7715d948cb8040c7e0
+PASS task:u_72ca72f69441f8661811
+PASS task:u_6b8ae4858748ef9c6bda
+PASS task:u_e49bd8875ebc7336a272
+PASS task:u_efe60b569ded4f71f27d
+PASS task:u_407043df7675bf803caa
+PASS task:u_0f01644f98fe7815b8cf
+PASS task:u_0ecc26bfb6652bf2442d
+PASS task:u_b8490bc83e0f04cc1741
+PASS task:u_29ec21303166c2911829
+PASS task:u_29984533c7b8e3f2ffd7
+PASS task:u_df5601d03bb1a21d4e49
+PASS task:u_e622c1d0a7736b501d97
+PASS task:u_e727d81f37f2385d1a78
+PASS task:u_73fd11bdbe92f4ba0a7e
+PASS task:u_de966b7d108bcacc586f
+PASS task:u_eb1af7f813009e615136
+PASS task:u_83d33d0a41d042cecf8f
+PASS task:u_192f305fab8ee88b1841
+PASS task:u_97e993ebe6756d182344
+PASS task:u_fd844deeef4df33dd376
+PASS task:u_98c3ccd32bc00af254ff
+PASS task:u_6e787bd11e4c9fae3199
+PASS task:u_1773df45d5861b2ebb35
+PASS task:u_d3afe7936e4228338513
+PASS task:u_345a3e488059e8929275
+PASS task:u_a19fd1dc8ee562c0fba7
+PASS task:u_d618237e5e224a359e1c
+PASS task:u_ad81b4d435a455d048c7
+PASS task:u_52d9a73c3d5685f55cc0
+PASS task:u_73043f1188556f73722b
+PASS task:u_aeacf6017e24f4f0fb30
+PASS task:u_d64998203f62a8ec373f
+PASS task:u_d0a194efcfcbf978ac93
+PASS task:u_720c5989fa89a5cef5e2
+PASS task:u_9857e7632cef8bf0bbfd
+PASS task:u_ba777fbaeca88b983705
+PASS task:u_74489397119babdad1dc
+PASS task:u_9eb58cf655b54493dd77
+PASS task:u_60fdac47f1f20564f718
+PASS task:u_ca7e11632cc4d311dfe5
+PASS task:u_099cb90faaf6c555595f
+PASS task:u_2c38b5d863da83f55e21
+PASS task:u_77f1f18a9228ad3037c1
+PASS task:u_6c2ba0eb97fec0f91994
+PASS task:u_c56e8315c9edd5ff412c
+PASS task:u_30c536e5ab1a8dee99df
+PASS task:u_6ebdaeef9911fe954962
+PASS task:u_98e0669049c3d10da62a
+PASS task:u_071d7b4f51103886372f
+PASS task:u_3dcc63e4ee4348f9e0eb
+PASS task:u_00ebfdf337aebf388cb5
+PASS task:u_17507ed975f4055e6b8b
+PASS task:u_6c9a5a238e2681f5a34f
+PASS task:u_c57178844150ac04835b
+PASS task:u_db35e76964bd23632d30
+PASS task:u_69ab0f803d369fe3b3e2
+PASS task:u_c02c023624c028e0c978
+PASS task:u_96f2f8218a8a3e786b7a
+PASS task:u_41f038e9757c8902db23
+PASS task:u_1e22312baeda8193c1fc
+PASS task:u_5db3dd71b10f4f533da1
+PASS task:u_7c0a5c3acab0a9f5ea94
+PASS task:u_fccb766f67c848b1f004
+PASS task:u_9e029d2f239bf96fb397
+PASS task:u_dd970289cca9a7276095
+PASS task:u_b1787216d675b55b6bd0
+PASS task:u_032ec65facabaa8f6bff
+PASS task:u_fd9e94e7b5b798b941ea
+PASS task:u_297ca9aad4530ec86b4e
+PASS task:u_531fa1d4a5b11c1055e1
+PASS task:u_fbc7b91b36a912b134af
+PASS task:u_9526305bcb3035066ca1
+PASS task:u_1ab19c8a84bbbe3044e6
+PASS task:u_487eb0e73feeac6092ed
+PASS task:u_3759a161b14470fd0e34
+PASS task:u_b62968f6ca40c435681a
+PASS task:u_f51fd0d6a002c0881132
+PASS task:u_b6e0f59f47c1b22fa454
+PASS task:u_9c94d751b59303cc3dfa
+PASS task:u_22378eff50d48dc18b84
+PASS task:u_f6c1787127c09144b78c
+PASS task:u_4b5619029418d08881d9
+PASS task:u_2239846e0de3cedf0524
+PASS task:u_f7a91e3bd30dae97b90d
+PASS task:u_cc3149d56428bd6587a4
+PASS task:u_f13fc595c6fc7fe36929
+PASS task:u_b69b875e7f172321484f
+PASS task:u_12591bb6d3c95171f0aa
+PASS task:u_a0c8b508461694de3deb
+PASS task:u_fb21e6207f75798151c7
+PASS task:u_e12d117a3b8a5e8ccb9a
+PASS task:u_543df70f439cb4172859
+PASS task:x_37e2f4ca8576fff7e2d6
+PASS task:x_46e42943488f72ee224d
+PASS task:x_3a6382339f760a6c16ae
+PASS task:x_92d3b2cfc9a05cdc1d2b
+PASS task:x_e2b0821c063971d65c84
+PASS task:x_e067db900c3409919b1a
+PASS task:x_7736c42e21fd75622415
+PASS task:x_1fdc4f2dd4c66ab23168
+PASS task:x_2a80d57c33b2edc9998e
+PASS task:x_92531085999dc6be49ae
+PASS task:x_2ad61bceff4f6c58cb47
+PASS task:x_463882849e5ab9f0db60
+PASS task:x_79a60d603aee25faf41b
+PASS task:x_3f58da0235d07ded211c
+PASS task:x_ca1521fa079fcd7227f4
+PASS task:x_98a5d93edada2c661d0d
+PASS task:x_5fea226da151d2259072
+PASS model_input_hash
+PASS unique_ids_and_counts
+PASS image:images/im_1384260206237681ccd0027a.png
+PASS image:images/im_dc78c3e5fbce65b6e7fc982e.png
+PASS image:images/im_bede3a70c8acd9b5c5bf89e9.png
+PASS task:g_b1f2f0680ffec0af7141

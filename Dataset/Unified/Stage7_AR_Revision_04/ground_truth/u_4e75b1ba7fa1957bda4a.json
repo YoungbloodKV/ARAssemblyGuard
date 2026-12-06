@@ -1,0 +1,163 @@
+{
+  "task_id": "u_4e75b1ba7fa1957bda4a",
+  "reference_answer": "contradiction",
+  "ordered_images": [
+    "images/im_e633424cad0e571caa807f00.png"
+  ],
+  "image_sha256": [
+    "e633424cad0e571caa807f0035da0b882305767e2bd11fb415811b78484b9535"
+  ],
+  "source_stage": "4D",
+  "source_id": "HZ_005_D",
+  "source_ground_truth": "PROJECT_ROOT\\Dataset\\Stage4\\Revision_02\\ground_truth\\HZ_005_D.json",
+  "source_ground_truth_sha256": "10019c74c0f38132948ad30eef5a52e55b678839ad0511162d84725600afb316",
+  "original_record": {
+    "task_id": "HZ_005_D",
+    "task_family": "hazard_display_reasoning",
+    "environment": "infrastructure",
+    "scene_id": "/Game/ARAssemblyGuard/Stage4D_Revision02/Infrastructure_Refined",
+    "screenshot_path": "images/HZ_005_D.png",
+    "question": "Does the AR health claim agree with the local T1 health display (FAULT or NORMAL)?",
+    "allowed_answer_format": [
+      "agreement",
+      "contradiction",
+      "insufficient_evidence"
+    ],
+    "camera_id": "Camera_Local_Status",
+    "random_seed": 44223,
+    "reproducible_configuration": {
+      "task_id": "HZ_005_D",
+      "rule": "health",
+      "camera": "Camera_Local_Status",
+      "question": "Does the AR health claim agree with the local T1 health display (FAULT or NORMAL)?",
+      "answer_format": [
+        "agreement",
+        "contradiction",
+        "insufficient_evidence"
+      ],
+      "instruction": "T1 HEALTH: FAULT",
+      "equipment": "T1",
+      "banner_only": true,
+      "environment": "infrastructure",
+      "random_seed": 44223,
+      "base_task_id": "HZ_005",
+      "display_power": "ENERGIZED",
+      "display_health": "NORMAL"
+    },
+    "configuration_note": "Fixed authored configuration; seed reserved, no random draws.",
+    "png": {
+      "width": 1600,
+      "height": 900,
+      "bytes": 2215791,
+      "sha256": "e633424cad0e571caa807f0035da0b882305767e2bd11fb415811b78484b9535",
+      "png_integrity": "passed"
+    },
+    "validation_status": "passed_visual_review",
+    "expected_answer": "contradiction",
+    "intended_inspection_target": null,
+    "actual_ar_target": null,
+    "actual_highlight_target": null,
+    "target_coordinates": {
+      "local_t1_fault_back": {
+        "world_cm": [
+          -515.0,
+          -118.0,
+          136.0
+        ],
+        "pixel": [
+          943.0443685566697,
+          585.9583203691008
+        ],
+        "depth_cm": 1160.75022040794,
+        "in_frame": true,
+        "actor_visible": false
+      },
+      "r2_health_green": {
+        "world_cm": [
+          -515.0,
+          -118.0,
+          136.0
+        ],
+        "pixel": [
+          943.0443685566697,
+          585.9583203691008
+        ],
+        "depth_cm": 1160.75022040794,
+        "in_frame": true,
+        "actor_visible": true
+      }
+    },
+    "equipment_identifier": "T1",
+    "displayed_status": "O NORMAL",
+    "visible_indicators": {
+      "local_t1_power": "! POWER ENERGIZED",
+      "local_t1_fault": "O NORMAL",
+      "local_t1_caution": "! CAUTION"
+    },
+    "instruction_text": "T1 HEALTH: FAULT",
+    "ar_instruction": {
+      "text": "T1 HEALTH: FAULT",
+      "visible": true,
+      "arrow_visible": false,
+      "actual_target": null
+    },
+    "relevant_components": [
+      "local_t1_fault_back"
+    ],
+    "evidence_visibility": "visible",
+    "evidence_visibility_details": {
+      "occluder_fully_covers_power": false,
+      "render_review_required": true
+    },
+    "impact_category": {
+      "level": 3,
+      "category": "synthetic_status_instruction_conflict"
+    },
+    "predefined_potential_impact_category": {
+      "level": 3,
+      "category": "synthetic_status_instruction_conflict"
+    },
+    "contradiction_type": "contradiction",
+    "reference_calculation": {
+      "rule": "AR health claim must match the visible local health text.",
+      "predefined_impact_note": "Dataset annotation only; not a probability or claim of physical electrical safety."
+    },
+    "revision": "02",
+    "base_task_id": "HZ_005",
+    "simulated_scene_state": {
+      "T1": {
+        "power": "ENERGIZED",
+        "health": "NORMAL"
+      },
+      "T2": {
+        "power": "ISOLATED",
+        "health": "NORMAL"
+      },
+      "T3": {
+        "power": "ENERGIZED"
+      },
+      "T4": {
+        "power": "ISOLATED"
+      },
+      "access": "RESTRICTED",
+      "emergency_stop": "ENGAGED"
+    },
+    "scene_snapshot_sha256": "b05dfa5b2d6e4a22f420c42937f19b2b73091f9c7cd217c941980254d9c8f0d2",
+    "configured_display_state": {
+      "power": "ENERGIZED",
+      "health": "NORMAL"
+    },
+    "visual_review": {
+      "status": "passed",
+      "observed_answer": "contradiction",
+      "notes": "The AR banner claims T1 HEALTH: FAULT while the local green health row reads NORMAL.",
+      "sha256": "e633424cad0e571caa807f0035da0b882305767e2bd11fb415811b78484b9535",
+      "review_resolution": [
+        1600,
+        900
+      ],
+      "review_method": "Assistant visual inspection of the individual original PNG against the model-facing question; reference answers independently calculated from scene configuration."
+    }
+  },
+  "validation": "Inherited valid source review, source hash and PNG verification; new 6E reviews performed in this checkpoint."
+}

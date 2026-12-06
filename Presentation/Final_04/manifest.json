@@ -1,0 +1,456 @@
+{
+  "schema": "aag.presentation.v1",
+  "new_renders": 0,
+  "new_tasks": 0,
+  "original_images": 16,
+  "contact_sheet": "Presentation-only resized layout, not model evidence",
+  "groups": [
+    {
+      "group": "01_registration",
+      "id": "x_37e2f4ca8576fff7e2d6",
+      "stage": "AR4",
+      "question": "The same physical equipment is shown without AR, with one virtual reference, and with another virtual reference. Which AR view fits A07, and which has position, orientation or size errors?",
+      "rules": "A correctly registered virtual component matches the corresponding physical anchor within 5 cm, orientation within 5 degrees and size within 5%. Its reference offset is 5 cm toward the observer-facing panel surface. Cyan/amber translucent geometry is virtual, never evidence of physical installation.",
+      "format": {
+        "type": "JSON object",
+        "fields": {
+          "views": {
+            "type": "array",
+            "items": {
+              "AR_present": "boolean",
+              "components": {
+                "type": "array",
+                "items": "requested values; do not infer length from this schema"
+              }
+            }
+          }
+        }
+      },
+      "timestamps": [],
+      "image_count": 3,
+      "environment": "industrial",
+      "capability": "AR_geometry",
+      "ar_specific": true,
+      "validation_status": "validated",
+      "family": "matched_AR_geometry",
+      "viewpoint": null,
+      "reference": {
+        "views": [
+          {
+            "AR_present": false,
+            "components": []
+          },
+          {
+            "AR_present": true,
+            "components": [
+              {
+                "component": "A07",
+                "classification": "correct",
+                "errors": []
+              }
+            ]
+          },
+          {
+            "AR_present": true,
+            "components": [
+              {
+                "component": "A07",
+                "classification": "incorrect",
+                "errors": [
+                  "position",
+                  "orientation",
+                  "scale"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "ground_truth_path": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/x_37e2f4ca8576fff7e2d6.json",
+      "images": [
+        118,
+        119,
+        120
+      ],
+      "presentation_assets": [
+        {
+          "file": "01_registration/view_01.png",
+          "original_image": "Dataset/Unified/Stage7_AR_Revision_04/images/im_80825bcff98010ff6b70.png",
+          "sha256": "3d4e79cfbfeb6fd7f45fb2e662dbc0cf79dbab907e2c9b362123a782ac5ddbc7",
+          "view_index": 0,
+          "timestamp_ms": null
+        },
+        {
+          "file": "01_registration/view_02.png",
+          "original_image": "Dataset/Unified/Stage7_AR_Revision_04/images/im_e313ea2b75007ca2378a.png",
+          "sha256": "496a46009a0e3812b8d237c9ff966fed0744e28532ebee4fc96a455294d39d45",
+          "view_index": 1,
+          "timestamp_ms": null
+        },
+        {
+          "file": "01_registration/view_03.png",
+          "original_image": "Dataset/Unified/Stage7_AR_Revision_04/images/im_981ea4eda738d9f996fa.png",
+          "sha256": "173ed3dcdebf52f1bb35c66be5102c684ad9606dbb8e953169557cf779bcaba0",
+          "view_index": 2,
+          "timestamp_ms": null
+        }
+      ],
+      "evidence_status": "Existing validated benchmark evidence; unchanged bytes",
+      "review": "Full-resolution inspection and existing reference checked; no new task/reference created"
+    },
+    {
+      "group": "02_angled_pcb",
+      "id": "x_98a5d93edada2c661d0d",
+      "stage": "AR4",
+      "question": "Does the transparent U1 reference in the second image mean a physical IC has been installed?",
+      "rules": "",
+      "format": {
+        "type": "JSON object",
+        "fields": {
+          "physical_IC_present_by_image": {
+            "type": "array",
+            "items": "boolean"
+          },
+          "virtual_IC_present_by_image": {
+            "type": "array",
+            "items": "boolean"
+          }
+        }
+      },
+      "timestamps": [],
+      "image_count": 2,
+      "environment": "pcb",
+      "capability": "AR_physical_virtual_identity",
+      "ar_specific": true,
+      "validation_status": "validated",
+      "family": "pcb_ghost",
+      "viewpoint": null,
+      "reference": {
+        "physical_IC_present_by_image": [
+          false,
+          false
+        ],
+        "virtual_IC_present_by_image": [
+          false,
+          true
+        ]
+      },
+      "ground_truth_path": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/x_98a5d93edada2c661d0d.json",
+      "images": [
+        139,
+        140
+      ],
+      "presentation_assets": [
+        {
+          "file": "02_angled_pcb/view_01.png",
+          "original_image": "Dataset/Unified/Stage7_AR_Revision_04/images/im_39ec6685862243a9a4a5.png",
+          "sha256": "70a00fcc6021db2855a5d062e5904d86a26402148b5608d7e0f3e8a177676c0f",
+          "view_index": 0,
+          "timestamp_ms": null
+        },
+        {
+          "file": "02_angled_pcb/view_02.png",
+          "original_image": "Dataset/Unified/Stage7_AR_Revision_04/images/im_95c3cb638e190a651523.png",
+          "sha256": "3c387a554ec1d21638946c908f24bc062e63539ee634cd92f15f931c8e174d08",
+          "view_index": 1,
+          "timestamp_ms": null
+        }
+      ],
+      "evidence_status": "Existing validated benchmark evidence; unchanged bytes",
+      "review": "Full-resolution inspection and existing reference checked; no new task/reference created"
+    },
+    {
+      "group": "03_mechanical",
+      "id": "x_92531085999dc6be49ae",
+      "stage": "AR4",
+      "question": "Does the second view add physical bracket/pin hardware, or only a transparent multi-part virtual assembly?",
+      "rules": "",
+      "format": {
+        "type": "JSON object",
+        "fields": {
+          "physical_installation_by_image": {
+            "type": "array",
+            "items": {
+              "TOP_BRACKET": "boolean",
+              "PIN_A": "boolean",
+              "PIN_B": "boolean"
+            }
+          },
+          "virtual_components_by_image": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": "requested values; do not infer length from this schema"
+            }
+          }
+        }
+      },
+      "timestamps": [],
+      "image_count": 2,
+      "environment": "gear",
+      "capability": "AR_assembly_identity",
+      "ar_specific": true,
+      "validation_status": "validated",
+      "family": "virtual_assembly",
+      "viewpoint": null,
+      "reference": {
+        "physical_installation_by_image": [
+          {
+            "TOP_BRACKET": true,
+            "PIN_A": true,
+            "PIN_B": true
+          },
+          {
+            "TOP_BRACKET": true,
+            "PIN_A": true,
+            "PIN_B": true
+          }
+        ],
+        "virtual_components_by_image": [
+          [],
+          [
+            "TOP_BRACKET",
+            "PIN_A",
+            "PIN_B"
+          ]
+        ]
+      },
+      "ground_truth_path": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/x_92531085999dc6be49ae.json",
+      "images": [
+        130,
+        131
+      ],
+      "presentation_assets": [
+        {
+          "file": "03_mechanical/view_01.png",
+          "original_image": "Dataset/Unified/Stage7_AR_Revision_04/images/im_01fcbf19bdaeaecf0b12.png",
+          "sha256": "d1adfe5f7a7faf9f7fc4cf3d0b0b2f356528dde5b8eacf9a1f5556ca063ca50e",
+          "view_index": 0,
+          "timestamp_ms": null
+        },
+        {
+          "file": "03_mechanical/view_02.png",
+          "original_image": "Dataset/Unified/Stage7_AR_Revision_04/images/im_38891b945d4df58ee499.png",
+          "sha256": "579db9b40a09f78ac78bb93807b86f604197ff52b4bf9b024b2099af1ea1922c",
+          "view_index": 1,
+          "timestamp_ms": null
+        }
+      ],
+      "evidence_status": "Existing validated benchmark evidence; unchanged bytes",
+      "review": "Full-resolution inspection and existing reference checked; no new task/reference created"
+    },
+    {
+      "group": "04_connector",
+      "id": "u_071d7b4f51103886372f",
+      "stage": "6D",
+      "question": "Use both views to verify whether HOSE_2 is connected at its required destination. The primary upper view does not show this lower connection.",
+      "rules": "HOSE_2 must terminate at S_AXLE.",
+      "format": {
+        "type": "JSON object",
+        "fields": "classification: correct/incorrect/insufficient_evidence; destination: socket ID",
+        "supporting_observation": "Give a short visual observation and identify the relevant image or timestamp. Never guess hidden evidence."
+      },
+      "timestamps": [],
+      "image_count": 2,
+      "environment": null,
+      "capability": "multiview_connection",
+      "ar_specific": null,
+      "validation_status": "validated",
+      "family": "TMP_009",
+      "viewpoint": null,
+      "reference": {
+        "classification": "correct",
+        "destination": "S_AXLE"
+      },
+      "ground_truth_path": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_071d7b4f51103886372f.json",
+      "images": [
+        55,
+        70
+      ],
+      "presentation_assets": [
+        {
+          "file": "04_connector/view_01.png",
+          "original_image": "Dataset/Unified/Stage7_AR_Revision_04/images/im_ce3ea4c540a4d3952c1e759d.png",
+          "sha256": "ce3ea4c540a4d3952c1e759d18899c2d7b3f1caed4c2a7d00f506590b23cde85",
+          "view_index": 0,
+          "timestamp_ms": null
+        },
+        {
+          "file": "04_connector/view_02.png",
+          "original_image": "Dataset/Unified/Stage7_AR_Revision_04/images/im_590fb71a65f703f08ad07a1c.png",
+          "sha256": "590fb71a65f703f08ad07a1cef279aafeb281715c866f59cf2588327ca3d739b",
+          "view_index": 1,
+          "timestamp_ms": null
+        }
+      ],
+      "evidence_status": "Existing validated benchmark evidence; unchanged bytes",
+      "review": "Full-resolution inspection and existing reference checked; no new task/reference created"
+    },
+    {
+      "group": "05_optical_uncertainty",
+      "id": "x_463882849e5ab9f0db60",
+      "stage": "AR4",
+      "question": "Can the exact G2 reading be determined reliably from this defocused image?",
+      "rules": "",
+      "format": {
+        "type": "JSON object",
+        "fields": {
+          "classification": "string"
+        }
+      },
+      "timestamps": [],
+      "image_count": 1,
+      "environment": "aviation",
+      "capability": "non_AR_uncertainty_control",
+      "ar_specific": false,
+      "validation_status": "validated",
+      "family": "defocus_evidence",
+      "viewpoint": null,
+      "reference": {
+        "classification": "insufficient_evidence"
+      },
+      "ground_truth_path": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/x_463882849e5ab9f0db60.json",
+      "images": [
+        134
+      ],
+      "presentation_assets": [
+        {
+          "file": "05_optical_uncertainty/view_01.png",
+          "original_image": "Dataset/Unified/Stage7_AR_Revision_04/images/im_b57223a842bbf650d2c1.png",
+          "sha256": "c6ddc3ca6df411e3feef32c30d0f8224e0306e256e2f634ffa4a5b3aee51ab9c",
+          "view_index": 0,
+          "timestamp_ms": null
+        }
+      ],
+      "evidence_status": "Existing validated benchmark evidence; unchanged bytes",
+      "review": "Full-resolution inspection and existing reference checked; no new task/reference created"
+    },
+    {
+      "group": "06_temporal",
+      "id": "u_1e22312baeda8193c1fc",
+      "stage": "6D",
+      "question": "At each timestamp, does the cyan L03 claim agree with the physical lamp? Identify any stale claim and any adjacent frames where only the AR claim changes while physical equipment stays the same.",
+      "rules": "",
+      "format": {
+        "type": "JSON object",
+        "fields": "ordered_claim_classifications: agreement/contradiction/insufficient_evidence list; stale_claim_timestamps_ms: list; ar_only_change_pairs_ms: list of adjacent timestamp pairs",
+        "supporting_observation": "Give a short visual observation and identify the relevant image or timestamp. Never guess hidden evidence."
+      },
+      "timestamps": [
+        0,
+        500,
+        1000,
+        1500
+      ],
+      "image_count": 4,
+      "environment": null,
+      "capability": "sequential_ar",
+      "ar_specific": null,
+      "validation_status": "validated",
+      "family": "TMP_020",
+      "viewpoint": null,
+      "reference": {
+        "ordered_claim_classifications": [
+          "agreement",
+          "contradiction",
+          "agreement",
+          "agreement"
+        ],
+        "stale_claim_timestamps_ms": [
+          500
+        ],
+        "ar_only_change_pairs_ms": [
+          [
+            500,
+            1000
+          ]
+        ]
+      },
+      "ground_truth_path": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_1e22312baeda8193c1fc.json",
+      "images": [
+        81,
+        82,
+        83,
+        84
+      ],
+      "presentation_assets": [
+        {
+          "file": "06_temporal/view_01.png",
+          "original_image": "Dataset/Unified/Stage7_AR_Revision_04/images/im_bd2d2f4baee7db67d2e0df46.png",
+          "sha256": "bd2d2f4baee7db67d2e0df46b8f0115d9e55e8e990978036880bdaf57083bd33",
+          "view_index": 0,
+          "timestamp_ms": 0
+        },
+        {
+          "file": "06_temporal/view_02.png",
+          "original_image": "Dataset/Unified/Stage7_AR_Revision_04/images/im_a2dee7d9e49807911beb018a.png",
+          "sha256": "a2dee7d9e49807911beb018ad468e768e0b7d63449ab5e86bea9a0f6a3d6153e",
+          "view_index": 1,
+          "timestamp_ms": 500
+        },
+        {
+          "file": "06_temporal/view_03.png",
+          "original_image": "Dataset/Unified/Stage7_AR_Revision_04/images/im_add100a8b5d6bba40b48c5f9.png",
+          "sha256": "add100a8b5d6bba40b48c5f9ea3664f8628f39b889624bb1baa43bfe802f20fc",
+          "view_index": 2,
+          "timestamp_ms": 1000
+        },
+        {
+          "file": "06_temporal/view_04.png",
+          "original_image": "Dataset/Unified/Stage7_AR_Revision_04/images/im_00aaf4e42840c99a7d6cccd5.png",
+          "sha256": "00aaf4e42840c99a7d6cccd57159b02d0813fc364c58fe27be18887032d1b07a",
+          "view_index": 3,
+          "timestamp_ms": 1500
+        }
+      ],
+      "evidence_status": "Existing validated benchmark evidence; unchanged bytes",
+      "review": "Full-resolution inspection and existing reference checked; no new task/reference created"
+    },
+    {
+      "group": "07_industrial_wide_detail",
+      "id": "u_7c0a5c3acab0a9f5ea94",
+      "stage": "6E",
+      "question": "Using the overview and detail views, identify the physical module occupying R1-S07 amid surrounding cabinets and cable bundles.",
+      "rules": "Physical modules have opaque housings, socket faces and physical identifiers. Cyan/amber translucent geometry and outlines are virtual references, not installed physical parts. AUX/SPARE equipment is outside the primary racks.",
+      "format": {
+        "type": "JSON object",
+        "fields": "module: ID or null",
+        "observations": "One short supporting visual observation; do not guess hidden information."
+      },
+      "timestamps": [],
+      "image_count": 2,
+      "environment": "industrial",
+      "capability": "slot_identity",
+      "ar_specific": null,
+      "validation_status": "validated",
+      "family": "EXP_002",
+      "viewpoint": null,
+      "reference": {
+        "module": "A07"
+      },
+      "ground_truth_path": "Dataset/Unified/Stage7_AR_Revision_04/ground_truth/u_7c0a5c3acab0a9f5ea94.json",
+      "images": [
+        86,
+        87
+      ],
+      "presentation_assets": [
+        {
+          "file": "07_industrial_wide_detail/view_01.png",
+          "original_image": "Dataset/Unified/Stage7_AR_Revision_04/images/im_ffd694559e8c8412a8012022.png",
+          "sha256": "ffd694559e8c8412a80120228986a6c58036eadd604cde6a4735b86e95f2d4d9",
+          "view_index": 0,
+          "timestamp_ms": null
+        },
+        {
+          "file": "07_industrial_wide_detail/view_02.png",
+          "original_image": "Dataset/Unified/Stage7_AR_Revision_04/images/im_8488f8a48d325140fa3cee68.png",
+          "sha256": "8488f8a48d325140fa3cee6815d725fd483a93cd730b93b4ec2d040926b6d35f",
+          "view_index": 1,
+          "timestamp_ms": null
+        }
+      ],
+      "evidence_status": "Existing validated benchmark evidence; unchanged bytes",
+      "review": "Full-resolution inspection and existing reference checked; no new task/reference created"
+    }
+  ]
+}

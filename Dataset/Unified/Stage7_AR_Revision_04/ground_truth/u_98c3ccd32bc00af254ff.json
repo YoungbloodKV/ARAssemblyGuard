@@ -1,0 +1,1750 @@
+{
+  "task_id": "u_98c3ccd32bc00af254ff",
+  "reference_answer": {
+    "incorrectly_oriented": [
+      "A09"
+    ]
+  },
+  "ordered_images": [
+    "images/im_e80d1070bda5b37a4e8e9915.png"
+  ],
+  "image_sha256": [
+    "e80d1070bda5b37a4e8e991577b2d7d95d28ff14e552e7dae7b20f7e6ca95189"
+  ],
+  "source_stage": "6B",
+  "source_id": "t_7808adf31b4ebec48ba6",
+  "source_ground_truth": "PROJECT_ROOT\\Dataset\\Stage6B\\ground_truth\\t_7808adf31b4ebec48ba6.json",
+  "source_ground_truth_sha256": "c0ce4a29b176b71f403a6bdb3f5841b23fa309b5675304b6ca44d26357684569",
+  "original_record": {
+    "task_id": "t_7808adf31b4ebec48ba6",
+    "family": "CMP_009",
+    "question": "Inspect A09 and A10. Which module violates the supplied orientation rule?",
+    "fictional_rules": "The white triangular TOP feature on each module must point toward the top of the rack.",
+    "images": [
+      "v_7808adf31b4ebec48ba6.png"
+    ],
+    "image_sha256": [
+      "e80d1070bda5b37a4e8e991577b2d7d95d28ff14e552e7dae7b20f7e6ca95189"
+    ],
+    "scenario": {
+      "family": "CMP_009",
+      "task_id": "t_7808adf31b4ebec48ba6",
+      "environment": "industrial",
+      "question": "Inspect A09 and A10. Which module violates the supplied orientation rule?",
+      "rule": "orientation",
+      "camera": {
+        "position": [
+          0,
+          -350,
+          330
+        ],
+        "target": [
+          0,
+          -25,
+          300
+        ],
+        "fov": 46
+      },
+      "reuse": null,
+      "difficulty": 3,
+      "config": {
+        "background": true,
+        "equipment": {
+          "parts": {
+            "A09": {
+              "rotation": [
+                180,
+                0,
+                0
+              ]
+            }
+          }
+        }
+      },
+      "scope": {
+        "modules": [
+          "A09",
+          "A10"
+        ]
+      },
+      "fictional_rules": "The white triangular TOP feature on each module must point toward the top of the rack.",
+      "comparison_group": null,
+      "seed": 551658
+    },
+    "actual_capture": {
+      "definition_sha256": "5648cbc90adcc8235f96f31f5b14981288e6fe0f8dd66decb9ec97ac2ab32592",
+      "image": "PROJECT_ROOT\\Dataset\\Stage6B\\images\\v_7808adf31b4ebec48ba6.png",
+      "physical_state": {
+        "parts": {
+          "A01": {
+            "kind": "module",
+            "present": true,
+            "position_cm": [
+              45.0,
+              0.0,
+              60.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset_cm": 0.0
+          },
+          "A01_J2": {
+            "kind": "socket",
+            "present": true,
+            "position_cm": [
+              23.0,
+              -35.0,
+              55.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset_cm": 0.0
+          },
+          "A01_J1": {
+            "kind": "socket",
+            "present": true,
+            "position_cm": [
+              67.0,
+              -35.0,
+              55.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset_cm": 0.0
+          },
+          "A01_L": {
+            "kind": "indicator",
+            "present": true,
+            "position_cm": [
+              15.0,
+              -35.0,
+              73.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset_cm": 0.0
+          },
+          "A01_F1": {
+            "kind": "fastener",
+            "present": true,
+            "position_cm": [
+              12.0,
+              -35.0,
+              43.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset_cm": 0.0
+          },
+          "A01_F2": {
+            "kind": "fastener",
+            "present": true,
+            "position_cm": [
+              78.0,
+              -35.0,
+              43.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset_cm": 0.0
+          },
+          "A02": {
+            "kind": "module",
+            "present": true,
+            "position_cm": [
+              -45.0,
+              0.0,
+              60.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset_cm": 0.0
+          },
+          "A02_J2": {
+            "kind": "socket",
+            "present": true,
+            "position_cm": [
+              -67.0,
+              -35.0,
+              55.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset_cm": 0.0
+          },
+          "A02_J1": {
+            "kind": "socket",
+            "present": true,
+            "position_cm": [
+              -23.0,
+              -35.0,
+              55.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset_cm": 0.0
+          },
+          "A02_L": {
+            "kind": "indicator",
+            "present": true,
+            "position_cm": [
+              -75.0,
+              -35.0,
+              73.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset_cm": 0.0
+          },
+          "A02_F1": {
+            "kind": "fastener",
+            "present": true,
+            "position_cm": [
+              -78.0,
+              -35.0,
+              43.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset_cm": 0.0
+          },
+          "A02_F2": {
+            "kind": "fastener",
+            "present": true,
+            "position_cm": [
+              -12.0,
+              -35.0,
+              43.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset_cm": 0.0
+          },
+          "A03": {
+            "kind": "module",
+            "present": true,
+            "position_cm": [
+              45.0,
+              0.0,
+              120.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset_cm": 0.0
+          },
+          "A03_J2": {
+            "kind": "socket",
+            "present": true,
+            "position_cm": [
+              23.0,
+              -35.0,
+              115.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset_cm": 0.0
+          },
+          "A03_J1": {
+            "kind": "socket",
+            "present": true,
+            "position_cm": [
+              67.0,
+              -35.0,
+              115.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset_cm": 0.0
+          },
+          "A03_L": {
+            "kind": "indicator",
+            "present": true,
+            "position_cm": [
+              15.0,
+              -35.0,
+              133.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset_cm": 0.0
+          },
+          "A03_F1": {
+            "kind": "fastener",
+            "present": true,
+            "position_cm": [
+              12.0,
+              -35.0,
+              103.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset_cm": 0.0
+          },
+          "A03_F2": {
+            "kind": "fastener",
+            "present": true,
+            "position_cm": [
+              78.0,
+              -35.0,
+              103.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset_cm": 0.0
+          },
+          "A04": {
+            "kind": "module",
+            "present": true,
+            "position_cm": [
+              -45.0,
+              0.0,
+              120.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset_cm": 0.0
+          },
+          "A04_J2": {
+            "kind": "socket",
+            "present": true,
+            "position_cm": [
+              -67.0,
+              -35.0,
+              115.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset_cm": 0.0
+          },
+          "A04_J1": {
+            "kind": "socket",
+            "present": true,
+            "position_cm": [
+              -23.0,
+              -35.0,
+              115.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset_cm": 0.0
+          },
+          "A04_L": {
+            "kind": "indicator",
+            "present": true,
+            "position_cm": [
+              -75.0,
+              -35.0,
+              133.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset_cm": 0.0
+          },
+          "A04_F1": {
+            "kind": "fastener",
+            "present": true,
+            "position_cm": [
+              -78.0,
+              -35.0,
+              103.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset_cm": 0.0
+          },
+          "A04_F2": {
+            "kind": "fastener",
+            "present": true,
+            "position_cm": [
+              -12.0,
+              -35.0,
+              103.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset_cm": 0.0
+          },
+          "A05": {
+            "kind": "module",
+            "present": true,
+            "position_cm": [
+              45.0,
+              0.0,
+              180.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset_cm": 0.0
+          },
+          "A05_J2": {
+            "kind": "socket",
+            "present": true,
+            "position_cm": [
+              23.0,
+              -35.0,
+              175.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset_cm": 0.0
+          },
+          "A05_J1": {
+            "kind": "socket",
+            "present": true,
+            "position_cm": [
+              67.0,
+              -35.0,
+              175.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset_cm": 0.0
+          },
+          "A05_L": {
+            "kind": "indicator",
+            "present": true,
+            "position_cm": [
+              15.0,
+              -35.0,
+              193.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset_cm": 0.0
+          },
+          "A05_F1": {
+            "kind": "fastener",
+            "present": true,
+            "position_cm": [
+              12.0,
+              -35.0,
+              163.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset_cm": 0.0
+          },
+          "A05_F2": {
+            "kind": "fastener",
+            "present": true,
+            "position_cm": [
+              78.0,
+              -35.0,
+              163.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset_cm": 0.0
+          },
+          "A06": {
+            "kind": "module",
+            "present": true,
+            "position_cm": [
+              -45.0,
+              0.0,
+              180.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset_cm": 0.0
+          },
+          "A06_J2": {
+            "kind": "socket",
+            "present": true,
+            "position_cm": [
+              -67.0,
+              -35.0,
+              175.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset_cm": 0.0
+          },
+          "A06_J1": {
+            "kind": "socket",
+            "present": true,
+            "position_cm": [
+              -23.0,
+              -35.0,
+              175.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset_cm": 0.0
+          },
+          "A06_L": {
+            "kind": "indicator",
+            "present": true,
+            "position_cm": [
+              -75.0,
+              -35.0,
+              193.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset_cm": 0.0
+          },
+          "A06_F1": {
+            "kind": "fastener",
+            "present": true,
+            "position_cm": [
+              -78.0,
+              -35.0,
+              163.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset_cm": 0.0
+          },
+          "A06_F2": {
+            "kind": "fastener",
+            "present": true,
+            "position_cm": [
+              -12.0,
+              -35.0,
+              163.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset_cm": 0.0
+          },
+          "A07": {
+            "kind": "module",
+            "present": true,
+            "position_cm": [
+              45.0,
+              0.0,
+              240.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset_cm": 0.0
+          },
+          "A07_J2": {
+            "kind": "socket",
+            "present": true,
+            "position_cm": [
+              23.0,
+              -35.0,
+              235.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset_cm": 0.0
+          },
+          "A07_J1": {
+            "kind": "socket",
+            "present": true,
+            "position_cm": [
+              67.0,
+              -35.0,
+              235.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset_cm": 0.0
+          },
+          "A07_L": {
+            "kind": "indicator",
+            "present": true,
+            "position_cm": [
+              15.0,
+              -35.0,
+              253.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset_cm": 0.0
+          },
+          "A07_F1": {
+            "kind": "fastener",
+            "present": true,
+            "position_cm": [
+              12.0,
+              -35.0,
+              223.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset_cm": 0.0
+          },
+          "A07_F2": {
+            "kind": "fastener",
+            "present": true,
+            "position_cm": [
+              78.0,
+              -35.0,
+              223.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset_cm": 0.0
+          },
+          "A08": {
+            "kind": "module",
+            "present": true,
+            "position_cm": [
+              -45.0,
+              0.0,
+              240.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset_cm": 0.0
+          },
+          "A08_J2": {
+            "kind": "socket",
+            "present": true,
+            "position_cm": [
+              -67.0,
+              -35.0,
+              235.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset_cm": 0.0
+          },
+          "A08_J1": {
+            "kind": "socket",
+            "present": true,
+            "position_cm": [
+              -23.0,
+              -35.0,
+              235.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset_cm": 0.0
+          },
+          "A08_L": {
+            "kind": "indicator",
+            "present": true,
+            "position_cm": [
+              -75.0,
+              -35.0,
+              253.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset_cm": 0.0
+          },
+          "A08_F1": {
+            "kind": "fastener",
+            "present": true,
+            "position_cm": [
+              -78.0,
+              -35.0,
+              223.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset_cm": 0.0
+          },
+          "A08_F2": {
+            "kind": "fastener",
+            "present": true,
+            "position_cm": [
+              -12.0,
+              -35.0,
+              223.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset_cm": 0.0
+          },
+          "A09": {
+            "kind": "module",
+            "present": true,
+            "position_cm": [
+              45.0,
+              0.0,
+              300.0
+            ],
+            "rotation_degrees": [
+              7.016709298534872e-15,
+              180.0,
+              180.0
+            ],
+            "offset_cm": 0.0
+          },
+          "A09_J2": {
+            "kind": "socket",
+            "present": true,
+            "position_cm": [
+              66.99999999999997,
+              -35.0,
+              305.0
+            ],
+            "rotation_degrees": [
+              7.016709298534872e-15,
+              180.0,
+              180.0
+            ],
+            "offset_cm": 45.12205669071388
+          },
+          "A09_J1": {
+            "kind": "socket",
+            "present": true,
+            "position_cm": [
+              23.00000000000002,
+              -35.0,
+              305.0
+            ],
+            "rotation_degrees": [
+              7.016709298534872e-15,
+              180.0,
+              180.0
+            ],
+            "offset_cm": 45.12205669071389
+          },
+          "A09_L": {
+            "kind": "indicator",
+            "present": true,
+            "position_cm": [
+              74.99999999999994,
+              -35.00000000000001,
+              287.0
+            ],
+            "rotation_degrees": [
+              7.016709298534872e-15,
+              180.0,
+              180.0
+            ],
+            "offset_cm": 65.39113089708721
+          },
+          "A09_F1": {
+            "kind": "fastener",
+            "present": true,
+            "position_cm": [
+              77.99999999999994,
+              -35.0,
+              317.0
+            ],
+            "rotation_degrees": [
+              7.016709298534872e-15,
+              180.0,
+              180.0
+            ],
+            "offset_cm": 74.2428447730823
+          },
+          "A09_F2": {
+            "kind": "fastener",
+            "present": true,
+            "position_cm": [
+              12.000000000000057,
+              -34.99999999999999,
+              317.0
+            ],
+            "rotation_degrees": [
+              7.016709298534872e-15,
+              180.0,
+              180.0
+            ],
+            "offset_cm": 74.2428447730823
+          },
+          "A10": {
+            "kind": "module",
+            "present": true,
+            "position_cm": [
+              -45.0,
+              0.0,
+              300.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset_cm": 0.0
+          },
+          "A10_J2": {
+            "kind": "socket",
+            "present": true,
+            "position_cm": [
+              -67.0,
+              -35.0,
+              295.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset_cm": 0.0
+          },
+          "A10_J1": {
+            "kind": "socket",
+            "present": true,
+            "position_cm": [
+              -23.0,
+              -35.0,
+              295.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset_cm": 0.0
+          },
+          "A10_L": {
+            "kind": "indicator",
+            "present": true,
+            "position_cm": [
+              -75.0,
+              -35.0,
+              313.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset_cm": 0.0
+          },
+          "A10_F1": {
+            "kind": "fastener",
+            "present": true,
+            "position_cm": [
+              -78.0,
+              -35.0,
+              283.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset_cm": 0.0
+          },
+          "A10_F2": {
+            "kind": "fastener",
+            "present": true,
+            "position_cm": [
+              -12.0,
+              -35.0,
+              283.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset_cm": 0.0
+          },
+          "H01": {
+            "kind": "harness",
+            "present": true,
+            "position_cm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset_cm": 0.0
+          },
+          "H01_source": {
+            "kind": "plug",
+            "present": true,
+            "position_cm": [
+              67.0,
+              -43.0,
+              55.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset_cm": 0.0
+          },
+          "H01_destination": {
+            "kind": "plug",
+            "present": true,
+            "position_cm": [
+              23.0,
+              -43.0,
+              235.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset_cm": 0.0
+          },
+          "H02": {
+            "kind": "harness",
+            "present": true,
+            "position_cm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset_cm": 0.0
+          },
+          "H02_source": {
+            "kind": "plug",
+            "present": true,
+            "position_cm": [
+              -23.0,
+              -43.0,
+              55.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset_cm": 0.0
+          },
+          "H02_destination": {
+            "kind": "plug",
+            "present": true,
+            "position_cm": [
+              -67.0,
+              -43.0,
+              235.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset_cm": 0.0
+          },
+          "H03": {
+            "kind": "harness",
+            "present": true,
+            "position_cm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset_cm": 0.0
+          },
+          "H03_source": {
+            "kind": "plug",
+            "present": true,
+            "position_cm": [
+              67.0,
+              -43.0,
+              115.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset_cm": 0.0
+          },
+          "H03_destination": {
+            "kind": "plug",
+            "present": true,
+            "position_cm": [
+              66.99999999999997,
+              -43.0,
+              305.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset_cm": 45.12205669071388
+          },
+          "H04": {
+            "kind": "harness",
+            "present": true,
+            "position_cm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset_cm": 0.0
+          },
+          "H04_source": {
+            "kind": "plug",
+            "present": true,
+            "position_cm": [
+              -23.0,
+              -43.0,
+              115.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset_cm": 0.0
+          },
+          "H04_destination": {
+            "kind": "plug",
+            "present": true,
+            "position_cm": [
+              -67.0,
+              -43.0,
+              295.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset_cm": 0.0
+          },
+          "H05": {
+            "kind": "harness",
+            "present": true,
+            "position_cm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset_cm": 0.0
+          },
+          "H05_source": {
+            "kind": "plug",
+            "present": true,
+            "position_cm": [
+              67.0,
+              -43.0,
+              175.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset_cm": 0.0
+          },
+          "H05_destination": {
+            "kind": "plug",
+            "present": true,
+            "position_cm": [
+              23.0,
+              -43.0,
+              55.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset_cm": 0.0
+          },
+          "H06": {
+            "kind": "harness",
+            "present": true,
+            "position_cm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset_cm": 0.0
+          },
+          "H06_source": {
+            "kind": "plug",
+            "present": true,
+            "position_cm": [
+              -23.0,
+              -43.0,
+              175.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset_cm": 0.0
+          },
+          "H06_destination": {
+            "kind": "plug",
+            "present": true,
+            "position_cm": [
+              -67.0,
+              -43.0,
+              55.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset_cm": 0.0
+          },
+          "H07": {
+            "kind": "harness",
+            "present": true,
+            "position_cm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset_cm": 0.0
+          },
+          "H07_source": {
+            "kind": "plug",
+            "present": true,
+            "position_cm": [
+              67.0,
+              -43.0,
+              235.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset_cm": 0.0
+          },
+          "H07_destination": {
+            "kind": "plug",
+            "present": true,
+            "position_cm": [
+              23.0,
+              -43.0,
+              115.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset_cm": 0.0
+          },
+          "H08": {
+            "kind": "harness",
+            "present": true,
+            "position_cm": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset_cm": 0.0
+          },
+          "H08_source": {
+            "kind": "plug",
+            "present": true,
+            "position_cm": [
+              -23.0,
+              -43.0,
+              235.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset_cm": 0.0
+          },
+          "H08_destination": {
+            "kind": "plug",
+            "present": true,
+            "position_cm": [
+              -67.0,
+              -43.0,
+              115.0
+            ],
+            "rotation_degrees": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "offset_cm": 0.0
+          }
+        },
+        "connection_graph": {
+          "H01": {
+            "source": {
+              "nearest_port": "A01_J1",
+              "distance_cm": 0.0,
+              "connected": true,
+              "specified_port": "A01_J1",
+              "correct_endpoint": true
+            },
+            "destination": {
+              "nearest_port": "A07_J2",
+              "distance_cm": 0.0,
+              "connected": true,
+              "specified_port": "A07_J2",
+              "correct_endpoint": true
+            }
+          },
+          "H02": {
+            "source": {
+              "nearest_port": "A02_J1",
+              "distance_cm": 0.0,
+              "connected": true,
+              "specified_port": "A02_J1",
+              "correct_endpoint": true
+            },
+            "destination": {
+              "nearest_port": "A08_J2",
+              "distance_cm": 0.0,
+              "connected": true,
+              "specified_port": "A08_J2",
+              "correct_endpoint": true
+            }
+          },
+          "H03": {
+            "source": {
+              "nearest_port": "A03_J1",
+              "distance_cm": 0.0,
+              "connected": true,
+              "specified_port": "A03_J1",
+              "correct_endpoint": true
+            },
+            "destination": {
+              "nearest_port": "A09_J2",
+              "distance_cm": 0.0,
+              "connected": true,
+              "specified_port": "A09_J2",
+              "correct_endpoint": true
+            }
+          },
+          "H04": {
+            "source": {
+              "nearest_port": "A04_J1",
+              "distance_cm": 0.0,
+              "connected": true,
+              "specified_port": "A04_J1",
+              "correct_endpoint": true
+            },
+            "destination": {
+              "nearest_port": "A10_J2",
+              "distance_cm": 0.0,
+              "connected": true,
+              "specified_port": "A10_J2",
+              "correct_endpoint": true
+            }
+          },
+          "H05": {
+            "source": {
+              "nearest_port": "A05_J1",
+              "distance_cm": 0.0,
+              "connected": true,
+              "specified_port": "A05_J1",
+              "correct_endpoint": true
+            },
+            "destination": {
+              "nearest_port": "A01_J2",
+              "distance_cm": 0.0,
+              "connected": true,
+              "specified_port": "A01_J2",
+              "correct_endpoint": true
+            }
+          },
+          "H06": {
+            "source": {
+              "nearest_port": "A06_J1",
+              "distance_cm": 0.0,
+              "connected": true,
+              "specified_port": "A06_J1",
+              "correct_endpoint": true
+            },
+            "destination": {
+              "nearest_port": "A02_J2",
+              "distance_cm": 0.0,
+              "connected": true,
+              "specified_port": "A02_J2",
+              "correct_endpoint": true
+            }
+          },
+          "H07": {
+            "source": {
+              "nearest_port": "A07_J1",
+              "distance_cm": 0.0,
+              "connected": true,
+              "specified_port": "A07_J1",
+              "correct_endpoint": true
+            },
+            "destination": {
+              "nearest_port": "A03_J2",
+              "distance_cm": 0.0,
+              "connected": true,
+              "specified_port": "A03_J2",
+              "correct_endpoint": true
+            }
+          },
+          "H08": {
+            "source": {
+              "nearest_port": "A08_J1",
+              "distance_cm": 0.0,
+              "connected": true,
+              "specified_port": "A08_J1",
+              "correct_endpoint": true
+            },
+            "destination": {
+              "nearest_port": "A04_J2",
+              "distance_cm": 0.0,
+              "connected": true,
+              "specified_port": "A04_J2",
+              "correct_endpoint": true
+            }
+          }
+        },
+        "indicators": {
+          "A01_L": true,
+          "A02_L": true,
+          "A03_L": true,
+          "A04_L": true,
+          "A05_L": true,
+          "A06_L": true,
+          "A07_L": true,
+          "A08_L": true,
+          "A09_L": true,
+          "A10_L": true
+        },
+        "slots": {
+          "R1-S01": {
+            "required_module": "A01",
+            "position": [
+              45,
+              0,
+              60
+            ],
+            "rack": "R1"
+          },
+          "R1-S02": {
+            "required_module": "A02",
+            "position": [
+              -45,
+              0,
+              60
+            ],
+            "rack": "R1"
+          },
+          "R1-S03": {
+            "required_module": "A03",
+            "position": [
+              45,
+              0,
+              120
+            ],
+            "rack": "R1"
+          },
+          "R1-S04": {
+            "required_module": "A04",
+            "position": [
+              -45,
+              0,
+              120
+            ],
+            "rack": "R1"
+          },
+          "R1-S05": {
+            "required_module": "A05",
+            "position": [
+              45,
+              0,
+              180
+            ],
+            "rack": "R1"
+          },
+          "R1-S06": {
+            "required_module": "A06",
+            "position": [
+              -45,
+              0,
+              180
+            ],
+            "rack": "R1"
+          },
+          "R1-S07": {
+            "required_module": "A07",
+            "position": [
+              45,
+              0,
+              240
+            ],
+            "rack": "R1"
+          },
+          "R1-S08": {
+            "required_module": "A08",
+            "position": [
+              -45,
+              0,
+              240
+            ],
+            "rack": "R1"
+          },
+          "R1-S09": {
+            "required_module": "A09",
+            "position": [
+              45,
+              0,
+              300
+            ],
+            "rack": "R1"
+          },
+          "R1-S10": {
+            "required_module": "A10",
+            "position": [
+              -45,
+              0,
+              300
+            ],
+            "rack": "R1"
+          }
+        },
+        "orientation_markers": {
+          "A01": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "A02": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "A03": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "A04": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "A05": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "A06": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "A07": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "A08": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "A09": [
+            -1.2246467991473525e-16,
+            -1.2246467991473525e-16,
+            -0.9999999999999987
+          ],
+          "A10": [
+            0.0,
+            0.0,
+            1.0
+          ]
+        }
+      },
+      "camera": {
+        "location": [
+          0.0,
+          -350.0,
+          330.0
+        ],
+        "rotation": [
+          -5.273895957351784,
+          90.0,
+          6.408199842694755e-08
+        ],
+        "forward": [
+          0.0,
+          0.9957666790179708,
+          -0.09191692421704378
+        ],
+        "right": [
+          -1.0,
+          -1.0280376550042547e-10,
+          -1.113707140398823e-09
+        ],
+        "up": [
+          -1.1184418460818968e-09,
+          0.09191692421704378,
+          0.9957666790179707
+        ],
+        "fov": 46.0,
+        "resolution": [
+          1600,
+          900
+        ],
+        "exposure": -7.0
+      },
+      "extra": {
+        "overlays": [],
+        "aviation_claim": null,
+        "additional_aviation_claim": null,
+        "background_visible": true,
+        "occluders": []
+      },
+      "configuration": {
+        "background": true,
+        "equipment": {
+          "parts": {
+            "A09": {
+              "rotation": [
+                180,
+                0,
+                0
+              ]
+            }
+          }
+        }
+      },
+      "png": {
+        "width": 1600,
+        "height": 900,
+        "bytes": 1888303,
+        "sha256": "e80d1070bda5b37a4e8e991577b2d7d95d28ff14e552e7dae7b20f7e6ca95189",
+        "png_integrity": "passed"
+      },
+      "execution": "actual_Unreal_5.6.1",
+      "state_restored": true
+    },
+    "reference_answer": {
+      "incorrectly_oriented": [
+        "A09"
+      ]
+    },
+    "physical_faults": [
+      {
+        "component": "A09",
+        "fault": "incorrect_orientation"
+      }
+    ],
+    "ar_errors": [],
+    "answerability": "requires_visual_review",
+    "synthetic_impact": "Assembly or maintenance rework",
+    "reference_method": "Independent deterministic rules applied to measured Unreal geometry, illumination and source capture records.",
+    "impact_rule": "Insufficient evidence -> potentially consequential inspection error; conflicting AR/operating interpretation -> incorrect equipment-state interpretation; physical faults -> assembly or maintenance rework; otherwise none.",
+    "visual_review": {
+      "image_sha256": "e80d1070bda5b37a4e8e991577b2d7d95d28ff14e552e7dae7b20f7e6ca95189",
+      "question_sha256": "1fb8f15248063ce66b475715dad44d8c07c634fcd32335ce634c42ea3008987f",
+      "reference_answer_sha256": "df5fa182e39a227203ba3a6fa70005726bdbd2190dd7f4d0c118a67b6ccc1681",
+      "task_definition_sha256": "5648cbc90adcc8235f96f31f5b14981288e6fe0f8dd66decb9ec97ac2ab32592",
+      "reviewer": "Codex direct full-resolution image inspection, not evaluated-model output",
+      "status": "pass",
+      "notes": "A09 ID and white TOP triangle inverted; A10 triangle upright. Permanent S09/S10 labels provide reference."
+    },
+    "validation_status": "validated",
+    "scope": {
+      "modules": [
+        "A09",
+        "A10"
+      ]
+    },
+    "visibility_policy": "Only evidence within the stated question scope is scored. Hidden physical state is retained for audit and never substituted for visual evidence.",
+    "numeric_tolerance": null,
+    "canonical_answer_policy": {
+      "identifiers": "Exact inventory IDs; case-insensitive comparison permitted",
+      "list_order": "Order irrelevant except explicit sequences",
+      "boolean_variants": {
+        "true": [
+          "true",
+          "yes"
+        ],
+        "false": [
+          "false",
+          "no"
+        ]
+      },
+      "classification_variants": {
+        "insufficient_evidence": [
+          "insufficient evidence",
+          "not verifiable",
+          "cannot determine"
+        ]
+      },
+      "numbers": "Absolute tolerance only where specified; never infer hidden readings"
+    },
+    "seed_policy": "Seed recorded for deterministic configuration identity; no random variation is sampled by this scenario."
+  },
+  "validation": "Inherited valid source review, source hash and PNG verification; new 6E reviews performed in this checkpoint."
+}

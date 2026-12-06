@@ -1,0 +1,20 @@
+{
+  "ceiling": 5,
+  "attempts": [
+    {
+      "key": "x_0ba186fa08ccff97f841",
+      "name": "case_1_view_1",
+      "attempt": 1
+    },
+    {
+      "key": "x_2574484cc30a125f8fb8",
+      "name": "case_1_view_2",
+      "attempt": 2
+    },
+    {
+      "key": "x_e3d423dd80b15cd33b0c",
+      "name": "case_1_view_3",
+      "attempt": 3
+    }
+  ]
+}

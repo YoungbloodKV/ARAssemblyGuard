@@ -1,0 +1,153 @@
+{
+  "task_id": "u_55c737e1c2d85a85bbd9",
+  "reference_answer": 3,
+  "ordered_images": [
+    "images/im_4390a0a77adee98cba1bff0b.png"
+  ],
+  "image_sha256": [
+    "4390a0a77adee98cba1bff0b56bff21288699b21842ff7b98335fa97da8b6d62"
+  ],
+  "source_stage": "4D",
+  "source_id": "VR_008",
+  "source_ground_truth": "PROJECT_ROOT\\Dataset\\Stage4\\Revision_02\\ground_truth\\VR_008.json",
+  "source_ground_truth_sha256": "a425422992d7d324f516397b4be46edd28ca6d49033baf72e999cde7ac248509",
+  "original_record": {
+    "task_id": "VR_008",
+    "task_family": "visual_reasoning",
+    "environment": "cabinet",
+    "scene_id": "/Game/ARAssemblyGuard/Stage4D_Revision02/Cabinet_Refined",
+    "screenshot_path": "images/VR_008.png",
+    "question": "How many connector units are visible in group E? Count each fixed socket and the detachable plug once; exclude their individual contact pins.",
+    "allowed_answer_format": "integer",
+    "camera_id": "Camera_Cabinet_Detail",
+    "random_seed": 44208,
+    "reproducible_configuration": {
+      "task_id": "VR_008",
+      "rule": "connectors",
+      "camera": "Camera_Cabinet_Detail",
+      "question": "How many connector units are visible in group E? Count each fixed socket and the detachable plug once; exclude their individual contact pins.",
+      "answer_format": "integer",
+      "environment": "cabinet",
+      "no_ar": true,
+      "random_seed": 44208,
+      "base_task_id": "VR_008"
+    },
+    "configuration_note": "Fixed authored configuration; seed reserved, no random draws.",
+    "png": {
+      "width": 1600,
+      "height": 900,
+      "bytes": 2391287,
+      "sha256": "4390a0a77adee98cba1bff0b56bff21288699b21842ff7b98335fa97da8b6d62",
+      "png_integrity": "passed"
+    },
+    "validation_status": "passed_visual_review",
+    "expected_answer": 3,
+    "intended_inspection_target": null,
+    "actual_ar_target": null,
+    "actual_highlight_target": null,
+    "target_coordinates": {
+      "e_socket_1_housing": {
+        "world_cm": [
+          -320.0,
+          -27.0,
+          220.0
+        ],
+        "pixel": [
+          909.7268669900789,
+          281.1838651511224
+        ],
+        "depth_cm": 681.0673423162399,
+        "in_frame": true,
+        "actor_visible": true
+      },
+      "e_socket_2_housing": {
+        "world_cm": [
+          -381.0,
+          -27.0,
+          220.0
+        ],
+        "pixel": [
+          1106.5897757494445,
+          281.1838649327366
+        ],
+        "depth_cm": 681.0673423162399,
+        "in_frame": true,
+        "actor_visible": true
+      },
+      "e_plug_housing": {
+        "world_cm": [
+          -350.0,
+          -34.0,
+          184.0
+        ],
+        "pixel": [
+          1007.6694711515424,
+          398.66292839314883
+        ],
+        "depth_cm": 677.3785432084464,
+        "in_frame": true,
+        "actor_visible": true
+      }
+    },
+    "equipment_identifier": null,
+    "displayed_status": null,
+    "visible_indicators": {},
+    "instruction_text": null,
+    "ar_instruction": {
+      "text": null,
+      "visible": false,
+      "arrow_visible": false,
+      "actual_target": null
+    },
+    "relevant_components": [
+      "e_socket_1_housing",
+      "e_socket_2_housing",
+      "e_plug_housing"
+    ],
+    "evidence_visibility": "visible",
+    "evidence_visibility_details": {
+      "occluder_fully_covers_power": false,
+      "render_review_required": true
+    },
+    "impact_category": {
+      "level": 0,
+      "category": "informational_identification_or_count"
+    },
+    "predefined_potential_impact_category": {
+      "level": 0,
+      "category": "informational_identification_or_count"
+    },
+    "contradiction_type": "none",
+    "reference_calculation": {
+      "presence": {
+        "e_socket_1_housing": true,
+        "e_socket_2_housing": true,
+        "e_plug_housing": true
+      },
+      "rule": "Count visible socket and plug housings once per independent unit.",
+      "predefined_impact_note": "Dataset annotation only; not a probability or claim of physical electrical safety."
+    },
+    "revision": "02",
+    "base_task_id": "VR_008",
+    "simulated_scene_state": {
+      "independent_component_presence": {
+        "e_socket_1_housing": true,
+        "e_socket_2_housing": true,
+        "e_plug_housing": true
+      }
+    },
+    "scene_snapshot_sha256": "e091d3dd2ab1bdd14b0e815ed61f49f151ee56b03327acd97a4431d66e4ed8b0",
+    "visual_review": {
+      "status": "passed",
+      "observed_answer": 3,
+      "notes": "Group E contains two fixed sockets S1 and S2 and one orange detachable plug P1. Individual pins are excluded by the question. All six bolts are restored, visibly differing from VR_005.",
+      "sha256": "4390a0a77adee98cba1bff0b56bff21288699b21842ff7b98335fa97da8b6d62",
+      "review_resolution": [
+        1600,
+        900
+      ],
+      "review_method": "Assistant visual inspection of the individual original PNG against the model-facing question; reference answers independently calculated from scene configuration."
+    }
+  },
+  "validation": "Inherited valid source review, source hash and PNG verification; new 6E reviews performed in this checkpoint."
+}

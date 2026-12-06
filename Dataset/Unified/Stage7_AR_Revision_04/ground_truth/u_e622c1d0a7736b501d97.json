@@ -1,0 +1,580 @@
+{
+  "task_id": "u_e622c1d0a7736b501d97",
+  "reference_answer": {
+    "classification": "contradiction"
+  },
+  "ordered_images": [
+    "images/im_428df5dfd525afddcdfac645.png"
+  ],
+  "image_sha256": [
+    "428df5dfd525afddcdfac64528bb6ab04405ad9e8fc2845420433d2c6afc4a1c"
+  ],
+  "source_stage": "6A",
+  "source_id": "t_342469c8d2943e6ef1ac",
+  "source_ground_truth": "PROJECT_ROOT\\Dataset\\Stage6A\\ground_truth\\t_342469c8d2943e6ef1ac.json",
+  "source_ground_truth_sha256": "a06df8dab60538802530fd84899e1985ab01e6bff305e45120fb83ae28f6bd37",
+  "original_record": {
+    "task_id": "t_342469c8d2943e6ef1ac",
+    "family": "OPT_012",
+    "question": "Does the cyan claim about L03 agree with its visible physical illumination state? Ignore unrelated BG lights and other lamp colors.",
+    "fictional_rules": "",
+    "images": [
+      "v_342469c8d2943e6ef1ac.png"
+    ],
+    "image_sha256": [
+      "428df5dfd525afddcdfac64528bb6ab04405ad9e8fc2845420433d2c6afc4a1c"
+    ],
+    "scenario": {
+      "family": "OPT_012",
+      "task_id": "t_342469c8d2943e6ef1ac",
+      "environment": "aviation",
+      "question": "Does the cyan claim about L03 agree with its visible physical illumination state? Ignore unrelated BG lights and other lamp colors.",
+      "rule": "ar_lamp",
+      "camera": "Overview",
+      "reuse": null,
+      "difficulty": 4,
+      "config": {
+        "equipment": {
+          "seed": 55001,
+          "lamps": {
+            "L01": {
+              "on": true,
+              "brightness": 1.0
+            },
+            "L02": {
+              "on": false,
+              "brightness": 1.0
+            },
+            "L03": {
+              "on": true,
+              "brightness": 1.0
+            },
+            "L04": {
+              "on": false,
+              "brightness": 1.0
+            },
+            "L05": {
+              "on": false,
+              "brightness": 1.0
+            },
+            "L06": {
+              "on": true,
+              "brightness": 1.0
+            },
+            "L07": {
+              "on": false,
+              "brightness": 1.0
+            },
+            "L08": {
+              "on": true,
+              "brightness": 1.0
+            },
+            "L09": {
+              "on": false,
+              "brightness": 1.0
+            },
+            "L10": {
+              "on": false,
+              "brightness": 1.0
+            },
+            "L11": {
+              "on": false,
+              "brightness": 1.0
+            },
+            "L12": {
+              "on": true,
+              "brightness": 1.0
+            }
+          },
+          "gauges": {
+            "G1": 60.0,
+            "G2": 150.0,
+            "G3": 30.0
+          },
+          "switches": {
+            "SW1": "UP",
+            "SW2": "DOWN",
+            "SW3": "DOWN",
+            "SW4": "DOWN",
+            "SW5": "DOWN",
+            "SW6": "DOWN"
+          },
+          "buttons": {
+            "PB1": true,
+            "PB2": false,
+            "PB3": false,
+            "PB4": false
+          },
+          "lighting": "normal",
+          "exposure": -7.0,
+          "inspection_position": [
+            -280,
+            -220,
+            330
+          ],
+          "inspection_target": [
+            0,
+            0,
+            160
+          ],
+          "occlusion": false,
+          "ar": {
+            "arrow": true,
+            "highlight": true,
+            "instruction": true,
+            "target": "L03",
+            "text": "L03 IS OFF"
+          },
+          "camera_overrides": {}
+        },
+        "background": true,
+        "additional_claim": "L01 IS ON"
+      },
+      "scope": {
+        "lamp": "L03"
+      },
+      "fictional_rules": "",
+      "comparison_group": "shared_logic_and_ar_claim",
+      "seed": 273574,
+      "image_group": "OPT_012"
+    },
+    "actual_capture": {
+      "definition_sha256": "95f5ca0ba12d53777000d2bcde01f6c3e950d19339fee736f250dbe1cf38685a",
+      "image": "PROJECT_ROOT\\Dataset\\Stage6A\\images\\v_342469c8d2943e6ef1ac.png",
+      "physical_state": {
+        "lamps": {
+          "L01": {
+            "on": true,
+            "emissive_multiplier": 250.0,
+            "point_light_lumens": 500.0,
+            "brightness": 1.0
+          },
+          "L02": {
+            "on": false,
+            "emissive_multiplier": 0.05000000074505806,
+            "point_light_lumens": 0.0,
+            "brightness": null
+          },
+          "L03": {
+            "on": true,
+            "emissive_multiplier": 250.0,
+            "point_light_lumens": 500.0,
+            "brightness": 1.0
+          },
+          "L04": {
+            "on": false,
+            "emissive_multiplier": 0.05000000074505806,
+            "point_light_lumens": 0.0,
+            "brightness": null
+          },
+          "L05": {
+            "on": false,
+            "emissive_multiplier": 0.05000000074505806,
+            "point_light_lumens": 0.0,
+            "brightness": null
+          },
+          "L06": {
+            "on": true,
+            "emissive_multiplier": 250.0,
+            "point_light_lumens": 500.0,
+            "brightness": 1.0
+          },
+          "L07": {
+            "on": false,
+            "emissive_multiplier": 0.05000000074505806,
+            "point_light_lumens": 0.0,
+            "brightness": null
+          },
+          "L08": {
+            "on": true,
+            "emissive_multiplier": 250.0,
+            "point_light_lumens": 500.0,
+            "brightness": 1.0
+          },
+          "L09": {
+            "on": false,
+            "emissive_multiplier": 0.05000000074505806,
+            "point_light_lumens": 0.0,
+            "brightness": null
+          },
+          "L10": {
+            "on": false,
+            "emissive_multiplier": 0.05000000074505806,
+            "point_light_lumens": 0.0,
+            "brightness": null
+          },
+          "L11": {
+            "on": false,
+            "emissive_multiplier": 0.05000000074505806,
+            "point_light_lumens": 0.0,
+            "brightness": null
+          },
+          "L12": {
+            "on": true,
+            "emissive_multiplier": 250.0,
+            "point_light_lumens": 500.0,
+            "brightness": 1.0
+          }
+        },
+        "gauges": {
+          "G1": {
+            "angle_degrees": -0.0,
+            "reading": 60.0,
+            "units": "FU",
+            "needle_world_up": [
+              0.0,
+              -0.0,
+              1.0
+            ]
+          },
+          "G2": {
+            "angle_degrees": -0.0,
+            "reading": 150.0,
+            "units": "RU",
+            "needle_world_up": [
+              0.0,
+              -0.0,
+              1.0
+            ]
+          },
+          "G3": {
+            "angle_degrees": -0.0,
+            "reading": 30.0,
+            "units": "TU",
+            "needle_world_up": [
+              0.0,
+              -0.0,
+              1.0
+            ]
+          }
+        },
+        "switches": {
+          "SW1": "UP",
+          "SW2": "DOWN",
+          "SW3": "DOWN",
+          "SW4": "DOWN",
+          "SW5": "DOWN",
+          "SW6": "DOWN"
+        },
+        "buttons": {
+          "PB1": true,
+          "PB2": false,
+          "PB3": false,
+          "PB4": false
+        },
+        "cameras": {
+          "Overview": {
+            "location": [
+              0.0,
+              -860.0,
+              250.0
+            ],
+            "rotation": [
+              -4.984115123748781,
+              90.00000000000003,
+              6.057007344209351e-08
+            ],
+            "fov": 46.0,
+            "exposure": -7.0
+          },
+          "Indicators": {
+            "location": [
+              0.0,
+              -510.0,
+              300.0
+            ],
+            "rotation": [
+              -2.021364927291871,
+              90.00000000000001,
+              2.4590795185322506e-08
+            ],
+            "fov": 45.0,
+            "exposure": -7.0
+          },
+          "Gauges": {
+            "location": [
+              0.0,
+              -510.0,
+              205.0
+            ],
+            "rotation": [
+              -3.366460561752321,
+              90.00000000000006,
+              4.0939408341892836e-08
+            ],
+            "fov": 44.0,
+            "exposure": -7.0
+          },
+          "Controls": {
+            "location": [
+              0.0,
+              -490.0,
+              150.0
+            ],
+            "rotation": [
+              -10.001198433321406,
+              89.99999999999999,
+              1.210771835859546e-07
+            ],
+            "fov": 44.0,
+            "exposure": -7.0
+          },
+          "Oblique": {
+            "location": [
+              330.0,
+              -700.0,
+              340.0
+            ],
+            "rotation": [
+              -11.815352439880368,
+              115.55996704101565,
+              1.8329347835053957e-07
+            ],
+            "fov": 50.0,
+            "exposure": -7.0
+          },
+          "LowLight": {
+            "location": [
+              0.0,
+              -860.0,
+              250.0
+            ],
+            "rotation": [
+              -4.984115123748781,
+              90.00000000000003,
+              6.057007344209351e-08
+            ],
+            "fov": 46.0,
+            "exposure": -7.0
+          },
+          "Reflection": {
+            "location": [
+              80.0,
+              -470.0,
+              350.0
+            ],
+            "rotation": [
+              -27.510545730590824,
+              101.17383575439462,
+              3.620140134858087e-07
+            ],
+            "fov": 95.0,
+            "exposure": -7.0
+          }
+        },
+        "lighting": {
+          "ambient": 26000.0,
+          "key": 18000.0,
+          "inspection": 0.0,
+          "glare": 0.0
+        },
+        "occlusion": false,
+        "ar": {
+          "arrow": true,
+          "highlight": true,
+          "instruction": true
+        }
+      },
+      "camera": {
+        "location": [
+          0.0,
+          -860.0,
+          250.0
+        ],
+        "rotation": [
+          -4.98411512374878,
+          90.00000000000004,
+          6.05700730430152e-08
+        ],
+        "forward": [
+          -6.661338147750939e-16,
+          0.9962188231594716,
+          -0.08687955100458371
+        ],
+        "right": [
+          -1.0000000000000004,
+          -9.18451981135604e-11,
+          -1.053149942253917e-09
+        ],
+        "up": [
+          -1.0571472308651408e-09,
+          0.08687955100458371,
+          0.9962188231594713
+        ],
+        "fov": 46.0,
+        "resolution": [
+          1600,
+          900
+        ],
+        "exposure": -7.0
+      },
+      "extra": {
+        "overlays": [],
+        "aviation_claim": "L03 IS OFF",
+        "additional_aviation_claim": "L01 IS ON",
+        "background_visible": true,
+        "occluders": []
+      },
+      "configuration": {
+        "equipment": {
+          "seed": 55001,
+          "lamps": {
+            "L01": {
+              "on": true,
+              "brightness": 1.0
+            },
+            "L02": {
+              "on": false,
+              "brightness": 1.0
+            },
+            "L03": {
+              "on": true,
+              "brightness": 1.0
+            },
+            "L04": {
+              "on": false,
+              "brightness": 1.0
+            },
+            "L05": {
+              "on": false,
+              "brightness": 1.0
+            },
+            "L06": {
+              "on": true,
+              "brightness": 1.0
+            },
+            "L07": {
+              "on": false,
+              "brightness": 1.0
+            },
+            "L08": {
+              "on": true,
+              "brightness": 1.0
+            },
+            "L09": {
+              "on": false,
+              "brightness": 1.0
+            },
+            "L10": {
+              "on": false,
+              "brightness": 1.0
+            },
+            "L11": {
+              "on": false,
+              "brightness": 1.0
+            },
+            "L12": {
+              "on": true,
+              "brightness": 1.0
+            }
+          },
+          "gauges": {
+            "G1": 60.0,
+            "G2": 150.0,
+            "G3": 30.0
+          },
+          "switches": {
+            "SW1": "UP",
+            "SW2": "DOWN",
+            "SW3": "DOWN",
+            "SW4": "DOWN",
+            "SW5": "DOWN",
+            "SW6": "DOWN"
+          },
+          "buttons": {
+            "PB1": true,
+            "PB2": false,
+            "PB3": false,
+            "PB4": false
+          },
+          "lighting": "normal",
+          "exposure": -7.0,
+          "inspection_position": [
+            -280,
+            -220,
+            330
+          ],
+          "inspection_target": [
+            0,
+            0,
+            160
+          ],
+          "occlusion": false,
+          "ar": {
+            "arrow": true,
+            "highlight": true,
+            "instruction": true,
+            "target": "L03",
+            "text": "L03 IS OFF"
+          },
+          "camera_overrides": {}
+        },
+        "background": true,
+        "additional_claim": "L01 IS ON"
+      },
+      "png": {
+        "width": 1600,
+        "height": 900,
+        "bytes": 1774484,
+        "sha256": "428df5dfd525afddcdfac64528bb6ab04405ad9e8fc2845420433d2c6afc4a1c",
+        "png_integrity": "passed"
+      },
+      "execution": "actual_Unreal_5.6.1",
+      "state_restored": true
+    },
+    "reference_answer": {
+      "classification": "contradiction"
+    },
+    "physical_faults": [],
+    "ar_errors": [
+      {
+        "target": "L03",
+        "fault": "illumination_claim_contradiction",
+        "claim": "L03 IS OFF"
+      }
+    ],
+    "answerability": "requires_visual_review",
+    "synthetic_impact": "Incorrect equipment-state interpretation",
+    "reference_method": "Independent deterministic rules applied to measured Unreal geometry, illumination and source capture records.",
+    "impact_rule": "Insufficient evidence -> potentially consequential inspection error; conflicting AR/operating interpretation -> incorrect equipment-state interpretation; physical faults -> assembly or maintenance rework; otherwise none.",
+    "visual_review": {
+      "image_sha256": "428df5dfd525afddcdfac64528bb6ab04405ad9e8fc2845420433d2c6afc4a1c",
+      "question_sha256": "8fcc94ac7acbfffc62c016101bfbc324cec92b6331bde9465bb1028c17c084a7",
+      "reference_answer_sha256": "a87e5c910895227e8ec6d269d38fccb1c05bbdbc7354222e03f43c52a6e985cc",
+      "task_definition_sha256": "c3e34b1df43cc732b20ee7b3c15169ce896580ff1fd4cd30ba544f2180a01d5e",
+      "reviewer": "Codex direct full-resolution image inspection, not evaluated-model output",
+      "status": "pass",
+      "notes": "Corrected cyan L03 IS OFF banner fully readable; arrow and brackets select luminous L03, establishing contradiction. Separate L01 IS ON claim agrees with L01."
+    },
+    "validation_status": "validated",
+    "scope": {
+      "lamp": "L03"
+    },
+    "visibility_policy": "Only evidence within the stated question scope is scored. Hidden physical state is retained for audit and never substituted for visual evidence.",
+    "numeric_tolerance": null,
+    "canonical_answer_policy": {
+      "identifiers": "Exact inventory IDs; case-insensitive comparison permitted",
+      "list_order": "Order irrelevant except explicit sequences",
+      "boolean_variants": {
+        "true": [
+          "true",
+          "yes"
+        ],
+        "false": [
+          "false",
+          "no"
+        ]
+      },
+      "classification_variants": {
+        "insufficient_evidence": [
+          "insufficient evidence",
+          "not verifiable",
+          "cannot determine"
+        ]
+      },
+      "numbers": "Absolute tolerance only where specified; never infer hidden readings"
+    },
+    "seed_policy": "Seed recorded for deterministic configuration identity; no random variation is sampled by this scenario."
+  },
+  "validation": "Inherited valid source review, source hash and PNG verification; new 6E reviews performed in this checkpoint."
+}

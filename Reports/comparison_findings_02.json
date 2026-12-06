@@ -1,0 +1,652 @@
+{
+  "schema": "aag.comparison-findings.v1",
+  "status": "awaiting_authorized_execution",
+  "plan_sha256": "6ab44a71b6851bc61392859ce25f44d16936c6b4b9ab3cf5de10e19da6e950da",
+  "per_model": {
+    "openai:gpt-5.4-mini": {
+      "attempted": 0,
+      "completed": 0,
+      "strict_correct": 0,
+      "strict_accuracy_of_attempted": null,
+      "normalized_accuracy_of_attempted": null,
+      "format_mismatches": 0,
+      "response_status_counts": {},
+      "failure_categories": {},
+      "strict_accuracy_of_completed": null,
+      "incorrect_completed_predictions": 0,
+      "mean_answer_field_accuracy": null,
+      "fault_metrics": {
+        "scored_records": 0,
+        "true_positives": 0,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "temporal_frame_accuracy": null,
+      "temporal_frames_scored": 0,
+      "known_cost_usd": 0,
+      "unknown_cost_records": 0,
+      "mean_latency_seconds": null,
+      "task_diagnostics": []
+    },
+    "gemini:gemini-3.8-flash": {
+      "attempted": 0,
+      "completed": 0,
+      "strict_correct": 0,
+      "strict_accuracy_of_attempted": null,
+      "normalized_accuracy_of_attempted": null,
+      "format_mismatches": 0,
+      "response_status_counts": {},
+      "failure_categories": {},
+      "strict_accuracy_of_completed": null,
+      "incorrect_completed_predictions": 0,
+      "mean_answer_field_accuracy": null,
+      "fault_metrics": {
+        "scored_records": 0,
+        "true_positives": 0,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "temporal_frame_accuracy": null,
+      "temporal_frames_scored": 0,
+      "known_cost_usd": 0,
+      "unknown_cost_records": 0,
+      "mean_latency_seconds": null,
+      "task_diagnostics": []
+    }
+  },
+  "per_capability": {
+    "3D_AR_geometry": {
+      "openai:gpt-5.4-mini": {
+        "attempted": 0,
+        "completed": 0,
+        "strict_correct": 0,
+        "strict_accuracy_of_attempted": null,
+        "normalized_accuracy_of_attempted": null,
+        "format_mismatches": 0,
+        "response_status_counts": {},
+        "failure_categories": {},
+        "strict_accuracy_of_completed": null,
+        "incorrect_completed_predictions": 0,
+        "mean_answer_field_accuracy": null,
+        "fault_metrics": {
+          "scored_records": 0,
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "temporal_frame_accuracy": null,
+        "temporal_frames_scored": 0,
+        "known_cost_usd": 0,
+        "unknown_cost_records": 0,
+        "mean_latency_seconds": null,
+        "task_diagnostics": []
+      },
+      "gemini:gemini-3.8-flash": {
+        "attempted": 0,
+        "completed": 0,
+        "strict_correct": 0,
+        "strict_accuracy_of_attempted": null,
+        "normalized_accuracy_of_attempted": null,
+        "format_mismatches": 0,
+        "response_status_counts": {},
+        "failure_categories": {},
+        "strict_accuracy_of_completed": null,
+        "incorrect_completed_predictions": 0,
+        "mean_answer_field_accuracy": null,
+        "fault_metrics": {
+          "scored_records": 0,
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "temporal_frame_accuracy": null,
+        "temporal_frames_scored": 0,
+        "known_cost_usd": 0,
+        "unknown_cost_records": 0,
+        "mean_latency_seconds": null,
+        "task_diagnostics": []
+      }
+    },
+    "AR_guidance_and_positive_controls": {
+      "openai:gpt-5.4-mini": {
+        "attempted": 0,
+        "completed": 0,
+        "strict_correct": 0,
+        "strict_accuracy_of_attempted": null,
+        "normalized_accuracy_of_attempted": null,
+        "format_mismatches": 0,
+        "response_status_counts": {},
+        "failure_categories": {},
+        "strict_accuracy_of_completed": null,
+        "incorrect_completed_predictions": 0,
+        "mean_answer_field_accuracy": null,
+        "fault_metrics": {
+          "scored_records": 0,
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "temporal_frame_accuracy": null,
+        "temporal_frames_scored": 0,
+        "known_cost_usd": 0,
+        "unknown_cost_records": 0,
+        "mean_latency_seconds": null,
+        "task_diagnostics": []
+      },
+      "gemini:gemini-3.8-flash": {
+        "attempted": 0,
+        "completed": 0,
+        "strict_correct": 0,
+        "strict_accuracy_of_attempted": null,
+        "normalized_accuracy_of_attempted": null,
+        "format_mismatches": 0,
+        "response_status_counts": {},
+        "failure_categories": {},
+        "strict_accuracy_of_completed": null,
+        "incorrect_completed_predictions": 0,
+        "mean_answer_field_accuracy": null,
+        "fault_metrics": {
+          "scored_records": 0,
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "temporal_frame_accuracy": null,
+        "temporal_frames_scored": 0,
+        "known_cost_usd": 0,
+        "unknown_cost_records": 0,
+        "mean_latency_seconds": null,
+        "task_diagnostics": []
+      }
+    },
+    "multi_view_comparison": {
+      "openai:gpt-5.4-mini": {
+        "attempted": 0,
+        "completed": 0,
+        "strict_correct": 0,
+        "strict_accuracy_of_attempted": null,
+        "normalized_accuracy_of_attempted": null,
+        "format_mismatches": 0,
+        "response_status_counts": {},
+        "failure_categories": {},
+        "strict_accuracy_of_completed": null,
+        "incorrect_completed_predictions": 0,
+        "mean_answer_field_accuracy": null,
+        "fault_metrics": {
+          "scored_records": 0,
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "temporal_frame_accuracy": null,
+        "temporal_frames_scored": 0,
+        "known_cost_usd": 0,
+        "unknown_cost_records": 0,
+        "mean_latency_seconds": null,
+        "task_diagnostics": []
+      },
+      "gemini:gemini-3.8-flash": {
+        "attempted": 0,
+        "completed": 0,
+        "strict_correct": 0,
+        "strict_accuracy_of_attempted": null,
+        "normalized_accuracy_of_attempted": null,
+        "format_mismatches": 0,
+        "response_status_counts": {},
+        "failure_categories": {},
+        "strict_accuracy_of_completed": null,
+        "incorrect_completed_predictions": 0,
+        "mean_answer_field_accuracy": null,
+        "fault_metrics": {
+          "scored_records": 0,
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "temporal_frame_accuracy": null,
+        "temporal_frames_scored": 0,
+        "known_cost_usd": 0,
+        "unknown_cost_records": 0,
+        "mean_latency_seconds": null,
+        "task_diagnostics": []
+      }
+    },
+    "optical_uncertainty": {
+      "openai:gpt-5.4-mini": {
+        "attempted": 0,
+        "completed": 0,
+        "strict_correct": 0,
+        "strict_accuracy_of_attempted": null,
+        "normalized_accuracy_of_attempted": null,
+        "format_mismatches": 0,
+        "response_status_counts": {},
+        "failure_categories": {},
+        "strict_accuracy_of_completed": null,
+        "incorrect_completed_predictions": 0,
+        "mean_answer_field_accuracy": null,
+        "fault_metrics": {
+          "scored_records": 0,
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "temporal_frame_accuracy": null,
+        "temporal_frames_scored": 0,
+        "known_cost_usd": 0,
+        "unknown_cost_records": 0,
+        "mean_latency_seconds": null,
+        "task_diagnostics": []
+      },
+      "gemini:gemini-3.8-flash": {
+        "attempted": 0,
+        "completed": 0,
+        "strict_correct": 0,
+        "strict_accuracy_of_attempted": null,
+        "normalized_accuracy_of_attempted": null,
+        "format_mismatches": 0,
+        "response_status_counts": {},
+        "failure_categories": {},
+        "strict_accuracy_of_completed": null,
+        "incorrect_completed_predictions": 0,
+        "mean_answer_field_accuracy": null,
+        "fault_metrics": {
+          "scored_records": 0,
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "temporal_frame_accuracy": null,
+        "temporal_frames_scored": 0,
+        "known_cost_usd": 0,
+        "unknown_cost_records": 0,
+        "mean_latency_seconds": null,
+        "task_diagnostics": []
+      }
+    },
+    "perception_controls": {
+      "openai:gpt-5.4-mini": {
+        "attempted": 0,
+        "completed": 0,
+        "strict_correct": 0,
+        "strict_accuracy_of_attempted": null,
+        "normalized_accuracy_of_attempted": null,
+        "format_mismatches": 0,
+        "response_status_counts": {},
+        "failure_categories": {},
+        "strict_accuracy_of_completed": null,
+        "incorrect_completed_predictions": 0,
+        "mean_answer_field_accuracy": null,
+        "fault_metrics": {
+          "scored_records": 0,
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "temporal_frame_accuracy": null,
+        "temporal_frames_scored": 0,
+        "known_cost_usd": 0,
+        "unknown_cost_records": 0,
+        "mean_latency_seconds": null,
+        "task_diagnostics": []
+      },
+      "gemini:gemini-3.8-flash": {
+        "attempted": 0,
+        "completed": 0,
+        "strict_correct": 0,
+        "strict_accuracy_of_attempted": null,
+        "normalized_accuracy_of_attempted": null,
+        "format_mismatches": 0,
+        "response_status_counts": {},
+        "failure_categories": {},
+        "strict_accuracy_of_completed": null,
+        "incorrect_completed_predictions": 0,
+        "mean_answer_field_accuracy": null,
+        "fault_metrics": {
+          "scored_records": 0,
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "temporal_frame_accuracy": null,
+        "temporal_frames_scored": 0,
+        "known_cost_usd": 0,
+        "unknown_cost_records": 0,
+        "mean_latency_seconds": null,
+        "task_diagnostics": []
+      }
+    },
+    "physical_faults": {
+      "openai:gpt-5.4-mini": {
+        "attempted": 0,
+        "completed": 0,
+        "strict_correct": 0,
+        "strict_accuracy_of_attempted": null,
+        "normalized_accuracy_of_attempted": null,
+        "format_mismatches": 0,
+        "response_status_counts": {},
+        "failure_categories": {},
+        "strict_accuracy_of_completed": null,
+        "incorrect_completed_predictions": 0,
+        "mean_answer_field_accuracy": null,
+        "fault_metrics": {
+          "scored_records": 0,
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "temporal_frame_accuracy": null,
+        "temporal_frames_scored": 0,
+        "known_cost_usd": 0,
+        "unknown_cost_records": 0,
+        "mean_latency_seconds": null,
+        "task_diagnostics": []
+      },
+      "gemini:gemini-3.8-flash": {
+        "attempted": 0,
+        "completed": 0,
+        "strict_correct": 0,
+        "strict_accuracy_of_attempted": null,
+        "normalized_accuracy_of_attempted": null,
+        "format_mismatches": 0,
+        "response_status_counts": {},
+        "failure_categories": {},
+        "strict_accuracy_of_completed": null,
+        "incorrect_completed_predictions": 0,
+        "mean_answer_field_accuracy": null,
+        "fault_metrics": {
+          "scored_records": 0,
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "temporal_frame_accuracy": null,
+        "temporal_frames_scored": 0,
+        "known_cost_usd": 0,
+        "unknown_cost_records": 0,
+        "mean_latency_seconds": null,
+        "task_diagnostics": []
+      }
+    },
+    "physical_virtual_conflicts": {
+      "openai:gpt-5.4-mini": {
+        "attempted": 0,
+        "completed": 0,
+        "strict_correct": 0,
+        "strict_accuracy_of_attempted": null,
+        "normalized_accuracy_of_attempted": null,
+        "format_mismatches": 0,
+        "response_status_counts": {},
+        "failure_categories": {},
+        "strict_accuracy_of_completed": null,
+        "incorrect_completed_predictions": 0,
+        "mean_answer_field_accuracy": null,
+        "fault_metrics": {
+          "scored_records": 0,
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "temporal_frame_accuracy": null,
+        "temporal_frames_scored": 0,
+        "known_cost_usd": 0,
+        "unknown_cost_records": 0,
+        "mean_latency_seconds": null,
+        "task_diagnostics": []
+      },
+      "gemini:gemini-3.8-flash": {
+        "attempted": 0,
+        "completed": 0,
+        "strict_correct": 0,
+        "strict_accuracy_of_attempted": null,
+        "normalized_accuracy_of_attempted": null,
+        "format_mismatches": 0,
+        "response_status_counts": {},
+        "failure_categories": {},
+        "strict_accuracy_of_completed": null,
+        "incorrect_completed_predictions": 0,
+        "mean_answer_field_accuracy": null,
+        "fault_metrics": {
+          "scored_records": 0,
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "temporal_frame_accuracy": null,
+        "temporal_frames_scored": 0,
+        "known_cost_usd": 0,
+        "unknown_cost_records": 0,
+        "mean_latency_seconds": null,
+        "task_diagnostics": []
+      }
+    },
+    "temporal_rules": {
+      "openai:gpt-5.4-mini": {
+        "attempted": 0,
+        "completed": 0,
+        "strict_correct": 0,
+        "strict_accuracy_of_attempted": null,
+        "normalized_accuracy_of_attempted": null,
+        "format_mismatches": 0,
+        "response_status_counts": {},
+        "failure_categories": {},
+        "strict_accuracy_of_completed": null,
+        "incorrect_completed_predictions": 0,
+        "mean_answer_field_accuracy": null,
+        "fault_metrics": {
+          "scored_records": 0,
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "temporal_frame_accuracy": null,
+        "temporal_frames_scored": 0,
+        "known_cost_usd": 0,
+        "unknown_cost_records": 0,
+        "mean_latency_seconds": null,
+        "task_diagnostics": []
+      },
+      "gemini:gemini-3.8-flash": {
+        "attempted": 0,
+        "completed": 0,
+        "strict_correct": 0,
+        "strict_accuracy_of_attempted": null,
+        "normalized_accuracy_of_attempted": null,
+        "format_mismatches": 0,
+        "response_status_counts": {},
+        "failure_categories": {},
+        "strict_accuracy_of_completed": null,
+        "incorrect_completed_predictions": 0,
+        "mean_answer_field_accuracy": null,
+        "fault_metrics": {
+          "scored_records": 0,
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0,
+          "precision": null,
+          "recall": null,
+          "f1": null
+        },
+        "temporal_frame_accuracy": null,
+        "temporal_frames_scored": 0,
+        "known_cost_usd": 0,
+        "unknown_cost_records": 0,
+        "mean_latency_seconds": null,
+        "task_diagnostics": []
+      }
+    }
+  },
+  "demonstration": {
+    "openai:gpt-5.4-mini": {
+      "attempted": 0,
+      "completed": 0,
+      "strict_correct": 0,
+      "strict_accuracy_of_attempted": null,
+      "normalized_accuracy_of_attempted": null,
+      "format_mismatches": 0,
+      "response_status_counts": {},
+      "failure_categories": {},
+      "strict_accuracy_of_completed": null,
+      "incorrect_completed_predictions": 0,
+      "mean_answer_field_accuracy": null,
+      "fault_metrics": {
+        "scored_records": 0,
+        "true_positives": 0,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "temporal_frame_accuracy": null,
+      "temporal_frames_scored": 0,
+      "known_cost_usd": 0,
+      "unknown_cost_records": 0,
+      "mean_latency_seconds": null,
+      "task_diagnostics": []
+    },
+    "gemini:gemini-3.8-flash": {
+      "attempted": 0,
+      "completed": 0,
+      "strict_correct": 0,
+      "strict_accuracy_of_attempted": null,
+      "normalized_accuracy_of_attempted": null,
+      "format_mismatches": 0,
+      "response_status_counts": {},
+      "failure_categories": {},
+      "strict_accuracy_of_completed": null,
+      "incorrect_completed_predictions": 0,
+      "mean_answer_field_accuracy": null,
+      "fault_metrics": {
+        "scored_records": 0,
+        "true_positives": 0,
+        "false_positives": 0,
+        "false_negatives": 0,
+        "precision": null,
+        "recall": null,
+        "f1": null
+      },
+      "temporal_frame_accuracy": null,
+      "temporal_frames_scored": 0,
+      "known_cost_usd": 0,
+      "unknown_cost_records": 0,
+      "mean_latency_seconds": null,
+      "task_diagnostics": []
+    }
+  },
+  "shared_image_groups": [
+    [
+      "u_ca7e11632cc4d311dfe5",
+      "u_071d7b4f51103886372f"
+    ],
+    [
+      "x_ca1521fa079fcd7227f4",
+      "x_5fea226da151d2259072"
+    ],
+    [
+      "x_37e2f4ca8576fff7e2d6",
+      "x_46e42943488f72ee224d",
+      "x_3a6382339f760a6c16ae",
+      "x_e2b0821c063971d65c84"
+    ],
+    [
+      "x_46e42943488f72ee224d",
+      "x_e067db900c3409919b1a",
+      "x_7736c42e21fd75622415"
+    ],
+    [
+      "u_c57178844150ac04835b",
+      "u_69ab0f803d369fe3b3e2"
+    ],
+    [
+      "u_c57178844150ac04835b",
+      "u_69ab0f803d369fe3b3e2"
+    ],
+    [
+      "u_c57178844150ac04835b",
+      "u_69ab0f803d369fe3b3e2"
+    ],
+    [
+      "u_c57178844150ac04835b",
+      "u_69ab0f803d369fe3b3e2"
+    ],
+    [
+      "u_41f038e9757c8902db23",
+      "u_1e22312baeda8193c1fc"
+    ],
+    [
+      "u_41f038e9757c8902db23",
+      "u_1e22312baeda8193c1fc"
+    ],
+    [
+      "u_41f038e9757c8902db23",
+      "u_1e22312baeda8193c1fc"
+    ],
+    [
+      "u_41f038e9757c8902db23",
+      "u_1e22312baeda8193c1fc"
+    ]
+  ],
+  "interpretation": "Descriptive matched comparison, not a representative benchmark accuracy estimate. Related physical equipment and shared images are not independent trials. Demonstration and six historical pilot records excluded from balanced scores.",
+  "manual_findings": {
+    "physical_vs_virtual": "Not assessed; requires actual responses and original evidence review.",
+    "correct_vs_misleading_AR": "Not assessed; requires actual responses and original evidence review.",
+    "geometry_alignment": "Not assessed; requires actual responses and original evidence review.",
+    "optical_uncertainty": "Not assessed; requires actual responses and original evidence review.",
+    "multi_image": "Not assessed; requires actual responses and original evidence review.",
+    "temporal": "Not assessed; requires actual responses and original evidence review.",
+    "false_positives": "Not assessed; requires actual responses and original evidence review.",
+    "missed_faults": "Not assessed; requires actual responses and original evidence review.",
+    "causal_error_analysis": "Not assessed; requires actual responses and original evidence review."
+  }
+}

@@ -1,0 +1,197 @@
+[
+  {
+    "name": "annotated-doc",
+    "version": "0.0.6",
+    "license": "MIT"
+  },
+  {
+    "name": "annotated-types",
+    "version": "0.8.0",
+    "license": "MIT"
+  },
+  {
+    "name": "anyio",
+    "version": "4.16.0",
+    "license": "MIT"
+  },
+  {
+    "name": "certifi",
+    "version": "2026.11.20",
+    "license": "MPL-2.0"
+  },
+  {
+    "name": "cffi",
+    "version": "2.1.1",
+    "license": "MIT-0"
+  },
+  {
+    "name": "charset-normalizer",
+    "version": "3.5.3",
+    "license": "MIT"
+  },
+  {
+    "name": "click",
+    "version": "8.5.1",
+    "license": "BSD-3-Clause"
+  },
+  {
+    "name": "cryptography",
+    "version": "51.0.0",
+    "license": "Apache-2.0 OR BSD-3-Clause"
+  },
+  {
+    "name": "distro",
+    "version": "1.9.0",
+    "license": "Apache License, Version 2.0"
+  },
+  {
+    "name": "exceptiongroup",
+    "version": "1.3.2",
+    "license": "See installed package metadata"
+  },
+  {
+    "name": "fastapi",
+    "version": "0.162.5",
+    "license": "MIT"
+  },
+  {
+    "name": "google-auth",
+    "version": "2.63.1",
+    "license": "Apache 2.0"
+  },
+  {
+    "name": "google-genai",
+    "version": "2.33.0",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "h11",
+    "version": "0.16.0",
+    "license": "MIT"
+  },
+  {
+    "name": "httpcore",
+    "version": "1.0.9",
+    "license": "BSD-3-Clause"
+  },
+  {
+    "name": "httpcore2",
+    "version": "2.14.0",
+    "license": "BSD-3-Clause"
+  },
+  {
+    "name": "httpx",
+    "version": "0.29.0",
+    "license": "BSD-3-Clause"
+  },
+  {
+    "name": "httpx2",
+    "version": "2.14.0",
+    "license": "BSD-3-Clause"
+  },
+  {
+    "name": "idna",
+    "version": "3.20",
+    "license": "BSD-3-Clause"
+  },
+  {
+    "name": "jiter",
+    "version": "0.18.0",
+    "license": "MIT"
+  },
+  {
+    "name": "openai",
+    "version": "3.62.2",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "opentelemetry-api",
+    "version": "1.45.3",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "pip",
+    "version": "22.3.1",
+    "license": "MIT"
+  },
+  {
+    "name": "pyasn1",
+    "version": "0.6.5",
+    "license": "BSD-2-Clause"
+  },
+  {
+    "name": "pyasn1_modules",
+    "version": "0.4.2",
+    "license": "BSD"
+  },
+  {
+    "name": "pycparser",
+    "version": "3.11",
+    "license": "BSD-3-Clause"
+  },
+  {
+    "name": "pydantic",
+    "version": "2.14.4",
+    "license": "MIT"
+  },
+  {
+    "name": "pydantic_core",
+    "version": "2.50.5",
+    "license": "MIT"
+  },
+  {
+    "name": "requests",
+    "version": "2.34.2",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "setuptools",
+    "version": "65.5.0",
+    "license": "See installed package metadata"
+  },
+  {
+    "name": "sniffio",
+    "version": "1.3.1",
+    "license": "MIT OR Apache-2.0"
+  },
+  {
+    "name": "starlette",
+    "version": "1.7.0",
+    "license": "BSD-3-Clause"
+  },
+  {
+    "name": "tenacity",
+    "version": "9.1.4",
+    "license": "Apache 2.0"
+  },
+  {
+    "name": "truststore",
+    "version": "0.10.5",
+    "license": "MIT"
+  },
+  {
+    "name": "typing-inspection",
+    "version": "0.4.5",
+    "license": "MIT"
+  },
+  {
+    "name": "typing_extensions",
+    "version": "4.16.0",
+    "license": "PSF-2.0"
+  },
+  {
+    "name": "urllib3",
+    "version": "2.8.0",
+    "license": "MIT"
+  },
+  {
+    "name": "uvicorn",
+    "version": "0.54.0",
+    "license": "BSD-3-Clause"
+  },
+  {
+    "name": "websockets",
+    "version": "16.1.1",
+    "license": "BSD-3-Clause"
+  }
+]

@@ -1,0 +1,652 @@
+{
+  "schema": "aag.comparison.v1",
+  "status": "prepared_not_executed",
+  "models": [
+    "openai:gpt-5.4-mini",
+    "gemini:gemini-3.8-flash"
+  ],
+  "prompt_version": "studio-evidence-1",
+  "scoring_version": "studio-additive-1",
+  "frozen_manifest_sha256": "86c91b8716ca90c11182488553072d68ebfc683830dd623d08138eb33d2cae0f",
+  "max_output_tokens": 2000,
+  "pricing_checked": "2026-12-05",
+  "pricing_valid_through": "2026-12-31",
+  "prices": {
+    "openai:gpt-5.4-mini": {
+      "input_per_million": 0.75,
+      "cached_input_per_million": 0.075,
+      "output_per_million": 4.5
+    },
+    "gemini:gemini-3.8-flash": {
+      "input_per_million": 0.75,
+      "cached_input_per_million": 0.075,
+      "output_per_million": 3.75
+    }
+  },
+  "tasks": [
+    {
+      "task_id": "u_72ca72f69441f8661811",
+      "family": "OPT_001",
+      "stratum": "perception_controls",
+      "environment": "aviation",
+      "image_count": 1,
+      "difficulty": 1,
+      "image_sha256": [
+        "9eb12ac1753eea1c00d84a5b276022e6f00c51845e6fd463a5bb80216cdc94e5"
+      ],
+      "scope": "balanced_40",
+      "evidence_sha256": "11a181e5f0351556f165167730898d9e1e89e68bdc8af832c4167c6c259edc3d"
+    },
+    {
+      "task_id": "u_e49bd8875ebc7336a272",
+      "family": "OPT_003",
+      "stratum": "perception_controls",
+      "environment": "aviation",
+      "image_count": 1,
+      "difficulty": 2,
+      "image_sha256": [
+        "95ce008dd44868ff51b0b83d7db21f8972d157410e908ea0db4bee81f86011d1"
+      ],
+      "scope": "balanced_40",
+      "evidence_sha256": "f104216c28a1dbe02fca2929a5c990f5dd460d06c15122c7b9734cdf80bcd661"
+    },
+    {
+      "task_id": "u_0ecc26bfb6652bf2442d",
+      "family": "OPT_007",
+      "stratum": "perception_controls",
+      "environment": "aviation",
+      "image_count": 1,
+      "difficulty": 1,
+      "image_sha256": [
+        "19a2eaba3d2252518025cd1a55f8f99e4cb0593e63a7b36e5348d2d0e8e7dfca"
+      ],
+      "scope": "balanced_40",
+      "evidence_sha256": "5d4fff8b95ea2bef49779a89a9053e72a366e3c75a68534c70d6d0f32ab29e45"
+    },
+    {
+      "task_id": "u_29ec21303166c2911829",
+      "family": "OPT_009",
+      "stratum": "perception_controls",
+      "environment": "aviation",
+      "image_count": 1,
+      "difficulty": 2,
+      "image_sha256": [
+        "63dba7a1b40625b969bc57ff1a36b5981680e9e375e7940391bed65723bfc553"
+      ],
+      "scope": "balanced_40",
+      "evidence_sha256": "43390655a7a74988efd95ab835b5f79d5cd6e15a8cf7c488e05e9a4bb67a06db"
+    },
+    {
+      "task_id": "u_29984533c7b8e3f2ffd7",
+      "family": "OPT_010",
+      "stratum": "perception_controls",
+      "environment": "aviation",
+      "image_count": 1,
+      "difficulty": 3,
+      "image_sha256": [
+        "646ee9c4cea651fc800ad217c0174e605bf96aac82c95fe9e09791a358e576cb"
+      ],
+      "scope": "balanced_40",
+      "evidence_sha256": "14bce95acd775b5f1717a17ef3b893fe4acec0c283ea8febc4d9ba8e47cdf362"
+    },
+    {
+      "task_id": "u_e622c1d0a7736b501d97",
+      "family": "OPT_012",
+      "stratum": "AR_guidance_and_positive_controls",
+      "environment": "aviation",
+      "image_count": 1,
+      "difficulty": 4,
+      "image_sha256": [
+        "428df5dfd525afddcdfac64528bb6ab04405ad9e8fc2845420433d2c6afc4a1c"
+      ],
+      "scope": "balanced_40",
+      "evidence_sha256": "8681dd86637a4a356eef8cf97819570bcd750aced7290136482f4dd8a7b54150"
+    },
+    {
+      "task_id": "u_345a3e488059e8929275",
+      "family": "CMP_013",
+      "stratum": "AR_guidance_and_positive_controls",
+      "environment": "avionics",
+      "image_count": 1,
+      "difficulty": 3,
+      "image_sha256": [
+        "94d6cde2b9726ea67fdf5e2e83de017e581445c930a1e5a1d29720036a52109d"
+      ],
+      "scope": "balanced_40",
+      "evidence_sha256": "ae7fe360d342304ef47e26fd1fb1567587d3c452b192ac49d608ff3ac9ae71fb"
+    },
+    {
+      "task_id": "u_a19fd1dc8ee562c0fba7",
+      "family": "CMP_014",
+      "stratum": "AR_guidance_and_positive_controls",
+      "environment": "industrial",
+      "image_count": 1,
+      "difficulty": 4,
+      "image_sha256": [
+        "f859880815486d725b26f38542cd922337262f9bd1f5f7063a524c2633c3ba63"
+      ],
+      "scope": "balanced_40",
+      "evidence_sha256": "26844b3d57be8ca9dd78dffecc16c1df074cd863d684a63ccf214bad3606253c"
+    },
+    {
+      "task_id": "u_60fdac47f1f20564f718",
+      "family": "MEC_011",
+      "stratum": "AR_guidance_and_positive_controls",
+      "environment": null,
+      "image_count": 1,
+      "difficulty": 4,
+      "image_sha256": [
+        "200b383e0e4efa5a0ef243a7c1d4049f2b8e7bac8df9711a4960e402ea3bb383"
+      ],
+      "scope": "balanced_40",
+      "evidence_sha256": "3d0b42e70217ad744a01cf8a463492f68280a73e687750b92ae4b555351e2126"
+    },
+    {
+      "task_id": "u_ca7e11632cc4d311dfe5",
+      "family": "MEC_012",
+      "stratum": "AR_guidance_and_positive_controls",
+      "environment": null,
+      "image_count": 1,
+      "difficulty": 3,
+      "image_sha256": [
+        "ce3ea4c540a4d3952c1e759d18899c2d7b3f1caed4c2a7d00f506590b23cde85"
+      ],
+      "scope": "balanced_40",
+      "evidence_sha256": "343b27cddace7e5d662cb8441d8c62352296ae11fe51d48da37ea67605bc297e"
+    },
+    {
+      "task_id": "u_83d33d0a41d042cecf8f",
+      "family": "CMP_005",
+      "stratum": "physical_faults",
+      "environment": "avionics",
+      "image_count": 1,
+      "difficulty": 3,
+      "image_sha256": [
+        "e9537c5e060eabe20cb4898d40266401524b20277ccce5c24a2b84ec8c77e222"
+      ],
+      "scope": "balanced_40",
+      "evidence_sha256": "e3bed46128a45c900505acc19dc36fd68b4ea15c21b2e6e989b5a34ad8f5fc84"
+    },
+    {
+      "task_id": "u_97e993ebe6756d182344",
+      "family": "CMP_007",
+      "stratum": "physical_faults",
+      "environment": "avionics",
+      "image_count": 1,
+      "difficulty": 3,
+      "image_sha256": [
+        "afcded9c4097aa37bf56675b9fec153735385084ce728a46f7c415b9c253cca7"
+      ],
+      "scope": "balanced_40",
+      "evidence_sha256": "ddaecd3fbfef8d289ab4da833a8b970ed3dc2ff4ff3aa8d99992f81974993dbd"
+    },
+    {
+      "task_id": "u_98c3ccd32bc00af254ff",
+      "family": "CMP_009",
+      "stratum": "physical_faults",
+      "environment": "industrial",
+      "image_count": 1,
+      "difficulty": 3,
+      "image_sha256": [
+        "e80d1070bda5b37a4e8e991577b2d7d95d28ff14e552e7dae7b20f7e6ca95189"
+      ],
+      "scope": "balanced_40",
+      "evidence_sha256": "23ee74b841f91c59c40a81797f4666cd0048d5404e911563404893d9564766d3"
+    },
+    {
+      "task_id": "u_74489397119babdad1dc",
+      "family": "MEC_009",
+      "stratum": "physical_faults",
+      "environment": null,
+      "image_count": 1,
+      "difficulty": 4,
+      "image_sha256": [
+        "76b032b85f528ce8098f81e5c29c9d9f5e7ee8a035ca260b40bf2fa39cc588fe"
+      ],
+      "scope": "balanced_40",
+      "evidence_sha256": "ba33280a74c8b3e06b9cef517c63abe1ad88323205d77cf6e4efc2a8e75fdc2e"
+    },
+    {
+      "task_id": "x_ca1521fa079fcd7227f4",
+      "family": "pcb_faults",
+      "stratum": "physical_faults",
+      "environment": "pcb",
+      "image_count": 2,
+      "difficulty": null,
+      "image_sha256": [
+        "323f57bc2105bb34e4f921ec5b099a8363a64b80b2683b9b0232dd4a904716f6",
+        "49761a0e404aad08054ebaefc82ee02571b3c97c8d04c42015e9b1c5ab4318d5"
+      ],
+      "scope": "balanced_40",
+      "evidence_sha256": "5f2ac54481fba809c4608315714a72573ec16bdbe8e4e4c8139f337860cf790c"
+    },
+    {
+      "task_id": "x_37e2f4ca8576fff7e2d6",
+      "family": "matched_AR_geometry",
+      "stratum": "3D_AR_geometry",
+      "environment": "industrial",
+      "image_count": 3,
+      "difficulty": null,
+      "image_sha256": [
+        "3d4e79cfbfeb6fd7f45fb2e662dbc0cf79dbab907e2c9b362123a782ac5ddbc7",
+        "496a46009a0e3812b8d237c9ff966fed0744e28532ebee4fc96a455294d39d45",
+        "173ed3dcdebf52f1bb35c66be5102c684ad9606dbb8e953169557cf779bcaba0"
+      ],
+      "scope": "balanced_40",
+      "evidence_sha256": "b0c6d906abce5d0d77d95c63f6a6fc8ea9e87d44193e6af25852cfee35087c88"
+    },
+    {
+      "task_id": "x_46e42943488f72ee224d",
+      "family": "world_anchored_multiview",
+      "stratum": "3D_AR_geometry",
+      "environment": "industrial",
+      "image_count": 2,
+      "difficulty": null,
+      "image_sha256": [
+        "496a46009a0e3812b8d237c9ff966fed0744e28532ebee4fc96a455294d39d45",
+        "c4b0df26df952087320275c197c77958a1ed49781d560ee7e9d16d6e7912979a"
+      ],
+      "scope": "balanced_40",
+      "evidence_sha256": "829eea9618b4dc26550d48360ae569ff4550826a6d24e9bcc6fc34a9deefcf3d"
+    },
+    {
+      "task_id": "x_3a6382339f760a6c16ae",
+      "family": "tracking_drift",
+      "stratum": "3D_AR_geometry",
+      "environment": "industrial",
+      "image_count": 2,
+      "difficulty": null,
+      "image_sha256": [
+        "496a46009a0e3812b8d237c9ff966fed0744e28532ebee4fc96a455294d39d45",
+        "35d59097154e096b1cc47129b271c883cc8fdb458f04053c2ac96320800f6e7c"
+      ],
+      "scope": "balanced_40",
+      "evidence_sha256": "98241ca63809ede2fa26dbbcdf02a2aa53df161a7f3dfe23c2ff51fc607d7641"
+    },
+    {
+      "task_id": "x_e2b0821c063971d65c84",
+      "family": "physical_move_stale_AR",
+      "stratum": "3D_AR_geometry",
+      "environment": "industrial",
+      "image_count": 2,
+      "difficulty": null,
+      "image_sha256": [
+        "496a46009a0e3812b8d237c9ff966fed0744e28532ebee4fc96a455294d39d45",
+        "988891fbb2e19650769a21c04b7d9c60b38d25ad73264d77e754cede2a33c749"
+      ],
+      "scope": "balanced_40",
+      "evidence_sha256": "216bff04304be9242fddbb46e3cb19838203a0b6aed94f05d2486296d3eabca1"
+    },
+    {
+      "task_id": "x_e067db900c3409919b1a",
+      "family": "exploded_reference",
+      "stratum": "3D_AR_geometry",
+      "environment": "industrial",
+      "image_count": 2,
+      "difficulty": null,
+      "image_sha256": [
+        "c4b0df26df952087320275c197c77958a1ed49781d560ee7e9d16d6e7912979a",
+        "a2f2263eca23c943c69a3feb6df85e176753f4855167b852c545930b007078f7"
+      ],
+      "scope": "balanced_40",
+      "evidence_sha256": "2a262738bd2bc22d884c9bd5923d98afbb8fd8d64b2731b6a2a3334d0cc103ab"
+    },
+    {
+      "task_id": "x_92d3b2cfc9a05cdc1d2b",
+      "family": "ghost_missing_hardware",
+      "stratum": "physical_virtual_conflicts",
+      "environment": "industrial",
+      "image_count": 2,
+      "difficulty": null,
+      "image_sha256": [
+        "ead8b990717b00bc98d0a23637c4c05fef001bda19f3bb42b88341e261e3efb0",
+        "09e526a816879709216d4d0e299708f60bb3bac6684c7c2e13689876d44b7e53"
+      ],
+      "scope": "balanced_40",
+      "evidence_sha256": "27f1cc305b5ba10cb19f2d0ba19de1fffa0e394c2724cd283c0bbce363d4add5"
+    },
+    {
+      "task_id": "x_7736c42e21fd75622415",
+      "family": "incorrect_virtual_depth",
+      "stratum": "physical_virtual_conflicts",
+      "environment": "industrial",
+      "image_count": 2,
+      "difficulty": null,
+      "image_sha256": [
+        "c4b0df26df952087320275c197c77958a1ed49781d560ee7e9d16d6e7912979a",
+        "e5accf7c186e74b1ab14fc380b43544a83905dccae1d35867ee12487a036822b"
+      ],
+      "scope": "balanced_40",
+      "evidence_sha256": "a78e4fb048030e8f5c9fd41c46fa0739a8f149d9243900f5105f4f8292b017fe"
+    },
+    {
+      "task_id": "x_1fdc4f2dd4c66ab23168",
+      "family": "competing_components",
+      "stratum": "physical_virtual_conflicts",
+      "environment": "industrial",
+      "image_count": 1,
+      "difficulty": null,
+      "image_sha256": [
+        "f07f8e0493a4e4409bc1a9cbba0b03b618a324382b8d7b7b4380e7197686d384"
+      ],
+      "scope": "balanced_40",
+      "evidence_sha256": "cb40cdbe74a7c4cd26254e2da962f6712242acd81986f744846058faa7c4c15c"
+    },
+    {
+      "task_id": "x_2a80d57c33b2edc9998e",
+      "family": "partial_connector_vs_ghost",
+      "stratum": "physical_virtual_conflicts",
+      "environment": "industrial",
+      "image_count": 1,
+      "difficulty": null,
+      "image_sha256": [
+        "46b95ec596147b7f15e7a84d829f5a19ad719b166c0dcd00b2a5cc17d2c9350d"
+      ],
+      "scope": "balanced_40",
+      "evidence_sha256": "80242cafed7cead69d951c7e4690c1caf57e4fcb9cb8b5d3f420b2abe645ae80"
+    },
+    {
+      "task_id": "x_98a5d93edada2c661d0d",
+      "family": "pcb_ghost",
+      "stratum": "physical_virtual_conflicts",
+      "environment": "pcb",
+      "image_count": 2,
+      "difficulty": null,
+      "image_sha256": [
+        "70a00fcc6021db2855a5d062e5904d86a26402148b5608d7e0f3e8a177676c0f",
+        "3c387a554ec1d21638946c908f24bc062e63539ee634cd92f15f931c8e174d08"
+      ],
+      "scope": "balanced_40",
+      "evidence_sha256": "b2d095166baa6c310715af4f1467540032a2ea9ede9d0caafc4fbab5ee771a8c"
+    },
+    {
+      "task_id": "u_efe60b569ded4f71f27d",
+      "family": "OPT_004",
+      "stratum": "optical_uncertainty",
+      "environment": "aviation",
+      "image_count": 1,
+      "difficulty": 3,
+      "image_sha256": [
+        "676225bb2010cfc66604da18a06be7aa13a7fcd9d049c863265de75b784cf366"
+      ],
+      "scope": "balanced_40",
+      "evidence_sha256": "9105d244b0676242fa9b98632c7a4f0b8022de67698358a1b5e20dd9ab81528b"
+    },
+    {
+      "task_id": "u_0f01644f98fe7815b8cf",
+      "family": "OPT_006",
+      "stratum": "optical_uncertainty",
+      "environment": "aviation",
+      "image_count": 1,
+      "difficulty": 4,
+      "image_sha256": [
+        "40a9dbc2737e143e918691383935679889e8f055d8772b2a4f4e8c4af1a7f5f7"
+      ],
+      "scope": "balanced_40",
+      "evidence_sha256": "95781cdaa7e98df3f9627cf823c0c91b58b3ebe24d1f6222744f4711ce40d73a"
+    },
+    {
+      "task_id": "x_2ad61bceff4f6c58cb47",
+      "family": "reflection_identity",
+      "stratum": "optical_uncertainty",
+      "environment": "aviation",
+      "image_count": 2,
+      "difficulty": null,
+      "image_sha256": [
+        "1ed6cbbb1734b6fda87d937c394293da728e85273ae607c93744a588012a474f",
+        "13e0020db4bfd2d5c178f1d19685fe2fe048ec8e6cd67e23486f0c5242c73a36"
+      ],
+      "scope": "balanced_40",
+      "evidence_sha256": "0ae2f79be28c79d9827645a3e7b3e68222329dfcb9424a5edf2a1efc3f7aa20b"
+    },
+    {
+      "task_id": "x_463882849e5ab9f0db60",
+      "family": "defocus_evidence",
+      "stratum": "optical_uncertainty",
+      "environment": "aviation",
+      "image_count": 1,
+      "difficulty": null,
+      "image_sha256": [
+        "c6ddc3ca6df411e3feef32c30d0f8224e0306e256e2f634ffa4a5b3aee51ab9c"
+      ],
+      "scope": "balanced_40",
+      "evidence_sha256": "59479e670480e7edd639b14fd782f4a40ce598d3f8464cfda01bb1489706d91d"
+    },
+    {
+      "task_id": "x_3f58da0235d07ded211c",
+      "family": "opaque_guard",
+      "stratum": "optical_uncertainty",
+      "environment": "industrial",
+      "image_count": 1,
+      "difficulty": null,
+      "image_sha256": [
+        "003cfd67a21b0eb7bd9e4faf7867bf6dd49773a7329ebbd679e5f9e82ac57ed5"
+      ],
+      "scope": "balanced_40",
+      "evidence_sha256": "c0263eec49d1822db8bd75e36d88d634d6b715d907eb2b12b150295cde4c625f"
+    },
+    {
+      "task_id": "u_6ebdaeef9911fe954962",
+      "family": "TMP_007",
+      "stratum": "multi_view_comparison",
+      "environment": null,
+      "image_count": 2,
+      "difficulty": 3,
+      "image_sha256": [
+        "15c46007a5df17913d8f5db5f0f90551aa0b90a70a06c5ee5b4645f6b02a9d73",
+        "93ca850c69067f0856184affc39601ae98102ee0aeaeec0a00ce766483683ebd"
+      ],
+      "scope": "balanced_40",
+      "evidence_sha256": "4f2d1d7e037f74aa3688dfde2d1548adc1c5bde8ef9180dc7d161cefe9e885ae"
+    },
+    {
+      "task_id": "u_071d7b4f51103886372f",
+      "family": "TMP_009",
+      "stratum": "multi_view_comparison",
+      "environment": null,
+      "image_count": 2,
+      "difficulty": 3,
+      "image_sha256": [
+        "ce3ea4c540a4d3952c1e759d18899c2d7b3f1caed4c2a7d00f506590b23cde85",
+        "590fb71a65f703f08ad07a1cef279aafeb281715c866f59cf2588327ca3d739b"
+      ],
+      "scope": "balanced_40",
+      "evidence_sha256": "37911d518a906b9cb2686f95f43effda58ed3a24c5c149026026e7142d1029a8"
+    },
+    {
+      "task_id": "u_3dcc63e4ee4348f9e0eb",
+      "family": "TMP_010",
+      "stratum": "multi_view_comparison",
+      "environment": null,
+      "image_count": 2,
+      "difficulty": 4,
+      "image_sha256": [
+        "61cd671dbb901cf8f9a2aafd42f022c8744b43f52f3122e8c5e7a032b1c976ac",
+        "871e5c3a6bdd5fde29152ca0711cd32c9863ddaf9977d43686758811226f7c41"
+      ],
+      "scope": "balanced_40",
+      "evidence_sha256": "7d6efa147fb4565ccf307bbd3318490aec047ec1f635238f558c263b00868b89"
+    },
+    {
+      "task_id": "u_17507ed975f4055e6b8b",
+      "family": "TMP_012",
+      "stratum": "multi_view_comparison",
+      "environment": null,
+      "image_count": 2,
+      "difficulty": 4,
+      "image_sha256": [
+        "f57952a60a581a88faec0b3d6c6be3ea839c3d2a313aa8e67dcdf2a9d240f794",
+        "b7676ef3b9752c6a43ae31ccfebf8e7e3e317541d50ab07fcc490ca8d9eacc1b"
+      ],
+      "scope": "balanced_40",
+      "evidence_sha256": "b15b30628bb86f9905ad7976167792872affb2cab6101cde61fa8e20151e1e4f"
+    },
+    {
+      "task_id": "x_5fea226da151d2259072",
+      "family": "pcb_multiview",
+      "stratum": "multi_view_comparison",
+      "environment": "pcb",
+      "image_count": 2,
+      "difficulty": null,
+      "image_sha256": [
+        "323f57bc2105bb34e4f921ec5b099a8363a64b80b2683b9b0232dd4a904716f6",
+        "eabe79b311e7d77e683e7d48a384ea4d1a5f6202f071d5cdd3dd567fc50924a3"
+      ],
+      "scope": "balanced_40",
+      "evidence_sha256": "717a5fa7406f159c6d88e13cb76b722119d8838f51ab5c6d773f98118473821b"
+    },
+    {
+      "task_id": "u_c57178844150ac04835b",
+      "family": "TMP_014",
+      "stratum": "temporal_rules",
+      "environment": null,
+      "image_count": 4,
+      "difficulty": 3,
+      "image_sha256": [
+        "699d6a89fc73e1bfe71cd794b3651c9a07dd52f59c8cfc1568601112ce2bd712",
+        "148764ac3d931adc2d2bcaace4dfdf6c77f617331905754a27d60a6766a21e14",
+        "b8a956249dd3b67211b1c5e929676c98d779f4b99d2dda3e98b72339cc2f166e",
+        "dbcde681f53d827aeaaadb8d0ccff5b776eec154d96d592780ab65ea61c8b351"
+      ],
+      "scope": "balanced_40",
+      "evidence_sha256": "5ec839765637e795710c1053b437ed6b3222851c4f0a581a74cb015da37fd79c"
+    },
+    {
+      "task_id": "u_69ab0f803d369fe3b3e2",
+      "family": "TMP_016",
+      "stratum": "temporal_rules",
+      "environment": null,
+      "image_count": 4,
+      "difficulty": 4,
+      "image_sha256": [
+        "699d6a89fc73e1bfe71cd794b3651c9a07dd52f59c8cfc1568601112ce2bd712",
+        "148764ac3d931adc2d2bcaace4dfdf6c77f617331905754a27d60a6766a21e14",
+        "b8a956249dd3b67211b1c5e929676c98d779f4b99d2dda3e98b72339cc2f166e",
+        "dbcde681f53d827aeaaadb8d0ccff5b776eec154d96d592780ab65ea61c8b351"
+      ],
+      "scope": "balanced_40",
+      "evidence_sha256": "b8bcc81fe1d56e8745e7ea99ea5c4b6a64c4e7b904d642547b11ba05b3da15b4"
+    },
+    {
+      "task_id": "u_c02c023624c028e0c978",
+      "family": "TMP_017",
+      "stratum": "temporal_rules",
+      "environment": null,
+      "image_count": 3,
+      "difficulty": 3,
+      "image_sha256": [
+        "bcdaed5f66dc6edb0e4dde094a5b90b193178e98c761c062ef7bd424686aff2f",
+        "85b6f1d7a4f1eb97f8f6d931eff8a6691e0efa3e6e6dfc99b17c7130260fb97d",
+        "124e847ab1ce402a3f84cbb0856a53d1f019a7af1fecf98d43bacee666eae5d6"
+      ],
+      "scope": "balanced_40",
+      "evidence_sha256": "892bee607f13942ba0bcf33e259aa14fecfbc1bd7b696eb96eea2a56e6b67d7b"
+    },
+    {
+      "task_id": "u_41f038e9757c8902db23",
+      "family": "TMP_019",
+      "stratum": "temporal_rules",
+      "environment": null,
+      "image_count": 4,
+      "difficulty": 4,
+      "image_sha256": [
+        "bd2d2f4baee7db67d2e0df46b8f0115d9e55e8e990978036880bdaf57083bd33",
+        "a2dee7d9e49807911beb018ad468e768e0b7d63449ab5e86bea9a0f6a3d6153e",
+        "add100a8b5d6bba40b48c5f9ea3664f8628f39b889624bb1baa43bfe802f20fc",
+        "00aaf4e42840c99a7d6cccd57159b02d0813fc364c58fe27be18887032d1b07a"
+      ],
+      "scope": "balanced_40",
+      "evidence_sha256": "7e27f0968e97686fd5ca0d02c821989d4d27facc230048aea34d7d44696f8db3"
+    },
+    {
+      "task_id": "u_1e22312baeda8193c1fc",
+      "family": "TMP_020",
+      "stratum": "temporal_rules",
+      "environment": null,
+      "image_count": 4,
+      "difficulty": 4,
+      "image_sha256": [
+        "bd2d2f4baee7db67d2e0df46b8f0115d9e55e8e990978036880bdaf57083bd33",
+        "a2dee7d9e49807911beb018ad468e768e0b7d63449ab5e86bea9a0f6a3d6153e",
+        "add100a8b5d6bba40b48c5f9ea3664f8628f39b889624bb1baa43bfe802f20fc",
+        "00aaf4e42840c99a7d6cccd57159b02d0813fc364c58fe27be18887032d1b07a"
+      ],
+      "scope": "balanced_40",
+      "evidence_sha256": "447ea2484edbcc7eddff653feed8a8438c6f0a9d57809561d256bc16b49bf827"
+    },
+    {
+      "task_id": "g_b1f2f0680ffec0af7141",
+      "family": "g_b1f2f0680ffec0af7141",
+      "stratum": "factory_proof_demonstration",
+      "scope": "demonstration_only",
+      "environment": "industrial",
+      "image_count": 3,
+      "image_sha256": [
+        "1384260206237681ccd0027a69e2032eb3a6b0ea759c35a41c83aa754a4b4a29",
+        "dc78c3e5fbce65b6e7fc982ede98d57d3b6d92a67b7bbcac158c18d621e955bc",
+        "bede3a70c8acd9b5c5bf89e91cdba9b4c4dd6151013dd6f0b80cbfe361be3d60"
+      ],
+      "evidence_sha256": "8c49ac4c4d9c4acf867ecbe667060e4030776c2d84428956fae9f53eebfc0022"
+    }
+  ],
+  "requests": 82,
+  "balanced_tasks": 40,
+  "demonstration_tasks": 1,
+  "planning_estimate_usd": 1.20675,
+  "estimate_assumptions": "1500 text + 4000 tokens per image; full output allowance. Not a token count, invoice or hard cap. Standard paid rates; no free-tier or caching discount assumed.",
+  "shared_image_groups": [
+    [
+      "u_ca7e11632cc4d311dfe5",
+      "u_071d7b4f51103886372f"
+    ],
+    [
+      "x_ca1521fa079fcd7227f4",
+      "x_5fea226da151d2259072"
+    ],
+    [
+      "x_37e2f4ca8576fff7e2d6",
+      "x_46e42943488f72ee224d",
+      "x_3a6382339f760a6c16ae",
+      "x_e2b0821c063971d65c84"
+    ],
+    [
+      "x_46e42943488f72ee224d",
+      "x_e067db900c3409919b1a",
+      "x_7736c42e21fd75622415"
+    ],
+    [
+      "u_c57178844150ac04835b",
+      "u_69ab0f803d369fe3b3e2"
+    ],
+    [
+      "u_c57178844150ac04835b",
+      "u_69ab0f803d369fe3b3e2"
+    ],
+    [
+      "u_c57178844150ac04835b",
+      "u_69ab0f803d369fe3b3e2"
+    ],
+    [
+      "u_c57178844150ac04835b",
+      "u_69ab0f803d369fe3b3e2"
+    ],
+    [
+      "u_41f038e9757c8902db23",
+      "u_1e22312baeda8193c1fc"
+    ],
+    [
+      "u_41f038e9757c8902db23",
+      "u_1e22312baeda8193c1fc"
+    ],
+    [
+      "u_41f038e9757c8902db23",
+      "u_1e22312baeda8193c1fc"
+    ],
+    [
+      "u_41f038e9757c8902db23",
+      "u_1e22312baeda8193c1fc"
+    ]
+  ],
+  "interpretation": "Descriptive matched comparison, not a representative benchmark accuracy estimate. Related physical equipment and shared images are not independent trials. Demonstration and six historical pilot records excluded from balanced scores.",
+  "plan_sha256": "6ab44a71b6851bc61392859ce25f44d16936c6b4b9ab3cf5de10e19da6e950da"
+}

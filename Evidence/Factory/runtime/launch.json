@@ -1,0 +1,6 @@
+{
+  "pid": 28332,
+  "engine": "YOUR_UNREAL_ENGINE_ROOT\\Engine\\Binaries\\Win64\\UnrealEditor.exe",
+  "configuration_sha256": "1b18944528372703362fe92976342369a6397e558722e7234d253a4c878f0a8e",
+  "method": "Full editor, deferred Slate startup and asynchronous screenshots; no persistent project-setting edits."
+}

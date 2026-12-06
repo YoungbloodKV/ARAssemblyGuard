@@ -1,0 +1,16 @@
+# Three-minute walkthrough recording script
+
+Target 180 seconds. Record actual application/editor screens at 1920x1080 or 1600x900. Hide credentials and private desktop paths. Do not replace Unreal frames with AI illustrations. A video has not yet been recorded. Use cuts with explicit labels; never imply a cached run is a new render.
+
+| Time | Screen/action | Narration and evidence |
+|---|---|---|
+| 0:00–0:18 | Home and three-condition registration evidence | “ARAssemblyGuard tests whether models distinguish physical assembly evidence from misleading virtual guidance. This research benchmark has 128 eligible public tasks and 134 original Unreal images.” |
+| 0:18–0:43 | Local Unreal project, seed/request and actual saved generation proof | Show `Evidence/Factory/request.json`, runtime execution and the three original proof frames. Label **Recorded genuine Unreal generation, seed 20261204**. State that the hosted CPU app retrieves this evidence; it does not render it. If recording a genuinely new generation later, show its own execution and review rather than relabeling this proof. |
+| 0:43–1:03 | Factory readback and independent reference | Show measured physical/virtual transforms and deterministic rules. Explain the 5 cm / 5 degree / 5% registration tolerances. Reference calculation is code over scene state, not a model judgment. |
+| 1:03–1:25 | Validation button and actual completed report | Click Run validation; cut to completion, explicitly “elapsed time shortened.” Show 282 public-subset checks and the visual-review requirement. Explain candidates are separate until hash-bound human/visual review and publication. Do not pretend the recorded proof is newly published. |
+| 1:25–1:52 | Explore, selected oblique/PCB previews, full-resolution workspace | Filter, open the registration triplet, then the two-view connector task. Show original image zoom and full question; distinguish gallery previews from benchmark evidence. Seeded retrieval selects existing tasks. |
+| 1:52–2:20 | Guided demo / History: real OpenAI and Gemini records | Label **Recorded API result playback, no new inference**. Open the recorded model prediction then reveal its independent reference and score. Explain strict versus controlled format normalization. The seven selected runs are not a balanced model comparison. |
+| 2:20–2:43 | Execution modes and comparison preview | Show the optional evaluation confirmation/budget flow without submitting a paid call. Show the prepared 40-task matched comparison and separate proof; no comparative results are claimed. Live Unreal generation is a separately executable local pipeline. |
+| 2:43–3:00 | Actual public HTTPS URL, health and repository | Only after deployment: show real hostname, original image and health. Until then label **Local deployment preview — hosting pending**, never invent a URL or successful deployment. Finish on the GitHub source and reproduction commands after actual publication. |
+
+Before final recording: deploy and test HTTPS from a second network, resolve asset rights, publish the approved repository, and replace placeholder final screens with the real URLs. Keep an unedited copy and a public share link for the final submission. Do not display API keys/operator tokens, even briefly.

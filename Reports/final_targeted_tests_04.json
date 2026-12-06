@@ -1,0 +1,9 @@
+{
+  "executed": true,
+  "command": "python -X utf8 -m unittest Backend.test_deployment Backend.test_delivery",
+  "tests": 7,
+  "passed": true,
+  "elapsed_seconds": 0.125,
+  "provider_requests": 0,
+  "context": "Public distribution; existing Windows Python environment"
+}

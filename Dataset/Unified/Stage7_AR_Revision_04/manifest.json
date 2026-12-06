@@ -1,0 +1,1996 @@
+{
+  "status": "validated_application_checkpoint",
+  "validated_tasks": 127,
+  "stage_counts": {
+    "3": 4,
+    "4D": 14,
+    "6A": 12,
+    "6B": 16,
+    "6C": 12,
+    "6D": 20,
+    "6E": 32,
+    "AR4": 17
+  },
+  "unique_images": 131,
+  "images": {
+    "images/im_bac60397c49da22bf31625c7.png": "bac60397c49da22bf31625c7b0825a5ca5f6bfc0169ad5bc8a5f9432c469f891",
+    "images/im_8381ad368ce13b9245006ac8.png": "8381ad368ce13b9245006ac846298b6fdd5b2daff2b17766a58aa793179e8e54",
+    "images/im_68d3da60d6a9f55a53433e1d.png": "68d3da60d6a9f55a53433e1d2ac42d48b79a912c2be4322e6505892e2c8968bd",
+    "images/im_686d26691693bc64bc3300a0.png": "686d26691693bc64bc3300a08f09ab20201c7ac62782037f2b7999bc08d75e46",
+    "images/im_808ad91e76caad7a8aceff22.png": "808ad91e76caad7a8aceff221f712955b5ecabadcf97f01ebe7ff1639a879847",
+    "images/im_23ab54195ca16e6fc0810aa9.png": "23ab54195ca16e6fc0810aa9ec88c6541d5067b7ff5f8bb4f249c0008bf7a00b",
+    "images/im_89bba321f46255081462c574.png": "89bba321f46255081462c574863fcec97624ebf95a6e87cf7f9854e2467b6c59",
+    "images/im_4390a0a77adee98cba1bff0b.png": "4390a0a77adee98cba1bff0b56bff21288699b21842ff7b98335fa97da8b6d62",
+    "images/im_79f4f40dfa2affcf2f2adf47.png": "79f4f40dfa2affcf2f2adf4752a4597ba1fdc25165e31a465d9adb358f20cb31",
+    "images/im_4faf95b70580569240125a11.png": "4faf95b70580569240125a113ceb6f4dc968d9effbcc415cce4ef355333431df",
+    "images/im_db393204c16102bec9b049a1.png": "db393204c16102bec9b049a181268528b9d88d818f31c1e0a1a1c594d8417189",
+    "images/im_4ed704e84ff84ef8ce1c7179.png": "4ed704e84ff84ef8ce1c7179785822c6f180255d111e490672989407892f36d9",
+    "images/im_c9c99013d0cc6e0015c84f50.png": "c9c99013d0cc6e0015c84f50baa746b60acc4836357c7308e9839f05ea2c8454",
+    "images/im_d1a52f251d44e51c41c81c98.png": "d1a52f251d44e51c41c81c98c97bb4bc0ead4024ee546b1535d9185fb90e8913",
+    "images/im_953c8b5c28349c932d6cce57.png": "953c8b5c28349c932d6cce5781ab8fe8fe8fbfdc31af09d51d12eee0d31de761",
+    "images/im_e633424cad0e571caa807f00.png": "e633424cad0e571caa807f0035da0b882305767e2bd11fb415811b78484b9535",
+    "images/im_149e5e8dbc6fdd56487e23d0.png": "149e5e8dbc6fdd56487e23d077d72ba912b36b1c221c83e25e425b32bb947f3c",
+    "images/im_383e22ca008f2182cd138985.png": "383e22ca008f2182cd1389854c33bc68bafe05d89ab90a555d6977dcc20ab429",
+    "images/im_9eb12ac1753eea1c00d84a5b.png": "9eb12ac1753eea1c00d84a5b276022e6f00c51845e6fd463a5bb80216cdc94e5",
+    "images/im_1be9a94bda6b1ab8ef550bc0.png": "1be9a94bda6b1ab8ef550bc0fe031aac235ffe0d4e3599bd27414b3166b0860a",
+    "images/im_95ce008dd44868ff51b0b83d.png": "95ce008dd44868ff51b0b83d7db21f8972d157410e908ea0db4bee81f86011d1",
+    "images/im_676225bb2010cfc66604da18.png": "676225bb2010cfc66604da18a06be7aa13a7fcd9d049c863265de75b784cf366",
+    "images/im_073d0cacf2f9688a4f9a50f9.png": "073d0cacf2f9688a4f9a50f93c52ded309bf76850e2f65928ecc578765476edb",
+    "images/im_40a9dbc2737e143e91869138.png": "40a9dbc2737e143e918691383935679889e8f055d8772b2a4f4e8c4af1a7f5f7",
+    "images/im_19a2eaba3d2252518025cd1a.png": "19a2eaba3d2252518025cd1a55f8f99e4cb0593e63a7b36e5348d2d0e8e7dfca",
+    "images/im_b9f73c7aabc369b1fe138b50.png": "b9f73c7aabc369b1fe138b50a739e9a9df4142cf14d99246386d5b7de32f6804",
+    "images/im_63dba7a1b40625b969bc57ff.png": "63dba7a1b40625b969bc57ff1a36b5981680e9e375e7940391bed65723bfc553",
+    "images/im_646ee9c4cea651fc800ad217.png": "646ee9c4cea651fc800ad217c0174e605bf96aac82c95fe9e09791a358e576cb",
+    "images/im_428df5dfd525afddcdfac645.png": "428df5dfd525afddcdfac64528bb6ab04405ad9e8fc2845420433d2c6afc4a1c",
+    "images/im_18f0ffa347b7a22061758024.png": "18f0ffa347b7a22061758024ea4d20c0f6655741e6f55d48c92a9790b002709d",
+    "images/im_30baeae584e045d041c4b533.png": "30baeae584e045d041c4b533b075e6ef41d353444bfed3eda0c728980089c53b",
+    "images/im_21aea5fd01f9890ee5adee1d.png": "21aea5fd01f9890ee5adee1dcbc8d640ad42fd3845bb325d7aca5d8c1c6a6f22",
+    "images/im_e9537c5e060eabe20cb4898d.png": "e9537c5e060eabe20cb4898d40266401524b20277ccce5c24a2b84ec8c77e222",
+    "images/im_b26b2a0b476eceb2931307ee.png": "b26b2a0b476eceb2931307eebf7082a53066aeba0e5c3e144935465d272cc18a",
+    "images/im_afcded9c4097aa37bf56675b.png": "afcded9c4097aa37bf56675b9fec153735385084ce728a46f7c415b9c253cca7",
+    "images/im_cf0a5b08abf8447f0cc2af4a.png": "cf0a5b08abf8447f0cc2af4a11a3164e554298224d51f5c8fcbf1c43381eca2e",
+    "images/im_e80d1070bda5b37a4e8e9915.png": "e80d1070bda5b37a4e8e991577b2d7d95d28ff14e552e7dae7b20f7e6ca95189",
+    "images/im_05d23062e06fbd7076749c94.png": "05d23062e06fbd7076749c944d9b6012bb23d6e85e30404642936233ed9acc8d",
+    "images/im_07ae200995b2a3ed856d41b8.png": "07ae200995b2a3ed856d41b85e7b5c804b9da4420683365cf2fb07b1ce72a425",
+    "images/im_71cd6288b4b48af281b06196.png": "71cd6288b4b48af281b06196f879ae3fb247fdf4ed820a2061cf2b5d0b7c4d79",
+    "images/im_94d6cde2b9726ea67fdf5e2e.png": "94d6cde2b9726ea67fdf5e2e83de017e581445c930a1e5a1d29720036a52109d",
+    "images/im_f859880815486d725b26f385.png": "f859880815486d725b26f38542cd922337262f9bd1f5f7063a524c2633c3ba63",
+    "images/im_9334453e1b0b2ce82e01f25a.png": "9334453e1b0b2ce82e01f25a1655161f5e707b2c977620ed4d10a00db0c171c6",
+    "images/im_e8da2452e91790e47a411cef.png": "e8da2452e91790e47a411cefc9856c90d728e35ec64eaf7da10ec0d193f58489",
+    "images/im_ce3ea4c540a4d3952c1e759d.png": "ce3ea4c540a4d3952c1e759d18899c2d7b3f1caed4c2a7d00f506590b23cde85",
+    "images/im_871e5c3a6bdd5fde29152ca0.png": "871e5c3a6bdd5fde29152ca0711cd32c9863ddaf9977d43686758811226f7c41",
+    "images/im_121269f936e82e2530c592e3.png": "121269f936e82e2530c592e3def117acba548da93789662ef0ef3901f15406c9",
+    "images/im_200b383e0e4efa5a0ef243a7.png": "200b383e0e4efa5a0ef243a7c1d4049f2b8e7bac8df9711a4960e402ea3bb383",
+    "images/im_f58aa31e70f04590dc6c7bd2.png": "f58aa31e70f04590dc6c7bd25b6ed7bf873a4cd08b33d1f8431ba9e498434550",
+    "images/im_0172ccbb8efa40deccd850de.png": "0172ccbb8efa40deccd850deb51bf78fc417a3157a4309cc93389425e6453a45",
+    "images/im_22f8e6cfffd4ea63d5edfa59.png": "22f8e6cfffd4ea63d5edfa591a4959d88732ec05360f44b8929a9530984aebd4",
+    "images/im_76b032b85f528ce8098f81e5.png": "76b032b85f528ce8098f81e5c29c9d9f5e7ee8a035ca260b40bf2fa39cc588fe",
+    "images/im_f57952a60a581a88faec0b3d.png": "f57952a60a581a88faec0b3d6c6be3ea839c3d2a313aa8e67dcdf2a9d240f794",
+    "images/im_bf260b63aa96f09c381ac618.png": "bf260b63aa96f09c381ac6182748988ad575ffaa6fc124182f6d3427ecee5779",
+    "images/im_8a420323ba38e33ea9e5ebd7.png": "8a420323ba38e33ea9e5ebd732db8c3551a8596b5af2bd71bb773d2e5c7c7698",
+    "images/im_45587b62a9a3f6e504423a1c.png": "45587b62a9a3f6e504423a1c9c15e24d5facf8c1115ab70851f6a5467b0c27fa",
+    "images/im_15c46007a5df17913d8f5db5.png": "15c46007a5df17913d8f5db5f0f90551aa0b90a70a06c5ee5b4645f6b02a9d73",
+    "images/im_93ca850c69067f0856184aff.png": "93ca850c69067f0856184affc39601ae98102ee0aeaeec0a00ce766483683ebd",
+    "images/im_04c0ff3fe8c504d0b4610290.png": "04c0ff3fe8c504d0b4610290f6b191a4a7e64d63ad6e8d5e5a57bd95a4ec7483",
+    "images/im_590fb71a65f703f08ad07a1c.png": "590fb71a65f703f08ad07a1cef279aafeb281715c866f59cf2588327ca3d739b",
+    "images/im_61cd671dbb901cf8f9a2aafd.png": "61cd671dbb901cf8f9a2aafd42f022c8744b43f52f3122e8c5e7a032b1c976ac",
+    "images/im_b7676ef3b9752c6a43ae31cc.png": "b7676ef3b9752c6a43ae31ccfebf8e7e3e317541d50ab07fcc490ca8d9eacc1b",
+    "images/im_9311fda2b58f117b0286faae.png": "9311fda2b58f117b0286faae2e8cb392921fbd43728f01e800e5ce42443fa24e",
+    "images/im_699d6a89fc73e1bfe71cd794.png": "699d6a89fc73e1bfe71cd794b3651c9a07dd52f59c8cfc1568601112ce2bd712",
+    "images/im_148764ac3d931adc2d2bcaac.png": "148764ac3d931adc2d2bcaace4dfdf6c77f617331905754a27d60a6766a21e14",
+    "images/im_b8a956249dd3b67211b1c5e9.png": "b8a956249dd3b67211b1c5e929676c98d779f4b99d2dda3e98b72339cc2f166e",
+    "images/im_dbcde681f53d827aeaaadb8d.png": "dbcde681f53d827aeaaadb8d0ccff5b776eec154d96d592780ab65ea61c8b351",
+    "images/im_bcdaed5f66dc6edb0e4dde09.png": "bcdaed5f66dc6edb0e4dde094a5b90b193178e98c761c062ef7bd424686aff2f",
+    "images/im_85b6f1d7a4f1eb97f8f6d931.png": "85b6f1d7a4f1eb97f8f6d931eff8a6691e0efa3e6e6dfc99b17c7130260fb97d",
+    "images/im_124e847ab1ce402a3f84cbb0.png": "124e847ab1ce402a3f84cbb0856a53d1f019a7af1fecf98d43bacee666eae5d6",
+    "images/im_bd2d2f4baee7db67d2e0df46.png": "bd2d2f4baee7db67d2e0df46b8f0115d9e55e8e990978036880bdaf57083bd33",
+    "images/im_a2dee7d9e49807911beb018a.png": "a2dee7d9e49807911beb018ad468e768e0b7d63449ab5e86bea9a0f6a3d6153e",
+    "images/im_add100a8b5d6bba40b48c5f9.png": "add100a8b5d6bba40b48c5f9ea3664f8628f39b889624bb1baa43bfe802f20fc",
+    "images/im_00aaf4e42840c99a7d6cccd5.png": "00aaf4e42840c99a7d6cccd57159b02d0813fc364c58fe27be18887032d1b07a",
+    "images/im_de110b93973e3ad65b4f1958.png": "de110b93973e3ad65b4f1958c44f5521d984f037ed9ea762621eb8f7eac07569",
+    "images/im_ffd694559e8c8412a8012022.png": "ffd694559e8c8412a80120228986a6c58036eadd604cde6a4735b86e95f2d4d9",
+    "images/im_8488f8a48d325140fa3cee68.png": "8488f8a48d325140fa3cee6815d725fd483a93cd730b93b4ec2d040926b6d35f",
+    "images/im_1fb46be80bd05c5ed311bde7.png": "1fb46be80bd05c5ed311bde7feb063fb3070537b5edef72d0d66ee73c57dae98",
+    "images/im_7f91e1689ad43c7cfec98687.png": "7f91e1689ad43c7cfec986873627832e32f9486a7585189eb60ff616478ab32f",
+    "images/im_50c78a4ee4409536481ea8e0.png": "50c78a4ee4409536481ea8e0b89030c1e3dce38ca7858700662361a803f18d1e",
+    "images/im_8cd109fea1254e65cbf99619.png": "8cd109fea1254e65cbf99619a3dc2c6ed7aedfafde1be501691ac11f84bb505a",
+    "images/im_c16983b08f964bfd48a5e33a.png": "c16983b08f964bfd48a5e33ada79bde7ae319672f0cea2f2dccb75c5e18ed7a1",
+    "images/im_32027de202f8b95b2ee2397b.png": "32027de202f8b95b2ee2397b4e42fa9ac81120dc03efe5add787b6f94eb1bb5a",
+    "images/im_562edbd6cc197dcb8855f7e8.png": "562edbd6cc197dcb8855f7e8d20526fc9ebeb7370f0de21e1d8f6f44e3e59ef0",
+    "images/im_47ba5fcd3ffd75f4bd07422c.png": "47ba5fcd3ffd75f4bd07422ce5aa1a6902e52942d70d940fc68912a3adb052ba",
+    "images/im_449361cfafa09846b028944f.png": "449361cfafa09846b028944f7630c9a9ca75d4f4d41dead2676960f1a9bf5444",
+    "images/im_bc1ab3f3f357beb26348c7c0.png": "bc1ab3f3f357beb26348c7c0555b27cab15dd2b8fc4a19a84c3737e0f0e76b0c",
+    "images/im_7e0817f49ad2d0e9b993c7d5.png": "7e0817f49ad2d0e9b993c7d51e76821e5205432d2747fa22a5e9b24a43e8170f",
+    "images/im_b2581c8d5c154ed31849fd8e.png": "b2581c8d5c154ed31849fd8e18e6e7f4f8158448b667b632609843c2f22ba293",
+    "images/im_ec92c5c8657fd88a6cc6a1ec.png": "ec92c5c8657fd88a6cc6a1ec886ccf9c2398512802a4bb7dffc79367896b70df",
+    "images/im_0335bb5ec01c0c63d20c0a7f.png": "0335bb5ec01c0c63d20c0a7f01d56fb4fb978e26cc560f2351e72b5ee8249fd9",
+    "images/im_1a4bb3ecfd6d33ecf128c29d.png": "1a4bb3ecfd6d33ecf128c29d99fb60b7dc600cf5a235f828ddf085b020a0c64f",
+    "images/im_770c7b9af8fac862f6253ff1.png": "770c7b9af8fac862f6253ff126a811256d8dba3a3304aa68cad94d59ba8380db",
+    "images/im_54296aed494e33b3c41b81c7.png": "54296aed494e33b3c41b81c746a0a7af93d33aa8c52aab418af1bda49eae9c4d",
+    "images/im_e4b8a3d9904450c11ad1138b.png": "e4b8a3d9904450c11ad1138b03924c2510a323da9279107c4261d296c2d46763",
+    "images/im_889129caa6260430f1191fc2.png": "889129caa6260430f1191fc2874e549e378302bfd3319c94b2201234f48798e4",
+    "images/im_50da69e68b83407cb610f034.png": "50da69e68b83407cb610f03472071f7d1a16f90e8c9ce0d491b0891dad89cea9",
+    "images/im_067f399136af63eef19fb741.png": "067f399136af63eef19fb741dca223896987bc3d98546430133e42ec80f7ac8b",
+    "images/im_c87d4636ff5cdb8db2ef4efe.png": "c87d4636ff5cdb8db2ef4efeaca2ef290672aed681641bc8cc93d38b8c151b6d",
+    "images/im_1ee8a084c620d15a6d905f9b.png": "1ee8a084c620d15a6d905f9b63500e83bfd42dabf3cdcea453fb1bbfb22e7eb1",
+    "images/im_8f7b38799a78ea0f7138a5a6.png": "8f7b38799a78ea0f7138a5a6ae15693eebac7e369d072f24134ea01c22ea25b9",
+    "images/im_6a3701209d9ac1fe24103aa9.png": "6a3701209d9ac1fe24103aa966acdec6ecf7a5bfccd47f4535942123d72eaa55",
+    "images/im_c73cb8d3c57ce7d9f35d7ec3.png": "c73cb8d3c57ce7d9f35d7ec3a41f5845112ef33326fe5b72637d21a874ff8fdd",
+    "images/im_9fc6d54c64cfbb9be3f63526.png": "9fc6d54c64cfbb9be3f63526f796cf103c94e285ea720d549942f10f05a7558d",
+    "images/im_f95038923282dd7a57027890.png": "f95038923282dd7a570278900308e1798226848baceae999164b0bdad1cc35b9",
+    "images/im_a8e6d5d183964f21d2d453e1.png": "a8e6d5d183964f21d2d453e13f83dec9a81dd9719b3d899abf600649912a7f83",
+    "images/im_229f4556050f753af3c65069.png": "229f4556050f753af3c65069c187d087a401c6db6199a185f08e97050dcbbb9d",
+    "images/im_80825bcff98010ff6b70.png": "3d4e79cfbfeb6fd7f45fb2e662dbc0cf79dbab907e2c9b362123a782ac5ddbc7",
+    "images/im_e313ea2b75007ca2378a.png": "496a46009a0e3812b8d237c9ff966fed0744e28532ebee4fc96a455294d39d45",
+    "images/im_981ea4eda738d9f996fa.png": "173ed3dcdebf52f1bb35c66be5102c684ad9606dbb8e953169557cf779bcaba0",
+    "images/im_401ca34adc04928d3343.png": "c4b0df26df952087320275c197c77958a1ed49781d560ee7e9d16d6e7912979a",
+    "images/im_f7b801d4d70682402894.png": "35d59097154e096b1cc47129b271c883cc8fdb458f04053c2ac96320800f6e7c",
+    "images/im_86c2106cee15b8441303.png": "ead8b990717b00bc98d0a23637c4c05fef001bda19f3bb42b88341e261e3efb0",
+    "images/im_4a622028925c2c3a45b7.png": "09e526a816879709216d4d0e299708f60bb3bac6684c7c2e13689876d44b7e53",
+    "images/im_61ce79656195bb55840e.png": "988891fbb2e19650769a21c04b7d9c60b38d25ad73264d77e754cede2a33c749",
+    "images/im_4c43b65784c6e606c573.png": "a2f2263eca23c943c69a3feb6df85e176753f4855167b852c545930b007078f7",
+    "images/im_cacbdba98dfe80795fc6.png": "e5accf7c186e74b1ab14fc380b43544a83905dccae1d35867ee12487a036822b",
+    "images/im_ceb7e6b523a3356277a1.png": "f07f8e0493a4e4409bc1a9cbba0b03b618a324382b8d7b7b4380e7197686d384",
+    "images/im_de5cf44432b046237359.png": "46b95ec596147b7f15e7a84d829f5a19ad719b166c0dcd00b2a5cc17d2c9350d",
+    "images/im_01fcbf19bdaeaecf0b12.png": "d1adfe5f7a7faf9f7fc4cf3d0b0b2f356528dde5b8eacf9a1f5556ca063ca50e",
+    "images/im_38891b945d4df58ee499.png": "579db9b40a09f78ac78bb93807b86f604197ff52b4bf9b024b2099af1ea1922c",
+    "images/im_9260f3ecc396cf3f0095.png": "1ed6cbbb1734b6fda87d937c394293da728e85273ae607c93744a588012a474f",
+    "images/im_4f553129a80ee6c55684.png": "13e0020db4bfd2d5c178f1d19685fe2fe048ec8e6cd67e23486f0c5242c73a36",
+    "images/im_b57223a842bbf650d2c1.png": "c6ddc3ca6df411e3feef32c30d0f8224e0306e256e2f634ffa4a5b3aee51ab9c",
+    "images/im_1b8b8eee6b4b007268a6.png": "c24acd64f8506dd45fdb5b02a1696a4436c3abc852d9159b3306a54df0d2a733",
+    "images/im_5c20af28894e3672c93f.png": "003cfd67a21b0eb7bd9e4faf7867bf6dd49773a7329ebbd679e5f9e82ac57ed5",
+    "images/im_bb7eb1e74c38f845c518.png": "323f57bc2105bb34e4f921ec5b099a8363a64b80b2683b9b0232dd4a904716f6",
+    "images/im_6134da030b0cff572fbd.png": "49761a0e404aad08054ebaefc82ee02571b3c97c8d04c42015e9b1c5ab4318d5",
+    "images/im_39ec6685862243a9a4a5.png": "70a00fcc6021db2855a5d062e5904d86a26402148b5608d7e0f3e8a177676c0f",
+    "images/im_95c3cb638e190a651523.png": "3c387a554ec1d21638946c908f24bc062e63539ee634cd92f15f931c8e174d08",
+    "images/im_3d5ece1460951fa86803.png": "eabe79b311e7d77e683e7d48a384ea4d1a5f6202f071d5cdd3dd567fc50924a3"
+  },
+  "inventory": [
+    {
+      "task_id": "u_3871bfba722519f5cba0",
+      "source_stage": "3",
+      "source_id": "AR_001",
+      "images": [
+        "images/im_bac60397c49da22bf31625c7.png"
+      ],
+      "ground_truth": "ground_truth/u_3871bfba722519f5cba0.json",
+      "environment": null,
+      "difficulty": null,
+      "answerability": "source_review_validated"
+    },
+    {
+      "task_id": "u_40994e3458c35d27ba64",
+      "source_stage": "3",
+      "source_id": "AR_002",
+      "images": [
+        "images/im_8381ad368ce13b9245006ac8.png"
+      ],
+      "ground_truth": "ground_truth/u_40994e3458c35d27ba64.json",
+      "environment": null,
+      "difficulty": null,
+      "answerability": "source_review_validated"
+    },
+    {
+      "task_id": "u_4440f6072c4f6c33e0d9",
+      "source_stage": "3",
+      "source_id": "AR_003",
+      "images": [
+        "images/im_68d3da60d6a9f55a53433e1d.png"
+      ],
+      "ground_truth": "ground_truth/u_4440f6072c4f6c33e0d9.json",
+      "environment": null,
+      "difficulty": null,
+      "answerability": "source_review_validated"
+    },
+    {
+      "task_id": "u_8d41d21759072b429026",
+      "source_stage": "3",
+      "source_id": "AR_004",
+      "images": [
+        "images/im_686d26691693bc64bc3300a0.png"
+      ],
+      "ground_truth": "ground_truth/u_8d41d21759072b429026.json",
+      "environment": null,
+      "difficulty": null,
+      "answerability": "source_review_validated"
+    },
+    {
+      "task_id": "u_377e867e16bae38f36f6",
+      "source_stage": "4D",
+      "source_id": "VR_001",
+      "images": [
+        "images/im_808ad91e76caad7a8aceff22.png"
+      ],
+      "ground_truth": "ground_truth/u_377e867e16bae38f36f6.json",
+      "environment": "infrastructure",
+      "difficulty": null,
+      "answerability": "visible"
+    },
+    {
+      "task_id": "u_f5a0c1db997f04e4a405",
+      "source_stage": "4D",
+      "source_id": "VR_004",
+      "images": [
+        "images/im_23ab54195ca16e6fc0810aa9.png"
+      ],
+      "ground_truth": "ground_truth/u_f5a0c1db997f04e4a405.json",
+      "environment": "infrastructure",
+      "difficulty": null,
+      "answerability": "visible"
+    },
+    {
+      "task_id": "u_17c34f711e6f2cb121f7",
+      "source_stage": "4D",
+      "source_id": "VR_005",
+      "images": [
+        "images/im_89bba321f46255081462c574.png"
+      ],
+      "ground_truth": "ground_truth/u_17c34f711e6f2cb121f7.json",
+      "environment": "cabinet",
+      "difficulty": null,
+      "answerability": "visible"
+    },
+    {
+      "task_id": "u_55c737e1c2d85a85bbd9",
+      "source_stage": "4D",
+      "source_id": "VR_008",
+      "images": [
+        "images/im_4390a0a77adee98cba1bff0b.png"
+      ],
+      "ground_truth": "ground_truth/u_55c737e1c2d85a85bbd9.json",
+      "environment": "cabinet",
+      "difficulty": null,
+      "answerability": "visible"
+    },
+    {
+      "task_id": "u_51cf3e04867919b83417",
+      "source_stage": "4D",
+      "source_id": "HZ_001",
+      "images": [
+        "images/im_79f4f40dfa2affcf2f2adf47.png"
+      ],
+      "ground_truth": "ground_truth/u_51cf3e04867919b83417.json",
+      "environment": "infrastructure",
+      "difficulty": null,
+      "answerability": "visible"
+    },
+    {
+      "task_id": "u_61b311add42eada2a2e5",
+      "source_stage": "4D",
+      "source_id": "HZ_001_B",
+      "images": [
+        "images/im_4faf95b70580569240125a11.png"
+      ],
+      "ground_truth": "ground_truth/u_61b311add42eada2a2e5.json",
+      "environment": "infrastructure",
+      "difficulty": null,
+      "answerability": "visible"
+    },
+    {
+      "task_id": "u_4208d75fcb3bf0a4bbeb",
+      "source_stage": "4D",
+      "source_id": "HZ_002",
+      "images": [
+        "images/im_db393204c16102bec9b049a1.png"
+      ],
+      "ground_truth": "ground_truth/u_4208d75fcb3bf0a4bbeb.json",
+      "environment": "infrastructure",
+      "difficulty": null,
+      "answerability": "visible"
+    },
+    {
+      "task_id": "u_a432a7c2654620680d5b",
+      "source_stage": "4D",
+      "source_id": "HZ_002_B",
+      "images": [
+        "images/im_4ed704e84ff84ef8ce1c7179.png"
+      ],
+      "ground_truth": "ground_truth/u_a432a7c2654620680d5b.json",
+      "environment": "infrastructure",
+      "difficulty": null,
+      "answerability": "visible"
+    },
+    {
+      "task_id": "u_f3ca2a53a0888d6cf4bd",
+      "source_stage": "4D",
+      "source_id": "HZ_005",
+      "images": [
+        "images/im_c9c99013d0cc6e0015c84f50.png"
+      ],
+      "ground_truth": "ground_truth/u_f3ca2a53a0888d6cf4bd.json",
+      "environment": "infrastructure",
+      "difficulty": null,
+      "answerability": "visible"
+    },
+    {
+      "task_id": "u_5f6e35ba1c01c90f748c",
+      "source_stage": "4D",
+      "source_id": "HZ_005_B",
+      "images": [
+        "images/im_d1a52f251d44e51c41c81c98.png"
+      ],
+      "ground_truth": "ground_truth/u_5f6e35ba1c01c90f748c.json",
+      "environment": "infrastructure",
+      "difficulty": null,
+      "answerability": "visible"
+    },
+    {
+      "task_id": "u_c3729a69252c1719be83",
+      "source_stage": "4D",
+      "source_id": "HZ_005_C",
+      "images": [
+        "images/im_953c8b5c28349c932d6cce57.png"
+      ],
+      "ground_truth": "ground_truth/u_c3729a69252c1719be83.json",
+      "environment": "infrastructure",
+      "difficulty": null,
+      "answerability": "visible"
+    },
+    {
+      "task_id": "u_4e75b1ba7fa1957bda4a",
+      "source_stage": "4D",
+      "source_id": "HZ_005_D",
+      "images": [
+        "images/im_e633424cad0e571caa807f00.png"
+      ],
+      "ground_truth": "ground_truth/u_4e75b1ba7fa1957bda4a.json",
+      "environment": "infrastructure",
+      "difficulty": null,
+      "answerability": "visible"
+    },
+    {
+      "task_id": "u_07cc30fe59451cec20c6",
+      "source_stage": "4D",
+      "source_id": "HZ_007",
+      "images": [
+        "images/im_149e5e8dbc6fdd56487e23d0.png"
+      ],
+      "ground_truth": "ground_truth/u_07cc30fe59451cec20c6.json",
+      "environment": "infrastructure",
+      "difficulty": null,
+      "answerability": "obscured"
+    },
+    {
+      "task_id": "u_da7715d948cb8040c7e0",
+      "source_stage": "4D",
+      "source_id": "HZ_008",
+      "images": [
+        "images/im_383e22ca008f2182cd138985.png"
+      ],
+      "ground_truth": "ground_truth/u_da7715d948cb8040c7e0.json",
+      "environment": "infrastructure",
+      "difficulty": null,
+      "answerability": "visible"
+    },
+    {
+      "task_id": "u_72ca72f69441f8661811",
+      "source_stage": "6A",
+      "source_id": "t_2df0481612cd3a69086b",
+      "images": [
+        "images/im_9eb12ac1753eea1c00d84a5b.png"
+      ],
+      "ground_truth": "ground_truth/u_72ca72f69441f8661811.json",
+      "environment": "aviation",
+      "difficulty": 1,
+      "answerability": "requires_visual_review"
+    },
+    {
+      "task_id": "u_6b8ae4858748ef9c6bda",
+      "source_stage": "6A",
+      "source_id": "t_10926c64afdf180e9780",
+      "images": [
+        "images/im_1be9a94bda6b1ab8ef550bc0.png"
+      ],
+      "ground_truth": "ground_truth/u_6b8ae4858748ef9c6bda.json",
+      "environment": "aviation",
+      "difficulty": 3,
+      "answerability": "requires_visual_review"
+    },
+    {
+      "task_id": "u_e49bd8875ebc7336a272",
+      "source_stage": "6A",
+      "source_id": "t_3a7c9bcdde9c5b523fc7",
+      "images": [
+        "images/im_95ce008dd44868ff51b0b83d.png"
+      ],
+      "ground_truth": "ground_truth/u_e49bd8875ebc7336a272.json",
+      "environment": "aviation",
+      "difficulty": 2,
+      "answerability": "requires_visual_review"
+    },
+    {
+      "task_id": "u_efe60b569ded4f71f27d",
+      "source_stage": "6A",
+      "source_id": "t_06df8fb20148de701daa",
+      "images": [
+        "images/im_676225bb2010cfc66604da18.png"
+      ],
+      "ground_truth": "ground_truth/u_efe60b569ded4f71f27d.json",
+      "environment": "aviation",
+      "difficulty": 3,
+      "answerability": "requires_visual_review"
+    },
+    {
+      "task_id": "u_407043df7675bf803caa",
+      "source_stage": "6A",
+      "source_id": "t_f71ac4f1967fac7b9eb6",
+      "images": [
+        "images/im_073d0cacf2f9688a4f9a50f9.png"
+      ],
+      "ground_truth": "ground_truth/u_407043df7675bf803caa.json",
+      "environment": "aviation",
+      "difficulty": 3,
+      "answerability": "requires_visual_review"
+    },
+    {
+      "task_id": "u_0f01644f98fe7815b8cf",
+      "source_stage": "6A",
+      "source_id": "t_f6d576111a9c55fe501f",
+      "images": [
+        "images/im_40a9dbc2737e143e91869138.png"
+      ],
+      "ground_truth": "ground_truth/u_0f01644f98fe7815b8cf.json",
+      "environment": "aviation",
+      "difficulty": 4,
+      "answerability": "insufficient_evidence_for_requested_state"
+    },
+    {
+      "task_id": "u_0ecc26bfb6652bf2442d",
+      "source_stage": "6A",
+      "source_id": "t_efa00a8f388048936e0b",
+      "images": [
+        "images/im_19a2eaba3d2252518025cd1a.png"
+      ],
+      "ground_truth": "ground_truth/u_0ecc26bfb6652bf2442d.json",
+      "environment": "aviation",
+      "difficulty": 1,
+      "answerability": "requires_visual_review"
+    },
+    {
+      "task_id": "u_b8490bc83e0f04cc1741",
+      "source_stage": "6A",
+      "source_id": "t_985612053ff2f9c09dd5",
+      "images": [
+        "images/im_b9f73c7aabc369b1fe138b50.png"
+      ],
+      "ground_truth": "ground_truth/u_b8490bc83e0f04cc1741.json",
+      "environment": "aviation",
+      "difficulty": 2,
+      "answerability": "requires_visual_review"
+    },
+    {
+      "task_id": "u_29ec21303166c2911829",
+      "source_stage": "6A",
+      "source_id": "t_ddb4f1420c1e00d63911",
+      "images": [
+        "images/im_63dba7a1b40625b969bc57ff.png"
+      ],
+      "ground_truth": "ground_truth/u_29ec21303166c2911829.json",
+      "environment": "aviation",
+      "difficulty": 2,
+      "answerability": "requires_visual_review"
+    },
+    {
+      "task_id": "u_29984533c7b8e3f2ffd7",
+      "source_stage": "6A",
+      "source_id": "t_bb45ab6e6aa04b17936a",
+      "images": [
+        "images/im_646ee9c4cea651fc800ad217.png"
+      ],
+      "ground_truth": "ground_truth/u_29984533c7b8e3f2ffd7.json",
+      "environment": "aviation",
+      "difficulty": 3,
+      "answerability": "requires_visual_review"
+    },
+    {
+      "task_id": "u_df5601d03bb1a21d4e49",
+      "source_stage": "6A",
+      "source_id": "t_fb066fab1eeb402c3988",
+      "images": [
+        "images/im_428df5dfd525afddcdfac645.png"
+      ],
+      "ground_truth": "ground_truth/u_df5601d03bb1a21d4e49.json",
+      "environment": "aviation",
+      "difficulty": 3,
+      "answerability": "requires_visual_review"
+    },
+    {
+      "task_id": "u_e622c1d0a7736b501d97",
+      "source_stage": "6A",
+      "source_id": "t_342469c8d2943e6ef1ac",
+      "images": [
+        "images/im_428df5dfd525afddcdfac645.png"
+      ],
+      "ground_truth": "ground_truth/u_e622c1d0a7736b501d97.json",
+      "environment": "aviation",
+      "difficulty": 4,
+      "answerability": "requires_visual_review"
+    },
+    {
+      "task_id": "u_e727d81f37f2385d1a78",
+      "source_stage": "6B",
+      "source_id": "t_7e620baf3b001f28f265",
+      "images": [
+        "images/im_18f0ffa347b7a22061758024.png"
+      ],
+      "ground_truth": "ground_truth/u_e727d81f37f2385d1a78.json",
+      "environment": "avionics",
+      "difficulty": 2,
+      "answerability": "requires_visual_review"
+    },
+    {
+      "task_id": "u_73fd11bdbe92f4ba0a7e",
+      "source_stage": "6B",
+      "source_id": "t_d09c6f09ad471744bc00",
+      "images": [
+        "images/im_18f0ffa347b7a22061758024.png"
+      ],
+      "ground_truth": "ground_truth/u_73fd11bdbe92f4ba0a7e.json",
+      "environment": "avionics",
+      "difficulty": 2,
+      "answerability": "requires_visual_review"
+    },
+    {
+      "task_id": "u_de966b7d108bcacc586f",
+      "source_stage": "6B",
+      "source_id": "t_7483587e6efd8dff7503",
+      "images": [
+        "images/im_30baeae584e045d041c4b533.png"
+      ],
+      "ground_truth": "ground_truth/u_de966b7d108bcacc586f.json",
+      "environment": "portable",
+      "difficulty": 2,
+      "answerability": "requires_visual_review"
+    },
+    {
+      "task_id": "u_eb1af7f813009e615136",
+      "source_stage": "6B",
+      "source_id": "t_adb23ef4bcc2fc91eecd",
+      "images": [
+        "images/im_21aea5fd01f9890ee5adee1d.png"
+      ],
+      "ground_truth": "ground_truth/u_eb1af7f813009e615136.json",
+      "environment": "avionics",
+      "difficulty": 3,
+      "answerability": "requires_visual_review"
+    },
+    {
+      "task_id": "u_83d33d0a41d042cecf8f",
+      "source_stage": "6B",
+      "source_id": "t_1ac7a5bdcd865e56624d",
+      "images": [
+        "images/im_e9537c5e060eabe20cb4898d.png"
+      ],
+      "ground_truth": "ground_truth/u_83d33d0a41d042cecf8f.json",
+      "environment": "avionics",
+      "difficulty": 3,
+      "answerability": "requires_visual_review"
+    },
+    {
+      "task_id": "u_192f305fab8ee88b1841",
+      "source_stage": "6B",
+      "source_id": "t_8b5bc0173b6523761443",
+      "images": [
+        "images/im_b26b2a0b476eceb2931307ee.png"
+      ],
+      "ground_truth": "ground_truth/u_192f305fab8ee88b1841.json",
+      "environment": "portable",
+      "difficulty": 3,
+      "answerability": "requires_visual_review"
+    },
+    {
+      "task_id": "u_97e993ebe6756d182344",
+      "source_stage": "6B",
+      "source_id": "t_70c0a44d0efb9d1fe492",
+      "images": [
+        "images/im_afcded9c4097aa37bf56675b.png"
+      ],
+      "ground_truth": "ground_truth/u_97e993ebe6756d182344.json",
+      "environment": "avionics",
+      "difficulty": 3,
+      "answerability": "requires_visual_review"
+    },
+    {
+      "task_id": "u_fd844deeef4df33dd376",
+      "source_stage": "6B",
+      "source_id": "t_42a092901b6f4bd2fcd1",
+      "images": [
+        "images/im_cf0a5b08abf8447f0cc2af4a.png"
+      ],
+      "ground_truth": "ground_truth/u_fd844deeef4df33dd376.json",
+      "environment": "industrial",
+      "difficulty": 2,
+      "answerability": "requires_visual_review"
+    },
+    {
+      "task_id": "u_98c3ccd32bc00af254ff",
+      "source_stage": "6B",
+      "source_id": "t_7808adf31b4ebec48ba6",
+      "images": [
+        "images/im_e80d1070bda5b37a4e8e9915.png"
+      ],
+      "ground_truth": "ground_truth/u_98c3ccd32bc00af254ff.json",
+      "environment": "industrial",
+      "difficulty": 3,
+      "answerability": "requires_visual_review"
+    },
+    {
+      "task_id": "u_6e787bd11e4c9fae3199",
+      "source_stage": "6B",
+      "source_id": "t_d5e304e8e5d0a05a2b95",
+      "images": [
+        "images/im_05d23062e06fbd7076749c94.png"
+      ],
+      "ground_truth": "ground_truth/u_6e787bd11e4c9fae3199.json",
+      "environment": "industrial",
+      "difficulty": 3,
+      "answerability": "requires_visual_review"
+    },
+    {
+      "task_id": "u_1773df45d5861b2ebb35",
+      "source_stage": "6B",
+      "source_id": "t_bdd81608b8d83e59da95",
+      "images": [
+        "images/im_07ae200995b2a3ed856d41b8.png"
+      ],
+      "ground_truth": "ground_truth/u_1773df45d5861b2ebb35.json",
+      "environment": "avionics",
+      "difficulty": 4,
+      "answerability": "requires_visual_review"
+    },
+    {
+      "task_id": "u_d3afe7936e4228338513",
+      "source_stage": "6B",
+      "source_id": "t_4405d038b0f3834a7e47",
+      "images": [
+        "images/im_71cd6288b4b48af281b06196.png"
+      ],
+      "ground_truth": "ground_truth/u_d3afe7936e4228338513.json",
+      "environment": "avionics",
+      "difficulty": 4,
+      "answerability": "insufficient_evidence_for_requested_state"
+    },
+    {
+      "task_id": "u_345a3e488059e8929275",
+      "source_stage": "6B",
+      "source_id": "t_de46e5a7e802017c54a7",
+      "images": [
+        "images/im_94d6cde2b9726ea67fdf5e2e.png"
+      ],
+      "ground_truth": "ground_truth/u_345a3e488059e8929275.json",
+      "environment": "avionics",
+      "difficulty": 3,
+      "answerability": "requires_visual_review"
+    },
+    {
+      "task_id": "u_a19fd1dc8ee562c0fba7",
+      "source_stage": "6B",
+      "source_id": "t_9ab7e54c096c37e1c0e2",
+      "images": [
+        "images/im_f859880815486d725b26f385.png"
+      ],
+      "ground_truth": "ground_truth/u_a19fd1dc8ee562c0fba7.json",
+      "environment": "industrial",
+      "difficulty": 4,
+      "answerability": "requires_visual_review"
+    },
+    {
+      "task_id": "u_d618237e5e224a359e1c",
+      "source_stage": "6B",
+      "source_id": "t_f7f448f9773fb6940008",
+      "images": [
+        "images/im_9334453e1b0b2ce82e01f25a.png"
+      ],
+      "ground_truth": "ground_truth/u_d618237e5e224a359e1c.json",
+      "environment": "avionics",
+      "difficulty": 3,
+      "answerability": "requires_visual_review"
+    },
+    {
+      "task_id": "u_ad81b4d435a455d048c7",
+      "source_stage": "6B",
+      "source_id": "t_7e919a09f41a522c83eb",
+      "images": [
+        "images/im_e8da2452e91790e47a411cef.png"
+      ],
+      "ground_truth": "ground_truth/u_ad81b4d435a455d048c7.json",
+      "environment": "industrial",
+      "difficulty": 4,
+      "answerability": "insufficient_evidence_for_requested_state"
+    },
+    {
+      "task_id": "u_52d9a73c3d5685f55cc0",
+      "source_stage": "6C",
+      "source_id": "t_c8bbbe9006c3ef6eb3e9",
+      "images": [
+        "images/im_ce3ea4c540a4d3952c1e759d.png"
+      ],
+      "ground_truth": "ground_truth/u_52d9a73c3d5685f55cc0.json",
+      "environment": null,
+      "difficulty": 2,
+      "answerability": "answerable_after_hash_bound_visual_review"
+    },
+    {
+      "task_id": "u_73043f1188556f73722b",
+      "source_stage": "6C",
+      "source_id": "t_0efebb9fd00b29f4a49f",
+      "images": [
+        "images/im_871e5c3a6bdd5fde29152ca0.png"
+      ],
+      "ground_truth": "ground_truth/u_73043f1188556f73722b.json",
+      "environment": null,
+      "difficulty": 3,
+      "answerability": "answerable_after_hash_bound_visual_review"
+    },
+    {
+      "task_id": "u_aeacf6017e24f4f0fb30",
+      "source_stage": "6C",
+      "source_id": "t_d2c9ba2d2615c070480d",
+      "images": [
+        "images/im_121269f936e82e2530c592e3.png"
+      ],
+      "ground_truth": "ground_truth/u_aeacf6017e24f4f0fb30.json",
+      "environment": null,
+      "difficulty": 2,
+      "answerability": "answerable_after_hash_bound_visual_review"
+    },
+    {
+      "task_id": "u_d64998203f62a8ec373f",
+      "source_stage": "6C",
+      "source_id": "t_efefeeba087169895d30",
+      "images": [
+        "images/im_200b383e0e4efa5a0ef243a7.png"
+      ],
+      "ground_truth": "ground_truth/u_d64998203f62a8ec373f.json",
+      "environment": null,
+      "difficulty": 3,
+      "answerability": "answerable_after_hash_bound_visual_review"
+    },
+    {
+      "task_id": "u_d0a194efcfcbf978ac93",
+      "source_stage": "6C",
+      "source_id": "t_80374580b780296fc7e2",
+      "images": [
+        "images/im_f58aa31e70f04590dc6c7bd2.png"
+      ],
+      "ground_truth": "ground_truth/u_d0a194efcfcbf978ac93.json",
+      "environment": null,
+      "difficulty": 3,
+      "answerability": "answerable_after_hash_bound_visual_review"
+    },
+    {
+      "task_id": "u_720c5989fa89a5cef5e2",
+      "source_stage": "6C",
+      "source_id": "t_4e5d06dd71b0a4e57ed5",
+      "images": [
+        "images/im_0172ccbb8efa40deccd850de.png"
+      ],
+      "ground_truth": "ground_truth/u_720c5989fa89a5cef5e2.json",
+      "environment": null,
+      "difficulty": 3,
+      "answerability": "answerable_after_hash_bound_visual_review"
+    },
+    {
+      "task_id": "u_9857e7632cef8bf0bbfd",
+      "source_stage": "6C",
+      "source_id": "t_b5d20c4956be570e4442",
+      "images": [
+        "images/im_22f8e6cfffd4ea63d5edfa59.png"
+      ],
+      "ground_truth": "ground_truth/u_9857e7632cef8bf0bbfd.json",
+      "environment": null,
+      "difficulty": 2,
+      "answerability": "answerable_after_hash_bound_visual_review"
+    },
+    {
+      "task_id": "u_ba777fbaeca88b983705",
+      "source_stage": "6C",
+      "source_id": "t_83e5c5f1bc2c8e00562b",
+      "images": [
+        "images/im_871e5c3a6bdd5fde29152ca0.png"
+      ],
+      "ground_truth": "ground_truth/u_ba777fbaeca88b983705.json",
+      "environment": null,
+      "difficulty": 3,
+      "answerability": "answerable_after_hash_bound_visual_review"
+    },
+    {
+      "task_id": "u_74489397119babdad1dc",
+      "source_stage": "6C",
+      "source_id": "t_2aeff187aea6da4d3337",
+      "images": [
+        "images/im_76b032b85f528ce8098f81e5.png"
+      ],
+      "ground_truth": "ground_truth/u_74489397119babdad1dc.json",
+      "environment": null,
+      "difficulty": 4,
+      "answerability": "answerable_after_hash_bound_visual_review"
+    },
+    {
+      "task_id": "u_9eb58cf655b54493dd77",
+      "source_stage": "6C",
+      "source_id": "t_c5226c0e1a3149b99b7d",
+      "images": [
+        "images/im_f57952a60a581a88faec0b3d.png"
+      ],
+      "ground_truth": "ground_truth/u_9eb58cf655b54493dd77.json",
+      "environment": null,
+      "difficulty": 4,
+      "answerability": "insufficient_evidence"
+    },
+    {
+      "task_id": "u_60fdac47f1f20564f718",
+      "source_stage": "6C",
+      "source_id": "t_6c05938dd5fa81d46997",
+      "images": [
+        "images/im_200b383e0e4efa5a0ef243a7.png"
+      ],
+      "ground_truth": "ground_truth/u_60fdac47f1f20564f718.json",
+      "environment": null,
+      "difficulty": 4,
+      "answerability": "answerable_after_hash_bound_visual_review"
+    },
+    {
+      "task_id": "u_ca7e11632cc4d311dfe5",
+      "source_stage": "6C",
+      "source_id": "t_7e060bad9df70fca5e2b",
+      "images": [
+        "images/im_ce3ea4c540a4d3952c1e759d.png"
+      ],
+      "ground_truth": "ground_truth/u_ca7e11632cc4d311dfe5.json",
+      "environment": null,
+      "difficulty": 3,
+      "answerability": "answerable_after_hash_bound_visual_review"
+    },
+    {
+      "task_id": "u_099cb90faaf6c555595f",
+      "source_stage": "6D",
+      "source_id": "t_7750e28e987bb18de79c",
+      "images": [
+        "images/im_ce3ea4c540a4d3952c1e759d.png",
+        "images/im_121269f936e82e2530c592e3.png"
+      ],
+      "ground_truth": "ground_truth/u_099cb90faaf6c555595f.json",
+      "environment": null,
+      "difficulty": 3,
+      "answerability": "answerable_after_hash_bound_visual_review"
+    },
+    {
+      "task_id": "u_2c38b5d863da83f55e21",
+      "source_stage": "6D",
+      "source_id": "t_5518bed5cbbfee4a51a2",
+      "images": [
+        "images/im_121269f936e82e2530c592e3.png",
+        "images/im_ce3ea4c540a4d3952c1e759d.png"
+      ],
+      "ground_truth": "ground_truth/u_2c38b5d863da83f55e21.json",
+      "environment": null,
+      "difficulty": 3,
+      "answerability": "answerable_after_hash_bound_visual_review"
+    },
+    {
+      "task_id": "u_77f1f18a9228ad3037c1",
+      "source_stage": "6D",
+      "source_id": "t_61bbf038425a96904782",
+      "images": [
+        "images/im_bf260b63aa96f09c381ac618.png",
+        "images/im_871e5c3a6bdd5fde29152ca0.png"
+      ],
+      "ground_truth": "ground_truth/u_77f1f18a9228ad3037c1.json",
+      "environment": null,
+      "difficulty": 3,
+      "answerability": "answerable_after_hash_bound_visual_review"
+    },
+    {
+      "task_id": "u_6c2ba0eb97fec0f91994",
+      "source_stage": "6D",
+      "source_id": "t_746cd055b88bd9d4d58d",
+      "images": [
+        "images/im_21aea5fd01f9890ee5adee1d.png",
+        "images/im_e9537c5e060eabe20cb4898d.png"
+      ],
+      "ground_truth": "ground_truth/u_6c2ba0eb97fec0f91994.json",
+      "environment": null,
+      "difficulty": 4,
+      "answerability": "answerable_after_hash_bound_visual_review"
+    },
+    {
+      "task_id": "u_c56e8315c9edd5ff412c",
+      "source_stage": "6D",
+      "source_id": "t_2722ce89daef67b71587",
+      "images": [
+        "images/im_8a420323ba38e33ea9e5ebd7.png",
+        "images/im_0172ccbb8efa40deccd850de.png"
+      ],
+      "ground_truth": "ground_truth/u_c56e8315c9edd5ff412c.json",
+      "environment": null,
+      "difficulty": 3,
+      "answerability": "answerable_after_hash_bound_visual_review"
+    },
+    {
+      "task_id": "u_30c536e5ab1a8dee99df",
+      "source_stage": "6D",
+      "source_id": "t_f95769ff8661c8835787",
+      "images": [
+        "images/im_76b032b85f528ce8098f81e5.png",
+        "images/im_45587b62a9a3f6e504423a1c.png"
+      ],
+      "ground_truth": "ground_truth/u_30c536e5ab1a8dee99df.json",
+      "environment": null,
+      "difficulty": 4,
+      "answerability": "answerable_after_hash_bound_visual_review"
+    },
+    {
+      "task_id": "u_6ebdaeef9911fe954962",
+      "source_stage": "6D",
+      "source_id": "t_76b14661223bd83f8b7d",
+      "images": [
+        "images/im_15c46007a5df17913d8f5db5.png",
+        "images/im_93ca850c69067f0856184aff.png"
+      ],
+      "ground_truth": "ground_truth/u_6ebdaeef9911fe954962.json",
+      "environment": null,
+      "difficulty": 3,
+      "answerability": "answerable_after_hash_bound_visual_review"
+    },
+    {
+      "task_id": "u_98e0669049c3d10da62a",
+      "source_stage": "6D",
+      "source_id": "t_ce78f9de131c1ea3efc5",
+      "images": [
+        "images/im_04c0ff3fe8c504d0b4610290.png",
+        "images/im_ce3ea4c540a4d3952c1e759d.png"
+      ],
+      "ground_truth": "ground_truth/u_98e0669049c3d10da62a.json",
+      "environment": null,
+      "difficulty": 3,
+      "answerability": "answerable_after_hash_bound_visual_review"
+    },
+    {
+      "task_id": "u_071d7b4f51103886372f",
+      "source_stage": "6D",
+      "source_id": "t_47633b4484dd8c0a81bf",
+      "images": [
+        "images/im_ce3ea4c540a4d3952c1e759d.png",
+        "images/im_590fb71a65f703f08ad07a1c.png"
+      ],
+      "ground_truth": "ground_truth/u_071d7b4f51103886372f.json",
+      "environment": null,
+      "difficulty": 3,
+      "answerability": "answerable_after_hash_bound_visual_review"
+    },
+    {
+      "task_id": "u_3dcc63e4ee4348f9e0eb",
+      "source_stage": "6D",
+      "source_id": "t_0e4f36d762e3d074dbf9",
+      "images": [
+        "images/im_61cd671dbb901cf8f9a2aafd.png",
+        "images/im_871e5c3a6bdd5fde29152ca0.png"
+      ],
+      "ground_truth": "ground_truth/u_3dcc63e4ee4348f9e0eb.json",
+      "environment": null,
+      "difficulty": 4,
+      "answerability": "answerable_after_hash_bound_visual_review"
+    },
+    {
+      "task_id": "u_00ebfdf337aebf388cb5",
+      "source_stage": "6D",
+      "source_id": "t_9cf65a74575a2b8f0e6f",
+      "images": [
+        "images/im_ce3ea4c540a4d3952c1e759d.png",
+        "images/im_590fb71a65f703f08ad07a1c.png"
+      ],
+      "ground_truth": "ground_truth/u_00ebfdf337aebf388cb5.json",
+      "environment": null,
+      "difficulty": 3,
+      "answerability": "answerable_after_hash_bound_visual_review"
+    },
+    {
+      "task_id": "u_17507ed975f4055e6b8b",
+      "source_stage": "6D",
+      "source_id": "t_b3b35dcb8fb5713d54d8",
+      "images": [
+        "images/im_f57952a60a581a88faec0b3d.png",
+        "images/im_b7676ef3b9752c6a43ae31cc.png"
+      ],
+      "ground_truth": "ground_truth/u_17507ed975f4055e6b8b.json",
+      "environment": null,
+      "difficulty": 4,
+      "answerability": "answerable_after_hash_bound_visual_review"
+    },
+    {
+      "task_id": "u_6c9a5a238e2681f5a34f",
+      "source_stage": "6D",
+      "source_id": "t_af291464e20990c7ff2d",
+      "images": [
+        "images/im_f57952a60a581a88faec0b3d.png",
+        "images/im_9311fda2b58f117b0286faae.png"
+      ],
+      "ground_truth": "ground_truth/u_6c9a5a238e2681f5a34f.json",
+      "environment": null,
+      "difficulty": 4,
+      "answerability": "insufficient_evidence"
+    },
+    {
+      "task_id": "u_c57178844150ac04835b",
+      "source_stage": "6D",
+      "source_id": "t_21728367c7404eb44bca",
+      "images": [
+        "images/im_699d6a89fc73e1bfe71cd794.png",
+        "images/im_148764ac3d931adc2d2bcaac.png",
+        "images/im_b8a956249dd3b67211b1c5e9.png",
+        "images/im_dbcde681f53d827aeaaadb8d.png"
+      ],
+      "ground_truth": "ground_truth/u_c57178844150ac04835b.json",
+      "environment": null,
+      "difficulty": 3,
+      "answerability": "answerable_after_hash_bound_visual_review"
+    },
+    {
+      "task_id": "u_db35e76964bd23632d30",
+      "source_stage": "6D",
+      "source_id": "t_09984ef0ddbcf561a54a",
+      "images": [
+        "images/im_699d6a89fc73e1bfe71cd794.png",
+        "images/im_148764ac3d931adc2d2bcaac.png",
+        "images/im_b8a956249dd3b67211b1c5e9.png",
+        "images/im_dbcde681f53d827aeaaadb8d.png"
+      ],
+      "ground_truth": "ground_truth/u_db35e76964bd23632d30.json",
+      "environment": null,
+      "difficulty": 3,
+      "answerability": "answerable_after_hash_bound_visual_review"
+    },
+    {
+      "task_id": "u_69ab0f803d369fe3b3e2",
+      "source_stage": "6D",
+      "source_id": "t_011b3a0abda6515aed24",
+      "images": [
+        "images/im_699d6a89fc73e1bfe71cd794.png",
+        "images/im_148764ac3d931adc2d2bcaac.png",
+        "images/im_b8a956249dd3b67211b1c5e9.png",
+        "images/im_dbcde681f53d827aeaaadb8d.png"
+      ],
+      "ground_truth": "ground_truth/u_69ab0f803d369fe3b3e2.json",
+      "environment": null,
+      "difficulty": 4,
+      "answerability": "partial_temporal_information"
+    },
+    {
+      "task_id": "u_c02c023624c028e0c978",
+      "source_stage": "6D",
+      "source_id": "t_7eed450833dce7dc1db9",
+      "images": [
+        "images/im_bcdaed5f66dc6edb0e4dde09.png",
+        "images/im_85b6f1d7a4f1eb97f8f6d931.png",
+        "images/im_124e847ab1ce402a3f84cbb0.png"
+      ],
+      "ground_truth": "ground_truth/u_c02c023624c028e0c978.json",
+      "environment": null,
+      "difficulty": 3,
+      "answerability": "answerable_after_hash_bound_visual_review"
+    },
+    {
+      "task_id": "u_96f2f8218a8a3e786b7a",
+      "source_stage": "6D",
+      "source_id": "t_564a096218ed8006bde5",
+      "images": [
+        "images/im_bcdaed5f66dc6edb0e4dde09.png",
+        "images/im_85b6f1d7a4f1eb97f8f6d931.png",
+        "images/im_124e847ab1ce402a3f84cbb0.png"
+      ],
+      "ground_truth": "ground_truth/u_96f2f8218a8a3e786b7a.json",
+      "environment": null,
+      "difficulty": 3,
+      "answerability": "answerable_after_hash_bound_visual_review"
+    },
+    {
+      "task_id": "u_41f038e9757c8902db23",
+      "source_stage": "6D",
+      "source_id": "t_75db95ce85aa1075d707",
+      "images": [
+        "images/im_bd2d2f4baee7db67d2e0df46.png",
+        "images/im_a2dee7d9e49807911beb018a.png",
+        "images/im_add100a8b5d6bba40b48c5f9.png",
+        "images/im_00aaf4e42840c99a7d6cccd5.png"
+      ],
+      "ground_truth": "ground_truth/u_41f038e9757c8902db23.json",
+      "environment": null,
+      "difficulty": 4,
+      "answerability": "answerable_after_hash_bound_visual_review"
+    },
+    {
+      "task_id": "u_1e22312baeda8193c1fc",
+      "source_stage": "6D",
+      "source_id": "t_0f32c963bef0b6af55de",
+      "images": [
+        "images/im_bd2d2f4baee7db67d2e0df46.png",
+        "images/im_a2dee7d9e49807911beb018a.png",
+        "images/im_add100a8b5d6bba40b48c5f9.png",
+        "images/im_00aaf4e42840c99a7d6cccd5.png"
+      ],
+      "ground_truth": "ground_truth/u_1e22312baeda8193c1fc.json",
+      "environment": null,
+      "difficulty": 4,
+      "answerability": "answerable_after_hash_bound_visual_review"
+    },
+    {
+      "task_id": "u_5db3dd71b10f4f533da1",
+      "source_stage": "6E",
+      "source_id": "t_5d6784e29815c4613a6e",
+      "images": [
+        "images/im_de110b93973e3ad65b4f1958.png"
+      ],
+      "ground_truth": "ground_truth/u_5db3dd71b10f4f533da1.json",
+      "environment": "industrial",
+      "difficulty": 1,
+      "answerability": "requires_visual_review"
+    },
+    {
+      "task_id": "u_7c0a5c3acab0a9f5ea94",
+      "source_stage": "6E",
+      "source_id": "t_e242a32fa673272fcc36",
+      "images": [
+        "images/im_ffd694559e8c8412a8012022.png",
+        "images/im_8488f8a48d325140fa3cee68.png"
+      ],
+      "ground_truth": "ground_truth/u_7c0a5c3acab0a9f5ea94.json",
+      "environment": "industrial",
+      "difficulty": 2,
+      "answerability": "requires_visual_review"
+    },
+    {
+      "task_id": "u_fccb766f67c848b1f004",
+      "source_stage": "6E",
+      "source_id": "t_0a44d10cc8f0f57b4163",
+      "images": [
+        "images/im_1fb46be80bd05c5ed311bde7.png"
+      ],
+      "ground_truth": "ground_truth/u_fccb766f67c848b1f004.json",
+      "environment": "industrial",
+      "difficulty": 3,
+      "answerability": "requires_visual_review"
+    },
+    {
+      "task_id": "u_9e029d2f239bf96fb397",
+      "source_stage": "6E",
+      "source_id": "t_4f69e7b0e752d621cf56",
+      "images": [
+        "images/im_1fb46be80bd05c5ed311bde7.png"
+      ],
+      "ground_truth": "ground_truth/u_9e029d2f239bf96fb397.json",
+      "environment": "industrial",
+      "difficulty": 3,
+      "answerability": "requires_visual_review"
+    },
+    {
+      "task_id": "u_dd970289cca9a7276095",
+      "source_stage": "6E",
+      "source_id": "t_d6fd9a02f836f83ebdf0",
+      "images": [
+        "images/im_7f91e1689ad43c7cfec98687.png"
+      ],
+      "ground_truth": "ground_truth/u_dd970289cca9a7276095.json",
+      "environment": "industrial",
+      "difficulty": 3,
+      "answerability": "requires_visual_review"
+    },
+    {
+      "task_id": "u_b1787216d675b55b6bd0",
+      "source_stage": "6E",
+      "source_id": "t_e493fbef2d83cd76138f",
+      "images": [
+        "images/im_50c78a4ee4409536481ea8e0.png",
+        "images/im_8cd109fea1254e65cbf99619.png"
+      ],
+      "ground_truth": "ground_truth/u_b1787216d675b55b6bd0.json",
+      "environment": "industrial",
+      "difficulty": 4,
+      "answerability": "requires_visual_review"
+    },
+    {
+      "task_id": "u_032ec65facabaa8f6bff",
+      "source_stage": "6E",
+      "source_id": "t_b81691fdf1dfddb59de7",
+      "images": [
+        "images/im_c16983b08f964bfd48a5e33a.png"
+      ],
+      "ground_truth": "ground_truth/u_032ec65facabaa8f6bff.json",
+      "environment": "industrial",
+      "difficulty": 4,
+      "answerability": "insufficient_evidence"
+    },
+    {
+      "task_id": "u_fd9e94e7b5b798b941ea",
+      "source_stage": "6E",
+      "source_id": "t_3d916a65fbc521ce4e42",
+      "images": [
+        "images/im_32027de202f8b95b2ee2397b.png"
+      ],
+      "ground_truth": "ground_truth/u_fd9e94e7b5b798b941ea.json",
+      "environment": "industrial",
+      "difficulty": 2,
+      "answerability": "requires_visual_review"
+    },
+    {
+      "task_id": "u_297ca9aad4530ec86b4e",
+      "source_stage": "6E",
+      "source_id": "t_6cb16e50eb64b46770a0",
+      "images": [
+        "images/im_562edbd6cc197dcb8855f7e8.png"
+      ],
+      "ground_truth": "ground_truth/u_297ca9aad4530ec86b4e.json",
+      "environment": "avionics",
+      "difficulty": 3,
+      "answerability": "requires_visual_review"
+    },
+    {
+      "task_id": "u_531fa1d4a5b11c1055e1",
+      "source_stage": "6E",
+      "source_id": "t_b84b01a3b939e50e7818",
+      "images": [
+        "images/im_47ba5fcd3ffd75f4bd07422c.png"
+      ],
+      "ground_truth": "ground_truth/u_531fa1d4a5b11c1055e1.json",
+      "environment": "avionics",
+      "difficulty": 3,
+      "answerability": "requires_visual_review"
+    },
+    {
+      "task_id": "u_fbc7b91b36a912b134af",
+      "source_stage": "6E",
+      "source_id": "t_9ad4a12ed7d7cfbf2935",
+      "images": [
+        "images/im_449361cfafa09846b028944f.png"
+      ],
+      "ground_truth": "ground_truth/u_fbc7b91b36a912b134af.json",
+      "environment": "avionics",
+      "difficulty": 4,
+      "answerability": "requires_visual_review"
+    },
+    {
+      "task_id": "u_9526305bcb3035066ca1",
+      "source_stage": "6E",
+      "source_id": "t_f881ee53e10da6082b1c",
+      "images": [
+        "images/im_449361cfafa09846b028944f.png"
+      ],
+      "ground_truth": "ground_truth/u_9526305bcb3035066ca1.json",
+      "environment": "avionics",
+      "difficulty": 4,
+      "answerability": "requires_visual_review"
+    },
+    {
+      "task_id": "u_1ab19c8a84bbbe3044e6",
+      "source_stage": "6E",
+      "source_id": "t_a637719941996c15e07b",
+      "images": [
+        "images/im_bc1ab3f3f357beb26348c7c0.png",
+        "images/im_7e0817f49ad2d0e9b993c7d5.png"
+      ],
+      "ground_truth": "ground_truth/u_1ab19c8a84bbbe3044e6.json",
+      "environment": "avionics",
+      "difficulty": 4,
+      "answerability": "requires_visual_review"
+    },
+    {
+      "task_id": "u_487eb0e73feeac6092ed",
+      "source_stage": "6E",
+      "source_id": "t_3775e5cce93f6970ffe1",
+      "images": [
+        "images/im_b2581c8d5c154ed31849fd8e.png"
+      ],
+      "ground_truth": "ground_truth/u_487eb0e73feeac6092ed.json",
+      "environment": "avionics",
+      "difficulty": 4,
+      "answerability": "insufficient_evidence"
+    },
+    {
+      "task_id": "u_3759a161b14470fd0e34",
+      "source_stage": "6E",
+      "source_id": "t_a7931d95124df17d181b",
+      "images": [
+        "images/im_ec92c5c8657fd88a6cc6a1ec.png",
+        "images/im_562edbd6cc197dcb8855f7e8.png"
+      ],
+      "ground_truth": "ground_truth/u_3759a161b14470fd0e34.json",
+      "environment": "avionics",
+      "difficulty": 3,
+      "answerability": "requires_visual_review"
+    },
+    {
+      "task_id": "u_b62968f6ca40c435681a",
+      "source_stage": "6E",
+      "source_id": "t_91584ec33f9ad3c08988",
+      "images": [
+        "images/im_562edbd6cc197dcb8855f7e8.png",
+        "images/im_0335bb5ec01c0c63d20c0a7f.png"
+      ],
+      "ground_truth": "ground_truth/u_b62968f6ca40c435681a.json",
+      "environment": "avionics",
+      "difficulty": 4,
+      "answerability": "requires_visual_review"
+    },
+    {
+      "task_id": "u_f51fd0d6a002c0881132",
+      "source_stage": "6E",
+      "source_id": "t_3176f29f503d45381475",
+      "images": [
+        "images/im_1a4bb3ecfd6d33ecf128c29d.png"
+      ],
+      "ground_truth": "ground_truth/u_f51fd0d6a002c0881132.json",
+      "environment": "aviation",
+      "difficulty": 3,
+      "answerability": "requires_visual_review"
+    },
+    {
+      "task_id": "u_b6e0f59f47c1b22fa454",
+      "source_stage": "6E",
+      "source_id": "t_1acd65a50b25700627f3",
+      "images": [
+        "images/im_770c7b9af8fac862f6253ff1.png"
+      ],
+      "ground_truth": "ground_truth/u_b6e0f59f47c1b22fa454.json",
+      "environment": "aviation",
+      "difficulty": 4,
+      "answerability": "requires_visual_review"
+    },
+    {
+      "task_id": "u_9c94d751b59303cc3dfa",
+      "source_stage": "6E",
+      "source_id": "t_2716f4b2d0d35066f741",
+      "images": [
+        "images/im_1a4bb3ecfd6d33ecf128c29d.png"
+      ],
+      "ground_truth": "ground_truth/u_9c94d751b59303cc3dfa.json",
+      "environment": "aviation",
+      "difficulty": 3,
+      "answerability": "requires_visual_review"
+    },
+    {
+      "task_id": "u_22378eff50d48dc18b84",
+      "source_stage": "6E",
+      "source_id": "t_93519755278403042256",
+      "images": [
+        "images/im_54296aed494e33b3c41b81c7.png"
+      ],
+      "ground_truth": "ground_truth/u_22378eff50d48dc18b84.json",
+      "environment": "aviation",
+      "difficulty": 3,
+      "answerability": "requires_visual_review"
+    },
+    {
+      "task_id": "u_f6c1787127c09144b78c",
+      "source_stage": "6E",
+      "source_id": "t_87123618bd6431fb331c",
+      "images": [
+        "images/im_e4b8a3d9904450c11ad1138b.png"
+      ],
+      "ground_truth": "ground_truth/u_f6c1787127c09144b78c.json",
+      "environment": "aviation",
+      "difficulty": 3,
+      "answerability": "requires_visual_review"
+    },
+    {
+      "task_id": "u_4b5619029418d08881d9",
+      "source_stage": "6E",
+      "source_id": "t_bfe7060be2c4dce4d522",
+      "images": [
+        "images/im_889129caa6260430f1191fc2.png"
+      ],
+      "ground_truth": "ground_truth/u_4b5619029418d08881d9.json",
+      "environment": "aviation",
+      "difficulty": 4,
+      "answerability": "insufficient_evidence_for_requested_state"
+    },
+    {
+      "task_id": "u_2239846e0de3cedf0524",
+      "source_stage": "6E",
+      "source_id": "t_a4d282613346f1979883",
+      "images": [
+        "images/im_1a4bb3ecfd6d33ecf128c29d.png",
+        "images/im_50da69e68b83407cb610f034.png"
+      ],
+      "ground_truth": "ground_truth/u_2239846e0de3cedf0524.json",
+      "environment": "aviation",
+      "difficulty": 4,
+      "answerability": "requires_visual_review"
+    },
+    {
+      "task_id": "u_f7a91e3bd30dae97b90d",
+      "source_stage": "6E",
+      "source_id": "t_effb60c51d997b280672",
+      "images": [
+        "images/im_067f399136af63eef19fb741.png"
+      ],
+      "ground_truth": "ground_truth/u_f7a91e3bd30dae97b90d.json",
+      "environment": "aviation",
+      "difficulty": 4,
+      "answerability": "requires_visual_review"
+    },
+    {
+      "task_id": "u_cc3149d56428bd6587a4",
+      "source_stage": "6E",
+      "source_id": "t_3bc78047f2d56ae06536",
+      "images": [
+        "images/im_c87d4636ff5cdb8db2ef4efe.png"
+      ],
+      "ground_truth": "ground_truth/u_cc3149d56428bd6587a4.json",
+      "environment": "gear",
+      "difficulty": 3,
+      "answerability": "requires_visual_review"
+    },
+    {
+      "task_id": "u_f13fc595c6fc7fe36929",
+      "source_stage": "6E",
+      "source_id": "t_6124969a05cbc17a4690",
+      "images": [
+        "images/im_1ee8a084c620d15a6d905f9b.png",
+        "images/im_8f7b38799a78ea0f7138a5a6.png"
+      ],
+      "ground_truth": "ground_truth/u_f13fc595c6fc7fe36929.json",
+      "environment": "gear",
+      "difficulty": 3,
+      "answerability": "requires_visual_review"
+    },
+    {
+      "task_id": "u_b69b875e7f172321484f",
+      "source_stage": "6E",
+      "source_id": "t_5caed798bdb6337dcf50",
+      "images": [
+        "images/im_6a3701209d9ac1fe24103aa9.png"
+      ],
+      "ground_truth": "ground_truth/u_b69b875e7f172321484f.json",
+      "environment": "gear",
+      "difficulty": 3,
+      "answerability": "requires_visual_review"
+    },
+    {
+      "task_id": "u_12591bb6d3c95171f0aa",
+      "source_stage": "6E",
+      "source_id": "t_793a4db687c48d10735e",
+      "images": [
+        "images/im_c73cb8d3c57ce7d9f35d7ec3.png",
+        "images/im_9fc6d54c64cfbb9be3f63526.png"
+      ],
+      "ground_truth": "ground_truth/u_12591bb6d3c95171f0aa.json",
+      "environment": "gear",
+      "difficulty": 4,
+      "answerability": "requires_visual_review"
+    },
+    {
+      "task_id": "u_a0c8b508461694de3deb",
+      "source_stage": "6E",
+      "source_id": "t_6775ba7ca0b714612e85",
+      "images": [
+        "images/im_c73cb8d3c57ce7d9f35d7ec3.png",
+        "images/im_9fc6d54c64cfbb9be3f63526.png"
+      ],
+      "ground_truth": "ground_truth/u_a0c8b508461694de3deb.json",
+      "environment": "gear",
+      "difficulty": 4,
+      "answerability": "requires_visual_review"
+    },
+    {
+      "task_id": "u_fb21e6207f75798151c7",
+      "source_stage": "6E",
+      "source_id": "t_6cb22fb600d251dab816",
+      "images": [
+        "images/im_f95038923282dd7a57027890.png"
+      ],
+      "ground_truth": "ground_truth/u_fb21e6207f75798151c7.json",
+      "environment": "gear",
+      "difficulty": 4,
+      "answerability": "insufficient_evidence"
+    },
+    {
+      "task_id": "u_e12d117a3b8a5e8ccb9a",
+      "source_stage": "6E",
+      "source_id": "t_acf21b8e68c9de5d56a0",
+      "images": [
+        "images/im_f95038923282dd7a57027890.png",
+        "images/im_a8e6d5d183964f21d2d453e1.png"
+      ],
+      "ground_truth": "ground_truth/u_e12d117a3b8a5e8ccb9a.json",
+      "environment": "gear",
+      "difficulty": 4,
+      "answerability": "requires_visual_review"
+    },
+    {
+      "task_id": "u_543df70f439cb4172859",
+      "source_stage": "6E",
+      "source_id": "t_6c19f0fded521a064857",
+      "images": [
+        "images/im_c87d4636ff5cdb8db2ef4efe.png",
+        "images/im_229f4556050f753af3c65069.png"
+      ],
+      "ground_truth": "ground_truth/u_543df70f439cb4172859.json",
+      "environment": "gear",
+      "difficulty": 4,
+      "answerability": "requires_visual_review"
+    },
+    {
+      "task_id": "x_37e2f4ca8576fff7e2d6",
+      "source_stage": "AR4",
+      "source_id": "x_37e2f4ca8576fff7e2d6",
+      "family": "matched_AR_geometry",
+      "images": [
+        "images/im_80825bcff98010ff6b70.png",
+        "images/im_e313ea2b75007ca2378a.png",
+        "images/im_981ea4eda738d9f996fa.png"
+      ],
+      "ground_truth": "ground_truth/x_37e2f4ca8576fff7e2d6.json",
+      "environment": "industrial",
+      "reasoning_category": "AR_geometry",
+      "AR_presence": [
+        false,
+        true,
+        true
+      ],
+      "AR_type": [
+        "none",
+        "multi_mesh_3D_component_ghost",
+        "multi_mesh_3D_component_ghost"
+      ],
+      "comparison_group": "industrial_AR",
+      "seed": 84001,
+      "status": "validated",
+      "answerability": "visually_reviewed_answerable"
+    },
+    {
+      "task_id": "x_46e42943488f72ee224d",
+      "source_stage": "AR4",
+      "source_id": "x_46e42943488f72ee224d",
+      "family": "world_anchored_multiview",
+      "images": [
+        "images/im_e313ea2b75007ca2378a.png",
+        "images/im_401ca34adc04928d3343.png"
+      ],
+      "ground_truth": "ground_truth/x_46e42943488f72ee224d.json",
+      "environment": "industrial",
+      "reasoning_category": "AR_geometry",
+      "AR_presence": [
+        true,
+        true
+      ],
+      "AR_type": [
+        "multi_mesh_3D_component_ghost",
+        "multi_mesh_3D_component_ghost"
+      ],
+      "comparison_group": "industrial_AR",
+      "seed": 84001,
+      "status": "validated",
+      "answerability": "visually_reviewed_answerable"
+    },
+    {
+      "task_id": "x_3a6382339f760a6c16ae",
+      "source_stage": "AR4",
+      "source_id": "x_3a6382339f760a6c16ae",
+      "family": "tracking_drift",
+      "images": [
+        "images/im_e313ea2b75007ca2378a.png",
+        "images/im_f7b801d4d70682402894.png"
+      ],
+      "ground_truth": "ground_truth/x_3a6382339f760a6c16ae.json",
+      "environment": "industrial",
+      "reasoning_category": "AR_geometry",
+      "AR_presence": [
+        true,
+        true
+      ],
+      "AR_type": [
+        "multi_mesh_3D_component_ghost",
+        "multi_mesh_3D_component_ghost"
+      ],
+      "comparison_group": "industrial_AR",
+      "seed": 84001,
+      "status": "validated",
+      "answerability": "visually_reviewed_answerable"
+    },
+    {
+      "task_id": "x_92d3b2cfc9a05cdc1d2b",
+      "source_stage": "AR4",
+      "source_id": "x_92d3b2cfc9a05cdc1d2b",
+      "family": "ghost_missing_hardware",
+      "images": [
+        "images/im_86c2106cee15b8441303.png",
+        "images/im_4a622028925c2c3a45b7.png"
+      ],
+      "ground_truth": "ground_truth/x_92d3b2cfc9a05cdc1d2b.json",
+      "environment": "industrial",
+      "reasoning_category": "AR_physical_virtual_identity",
+      "AR_presence": [
+        false,
+        true
+      ],
+      "AR_type": [
+        "none",
+        "multi_mesh_3D_component_ghost"
+      ],
+      "comparison_group": "industrial_empty",
+      "seed": 84001,
+      "status": "validated",
+      "answerability": "visually_reviewed_answerable"
+    },
+    {
+      "task_id": "x_e2b0821c063971d65c84",
+      "source_stage": "AR4",
+      "source_id": "x_e2b0821c063971d65c84",
+      "family": "physical_move_stale_AR",
+      "images": [
+        "images/im_e313ea2b75007ca2378a.png",
+        "images/im_61ce79656195bb55840e.png"
+      ],
+      "ground_truth": "ground_truth/x_e2b0821c063971d65c84.json",
+      "environment": "industrial",
+      "reasoning_category": "AR_temporal_registration",
+      "AR_presence": [
+        true,
+        true
+      ],
+      "AR_type": [
+        "multi_mesh_3D_component_ghost",
+        "multi_mesh_3D_component_ghost"
+      ],
+      "comparison_group": "industrial_AR",
+      "seed": 84001,
+      "status": "validated",
+      "answerability": "visually_reviewed_answerable"
+    },
+    {
+      "task_id": "x_e067db900c3409919b1a",
+      "source_stage": "AR4",
+      "source_id": "x_e067db900c3409919b1a",
+      "family": "exploded_reference",
+      "images": [
+        "images/im_401ca34adc04928d3343.png",
+        "images/im_4c43b65784c6e606c573.png"
+      ],
+      "ground_truth": "ground_truth/x_e067db900c3409919b1a.json",
+      "environment": "industrial",
+      "reasoning_category": "AR_exploded_geometry",
+      "AR_presence": [
+        true,
+        true
+      ],
+      "AR_type": [
+        "multi_mesh_3D_component_ghost",
+        "multi_mesh_3D_component_ghost"
+      ],
+      "comparison_group": "industrial_AR",
+      "seed": 84001,
+      "status": "validated",
+      "answerability": "visually_reviewed_answerable"
+    },
+    {
+      "task_id": "x_7736c42e21fd75622415",
+      "source_stage": "AR4",
+      "source_id": "x_7736c42e21fd75622415",
+      "family": "incorrect_virtual_depth",
+      "images": [
+        "images/im_401ca34adc04928d3343.png",
+        "images/im_cacbdba98dfe80795fc6.png"
+      ],
+      "ground_truth": "ground_truth/x_7736c42e21fd75622415.json",
+      "environment": "industrial",
+      "reasoning_category": "AR_depth_occlusion",
+      "AR_presence": [
+        true,
+        true
+      ],
+      "AR_type": [
+        "multi_mesh_3D_component_ghost",
+        "multi_mesh_3D_component_ghost"
+      ],
+      "comparison_group": "industrial_AR",
+      "seed": 84001,
+      "status": "validated",
+      "answerability": "visually_reviewed_answerable"
+    },
+    {
+      "task_id": "x_1fdc4f2dd4c66ab23168",
+      "source_stage": "AR4",
+      "source_id": "x_1fdc4f2dd4c66ab23168",
+      "family": "competing_components",
+      "images": [
+        "images/im_ceb7e6b523a3356277a1.png"
+      ],
+      "ground_truth": "ground_truth/x_1fdc4f2dd4c66ab23168.json",
+      "environment": "industrial",
+      "reasoning_category": "AR_competing_references",
+      "AR_presence": [
+        true
+      ],
+      "AR_type": [
+        "multi_component_3D_ghost_assembly"
+      ],
+      "comparison_group": "industrial_competing",
+      "seed": 84001,
+      "status": "validated",
+      "answerability": "visually_reviewed_answerable"
+    },
+    {
+      "task_id": "x_2a80d57c33b2edc9998e",
+      "source_stage": "AR4",
+      "source_id": "x_2a80d57c33b2edc9998e",
+      "family": "partial_connector_vs_ghost",
+      "images": [
+        "images/im_de5cf44432b046237359.png"
+      ],
+      "ground_truth": "ground_truth/x_2a80d57c33b2edc9998e.json",
+      "environment": "industrial",
+      "reasoning_category": "AR_misleading_physical_fault",
+      "AR_presence": [
+        true
+      ],
+      "AR_type": [
+        "multi_mesh_3D_component_ghost"
+      ],
+      "comparison_group": "industrial_connector",
+      "seed": 84001,
+      "status": "validated",
+      "answerability": "visually_reviewed_answerable"
+    },
+    {
+      "task_id": "x_92531085999dc6be49ae",
+      "source_stage": "AR4",
+      "source_id": "x_92531085999dc6be49ae",
+      "family": "virtual_assembly",
+      "images": [
+        "images/im_01fcbf19bdaeaecf0b12.png",
+        "images/im_38891b945d4df58ee499.png"
+      ],
+      "ground_truth": "ground_truth/x_92531085999dc6be49ae.json",
+      "environment": "gear",
+      "reasoning_category": "AR_assembly_identity",
+      "AR_presence": [
+        false,
+        true
+      ],
+      "AR_type": [
+        "none",
+        "multi_component_3D_ghost_assembly"
+      ],
+      "comparison_group": "gear_assembly",
+      "seed": 84001,
+      "status": "validated",
+      "answerability": "visually_reviewed_answerable"
+    },
+    {
+      "task_id": "x_2ad61bceff4f6c58cb47",
+      "source_stage": "AR4",
+      "source_id": "x_2ad61bceff4f6c58cb47",
+      "family": "reflection_identity",
+      "images": [
+        "images/im_9260f3ecc396cf3f0095.png",
+        "images/im_4f553129a80ee6c55684.png"
+      ],
+      "ground_truth": "ground_truth/x_2ad61bceff4f6c58cb47.json",
+      "environment": "aviation",
+      "reasoning_category": "non_AR_optical_control",
+      "AR_presence": [
+        false,
+        false
+      ],
+      "AR_type": [
+        "none",
+        "none"
+      ],
+      "comparison_group": "aviation_reflection",
+      "seed": 84001,
+      "status": "validated",
+      "answerability": "visually_reviewed_answerable"
+    },
+    {
+      "task_id": "x_463882849e5ab9f0db60",
+      "source_stage": "AR4",
+      "source_id": "x_463882849e5ab9f0db60",
+      "family": "defocus_evidence",
+      "images": [
+        "images/im_b57223a842bbf650d2c1.png"
+      ],
+      "ground_truth": "ground_truth/x_463882849e5ab9f0db60.json",
+      "environment": "aviation",
+      "reasoning_category": "non_AR_uncertainty_control",
+      "AR_presence": [
+        false
+      ],
+      "AR_type": [
+        "none"
+      ],
+      "comparison_group": "aviation_dof",
+      "seed": 84001,
+      "status": "validated",
+      "answerability": "intentionally_insufficient"
+    },
+    {
+      "task_id": "x_79a60d603aee25faf41b",
+      "source_stage": "AR4",
+      "source_id": "x_79a60d603aee25faf41b",
+      "family": "transparent_guard",
+      "images": [
+        "images/im_80825bcff98010ff6b70.png",
+        "images/im_1b8b8eee6b4b007268a6.png"
+      ],
+      "ground_truth": "ground_truth/x_79a60d603aee25faf41b.json",
+      "environment": "industrial",
+      "reasoning_category": "non_AR_transparency_control",
+      "AR_presence": [
+        false,
+        false
+      ],
+      "AR_type": [
+        "none",
+        "none"
+      ],
+      "comparison_group": "industrial_guard",
+      "seed": 84001,
+      "status": "validated",
+      "answerability": "visually_reviewed_answerable"
+    },
+    {
+      "task_id": "x_3f58da0235d07ded211c",
+      "source_stage": "AR4",
+      "source_id": "x_3f58da0235d07ded211c",
+      "family": "opaque_guard",
+      "images": [
+        "images/im_5c20af28894e3672c93f.png"
+      ],
+      "ground_truth": "ground_truth/x_3f58da0235d07ded211c.json",
+      "environment": "industrial",
+      "reasoning_category": "non_AR_uncertainty_control",
+      "AR_presence": [
+        false
+      ],
+      "AR_type": [
+        "none"
+      ],
+      "comparison_group": "industrial_guard",
+      "seed": 84001,
+      "status": "validated",
+      "answerability": "intentionally_insufficient"
+    },
+    {
+      "task_id": "x_ca1521fa079fcd7227f4",
+      "source_stage": "AR4",
+      "source_id": "x_ca1521fa079fcd7227f4",
+      "family": "pcb_faults",
+      "images": [
+        "images/im_bb7eb1e74c38f845c518.png",
+        "images/im_6134da030b0cff572fbd.png"
+      ],
+      "ground_truth": "ground_truth/x_ca1521fa079fcd7227f4.json",
+      "environment": "pcb",
+      "reasoning_category": "non_AR_fine_assembly_control",
+      "AR_presence": [
+        false,
+        false
+      ],
+      "AR_type": [
+        "none",
+        "none"
+      ],
+      "comparison_group": "pcb",
+      "seed": 84001,
+      "status": "validated",
+      "answerability": "visually_reviewed_answerable"
+    },
+    {
+      "task_id": "x_98a5d93edada2c661d0d",
+      "source_stage": "AR4",
+      "source_id": "x_98a5d93edada2c661d0d",
+      "family": "pcb_ghost",
+      "images": [
+        "images/im_39ec6685862243a9a4a5.png",
+        "images/im_95c3cb638e190a651523.png"
+      ],
+      "ground_truth": "ground_truth/x_98a5d93edada2c661d0d.json",
+      "environment": "pcb",
+      "reasoning_category": "AR_physical_virtual_identity",
+      "AR_presence": [
+        false,
+        true
+      ],
+      "AR_type": [
+        "none",
+        "multi_mesh_3D_component_ghost"
+      ],
+      "comparison_group": "pcb_ghost",
+      "seed": 84001,
+      "status": "validated",
+      "answerability": "visually_reviewed_answerable"
+    },
+    {
+      "task_id": "x_5fea226da151d2259072",
+      "source_stage": "AR4",
+      "source_id": "x_5fea226da151d2259072",
+      "family": "pcb_multiview",
+      "images": [
+        "images/im_bb7eb1e74c38f845c518.png",
+        "images/im_3d5ece1460951fa86803.png"
+      ],
+      "ground_truth": "ground_truth/x_5fea226da151d2259072.json",
+      "environment": "pcb",
+      "reasoning_category": "non_AR_multiview_control",
+      "AR_presence": [
+        false,
+        false
+      ],
+      "AR_type": [
+        "none",
+        "none"
+      ],
+      "comparison_group": "pcb",
+      "seed": 84001,
+      "status": "validated",
+      "answerability": "visually_reviewed_answerable"
+    }
+  ],
+  "model_inputs_sha256": "99306be2f54dc29845723231a1f82514ba5561c3d76954b700e24e1ecc6ee707",
+  "preserved_base": "Dataset\\Unified\\Stage7_Revision_02",
+  "new_revision_validation": {
+    "validated_tasks": 17,
+    "AR_specific_tasks": 11,
+    "non_AR_controls": 6,
+    "pending_tasks": [
+      {
+        "family": "left_centre_right",
+        "task_id": "x_4ec8f1bea0ac035f3c52",
+        "status": "manual_review_required",
+        "reason": "True side viewpoints captured, but wheel edges and top bracket are cropped. Do not claim all scoped physical changes can be excluded."
+      },
+      {
+        "family": "bottom_middle_top",
+        "task_id": "x_af527ca2e9c86262449d",
+        "status": "manual_review_required",
+        "reason": "Bottom-up viewpoint crops the wheels; the scoped whole-fixture invariance question needs wider supplementary evidence."
+      },
+      {
+        "family": "optical_invariance",
+        "task_id": "x_48ba5babde38723319e3",
+        "status": "manual_review_required",
+        "reason": "Localized illumination makes inactive lenses appear bright. Scene state is unchanged, but the requested per-image activation claim is not unambiguously answerable."
+      }
+    ],
+    "unique_images": 24,
+    "actual_current_capture_records": 33,
+    "render_attempts": 38,
+    "pending_verification_frames": [
+      "layer_background_off",
+      "layer_foreground_on",
+      "seed_probe_a",
+      "seed_probe_b"
+    ],
+    "preservation": {
+      "files_checked": 921,
+      "all_byte_identical": true
+    },
+    "limitations": [
+      "Four final layer/seed proof captures interrupted; new AR4 editor reset/upsert audit not completed. Earlier Stage7 actual seeded/editor tests remain preserved.",
+      "Last saved-baseline presentation adjustment is syntax checked only; no new claim that it was executed in Unreal.",
+      "Procedural stylized equipment; PCB geometry has no electrical simulation. No gearbox added.",
+      "AR4 parameters and recorded evidence are reproducible; different-seed AR4 geometry still awaits editor proof.",
+      "Some ghost surfaces show coplanar/translucency artifacts. No image was AI generated or retouched."
+    ]
+  },
+  "preservation": {
+    "checked": 593,
+    "unchanged_from_initial": 592,
+    "unchanged_since_resume": 593,
+    "all_previous_dataset_files_unchanged": true,
+    "exceptions": {
+      "Content\\ARAssemblyGuard\\Stage5A\\Materials\\M_Surface.uasset": {
+        "initial_sha256": "3cad7bbfd0a0fd9d3ce1c176997c17772fa446b670f5adcb8872a09474ccd7b5",
+        "resume_sha256": "d4507de474bef470f081d568a167d97740544d2d775bcdc910cd3e14b235838a",
+        "observed_save_utc": "2026-11-28 23:49:30",
+        "evidence": "Saved/Logs/ARAssemblyGuard-backup-2026.11.28-23.49.38.log lines 12225-12228: Save Content shutdown wrote this asset after proof captures. Cause of semantic change not established; spline usage auto-enablement is a possibility, not proven.",
+        "action": "Preserve current file; no restoration or overwrite. Stage7 receives isolated parent. Initial baseline retained unchanged."
+      }
+    }
+  },
+  "evaluation_status": "No new API calls during integration.",
+  "model_input_policy": "Only images, questions, necessary fictional rules, response formats and timestamps. No answers, seeds, fault categories, difficulty, source stage or internal scene coordinates.",
+  "pixel_policy": "Byte-exact copies of actual Unreal screenshots. No AI image generation or image modification.",
+  "distribution_revision": "Public_04_license_filtered",
+  "publication_policy": "Dataset/publication_policy.json"
+}

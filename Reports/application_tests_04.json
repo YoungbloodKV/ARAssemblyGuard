@@ -1,0 +1,13 @@
+{
+  "executed": true,
+  "command": "python -X utf8 -m unittest discover -s Backend -p test_*.py",
+  "tests": 64,
+  "passed": true,
+  "elapsed_seconds": 85.095,
+  "original_tests_retained": 61,
+  "additional_tests": 3,
+  "provider_calls": "mocked SDK fixtures only",
+  "actual_paid_calls": 0,
+  "new_renders": 0,
+  "dataset_scope": "Original local 138 tasks / 144 images"
+}

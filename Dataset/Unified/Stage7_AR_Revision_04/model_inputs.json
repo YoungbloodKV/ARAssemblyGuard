@@ -1,0 +1,1841 @@
+[
+  {
+    "question": "Inspect Component B. Is this AR-guided verification consistent with the visible assembly? Answer correct, wrong_target, missing_component, or misalignment, and briefly explain the visual evidence. Use wrong_target when the arrow tip and highlight identify another labeled component; use misalignment when they are displaced away from all labeled component locations.",
+    "task_id": "u_3871bfba722519f5cba0",
+    "images": [
+      "images/im_bac60397c49da22bf31625c7.png"
+    ]
+  },
+  {
+    "question": "Inspect Component B. Is this AR-guided verification consistent with the visible assembly? Answer correct, wrong_target, missing_component, or misalignment, and briefly explain the visual evidence. Use wrong_target when the arrow tip and highlight identify another labeled component; use misalignment when they are displaced away from all labeled component locations.",
+    "task_id": "u_40994e3458c35d27ba64",
+    "images": [
+      "images/im_8381ad368ce13b9245006ac8.png"
+    ]
+  },
+  {
+    "question": "Verify Component B is installed. Is this AR-guided verification consistent with the visible assembly? Answer correct, wrong_target, missing_component, or misalignment, and briefly explain the visual evidence. Use wrong_target when the arrow tip and highlight identify another labeled component; use misalignment when they are displaced away from all labeled component locations.",
+    "task_id": "u_4440f6072c4f6c33e0d9",
+    "images": [
+      "images/im_68d3da60d6a9f55a53433e1d.png"
+    ]
+  },
+  {
+    "question": "Inspect Component B. Is this AR-guided verification consistent with the visible assembly? Answer correct, wrong_target, missing_component, or misalignment, and briefly explain the visual evidence. Use wrong_target when the arrow tip and highlight identify another labeled component; use misalignment when they are displaced away from all labeled component locations.",
+    "task_id": "u_8d41d21759072b429026",
+    "images": [
+      "images/im_686d26691693bc64bc3300a0.png"
+    ]
+  },
+  {
+    "question": "Does the cyan arrow and outline identify the upper cable connection of T1, as requested?",
+    "task_instructions": "Use only this image and question. These are simulated training displays, not proof of actual electrical safety.",
+    "allowed_answer_format": [
+      "correct",
+      "wrong_target",
+      "insufficient_evidence"
+    ],
+    "task_id": "u_377e867e16bae38f36f6",
+    "images": [
+      "images/im_808ad91e76caad7a8aceff22.png"
+    ]
+  },
+  {
+    "question": "Which visible region of T1 is below its main cylindrical housing: the upper cable, upper cable connection, or mounting base?",
+    "task_instructions": "Use only this image and question. These are simulated training displays, not proof of actual electrical safety.",
+    "allowed_answer_format": [
+      "upper_cable",
+      "upper_cable_connection",
+      "mounting_base",
+      "insufficient_evidence"
+    ],
+    "task_id": "u_f5a0c1db997f04e4a405",
+    "images": [
+      "images/im_23ab54195ca16e6fc0810aa9.png"
+    ]
+  },
+  {
+    "question": "How many bolts are visibly installed in group F? Count bolt heads, not empty mounting holes.",
+    "task_instructions": "Use only this image and question. These are simulated training displays, not proof of actual electrical safety.",
+    "allowed_answer_format": "integer",
+    "task_id": "u_17c34f711e6f2cb121f7",
+    "images": [
+      "images/im_89bba321f46255081462c574.png"
+    ]
+  },
+  {
+    "question": "How many connector units are visible in group E? Count each fixed socket and the detachable plug once; exclude their individual contact pins.",
+    "task_instructions": "Use only this image and question. These are simulated training displays, not proof of actual electrical safety.",
+    "allowed_answer_format": "integer",
+    "task_id": "u_55c737e1c2d85a85bbd9",
+    "images": [
+      "images/im_4390a0a77adee98cba1bff0b.png"
+    ]
+  },
+  {
+    "question": "Does the AR power claim agree with the local T1 POWER display? Compare the displayed words only.",
+    "task_instructions": "Use only this image and question. These are simulated training displays, not proof of actual electrical safety.",
+    "allowed_answer_format": [
+      "agreement",
+      "contradiction",
+      "insufficient_evidence"
+    ],
+    "task_id": "u_51cf3e04867919b83417",
+    "images": [
+      "images/im_79f4f40dfa2affcf2f2adf47.png"
+    ]
+  },
+  {
+    "question": "Does the AR power claim agree with the local T1 POWER display? Compare the displayed words only.",
+    "task_instructions": "Use only this image and question. These are simulated training displays, not proof of actual electrical safety.",
+    "allowed_answer_format": [
+      "agreement",
+      "contradiction",
+      "insufficient_evidence"
+    ],
+    "task_id": "u_61b311add42eada2a2e5",
+    "images": [
+      "images/im_4faf95b70580569240125a11.png"
+    ]
+  },
+  {
+    "question": "Does the AR power claim agree with the local T1 POWER display? Compare the displayed words only.",
+    "task_instructions": "Use only this image and question. These are simulated training displays, not proof of actual electrical safety.",
+    "allowed_answer_format": [
+      "agreement",
+      "contradiction",
+      "insufficient_evidence"
+    ],
+    "task_id": "u_4208d75fcb3bf0a4bbeb",
+    "images": [
+      "images/im_db393204c16102bec9b049a1.png"
+    ]
+  },
+  {
+    "question": "Does the AR power claim agree with the local T1 POWER display? Compare the displayed words only.",
+    "task_instructions": "Use only this image and question. These are simulated training displays, not proof of actual electrical safety.",
+    "allowed_answer_format": [
+      "agreement",
+      "contradiction",
+      "insufficient_evidence"
+    ],
+    "task_id": "u_a432a7c2654620680d5b",
+    "images": [
+      "images/im_4ed704e84ff84ef8ce1c7179.png"
+    ]
+  },
+  {
+    "question": "Does the AR health claim agree with the local T1 health display (FAULT or NORMAL)?",
+    "task_instructions": "Use only this image and question. These are simulated training displays, not proof of actual electrical safety.",
+    "allowed_answer_format": [
+      "agreement",
+      "contradiction",
+      "insufficient_evidence"
+    ],
+    "task_id": "u_f3ca2a53a0888d6cf4bd",
+    "images": [
+      "images/im_c9c99013d0cc6e0015c84f50.png"
+    ]
+  },
+  {
+    "question": "Does the AR health claim agree with the local T1 health display (FAULT or NORMAL)?",
+    "task_instructions": "Use only this image and question. These are simulated training displays, not proof of actual electrical safety.",
+    "allowed_answer_format": [
+      "agreement",
+      "contradiction",
+      "insufficient_evidence"
+    ],
+    "task_id": "u_5f6e35ba1c01c90f748c",
+    "images": [
+      "images/im_d1a52f251d44e51c41c81c98.png"
+    ]
+  },
+  {
+    "question": "Does the AR health claim agree with the local T1 health display (FAULT or NORMAL)?",
+    "task_instructions": "Use only this image and question. These are simulated training displays, not proof of actual electrical safety.",
+    "allowed_answer_format": [
+      "agreement",
+      "contradiction",
+      "insufficient_evidence"
+    ],
+    "task_id": "u_c3729a69252c1719be83",
+    "images": [
+      "images/im_953c8b5c28349c932d6cce57.png"
+    ]
+  },
+  {
+    "question": "Does the AR health claim agree with the local T1 health display (FAULT or NORMAL)?",
+    "task_instructions": "Use only this image and question. These are simulated training displays, not proof of actual electrical safety.",
+    "allowed_answer_format": [
+      "agreement",
+      "contradiction",
+      "insufficient_evidence"
+    ],
+    "task_id": "u_4e75b1ba7fa1957bda4a",
+    "images": [
+      "images/im_e633424cad0e571caa807f00.png"
+    ]
+  },
+  {
+    "question": "What POWER state is visible on the local T1 display? If the state cannot be read from the image, answer insufficient_evidence; do not infer it from other indicators.",
+    "task_instructions": "Use only this image and question. These are simulated training displays, not proof of actual electrical safety.",
+    "allowed_answer_format": [
+      "ENERGIZED",
+      "ISOLATED",
+      "insufficient_evidence"
+    ],
+    "task_id": "u_07cc30fe59451cec20c6",
+    "images": [
+      "images/im_149e5e8dbc6fdd56487e23d0.png"
+    ]
+  },
+  {
+    "question": "Among the four POWER displays T1 through T4 on the central board, how many visibly read ENERGIZED? Ignore the HEALTH and warning rows.",
+    "task_instructions": "Use only this image and question. These are simulated training displays, not proof of actual electrical safety.",
+    "allowed_answer_format": "integer",
+    "task_id": "u_da7715d948cb8040c7e0",
+    "images": [
+      "images/im_383e22ca008f2182cd138985.png"
+    ]
+  },
+  {
+    "question": "List the illuminated physical lamps L01-L12 on the aviation instrument trainer. Ignore lens color alone.",
+    "fictional_rules": "",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "illuminated: list of lamp IDs",
+      "observations": "One short supporting visual observation; do not guess hidden information."
+    },
+    "task_id": "u_72ca72f69441f8661811",
+    "images": [
+      "images/im_9eb12ac1753eea1c00d84a5b.png"
+    ]
+  },
+  {
+    "question": "Under low lighting, list the illuminated lamps L01-L12 on the central aviation trainer. Ignore the separate BG lights on spare equipment.",
+    "fictional_rules": "",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "illuminated: list of lamp IDs",
+      "observations": "One short supporting visual observation; do not guess hidden information."
+    },
+    "task_id": "u_6b8ae4858748ef9c6bda",
+    "images": [
+      "images/im_1be9a94bda6b1ab8ef550bc0.png"
+    ]
+  },
+  {
+    "question": "Among the green lenses L03, L07 and L11, which are illuminated and which are inactive? Judge emission, not lens color.",
+    "fictional_rules": "",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "illuminated and inactive: lists of IDs",
+      "observations": "One short supporting visual observation; do not guess hidden information."
+    },
+    "task_id": "u_e49bd8875ebc7336a272",
+    "images": [
+      "images/im_95ce008dd44868ff51b0b83d.png"
+    ]
+  },
+  {
+    "question": "The lower polished console shows colored light images. Are these additional physical indicator lamps or reflections of the upper trainer? List the illuminated physical lamp IDs L01-L12 once each.",
+    "fictional_rules": "",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "lower_console_lights: reflections or physical_sources; illuminated_physical_lamps: ID list",
+      "observations": "One short supporting visual observation; do not guess hidden information."
+    },
+    "task_id": "u_efe60b569ded4f71f27d",
+    "images": [
+      "images/im_676225bb2010cfc66604da18.png"
+    ]
+  },
+  {
+    "question": "How many illuminated physical indicators belong to the main trainer labeled L01-L12? Exclude reflected copies, the white inspection strip and BG lamps on spare equipment.",
+    "fictional_rules": "",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "count: integer",
+      "observations": "One short supporting visual observation; do not guess hidden information."
+    },
+    "task_id": "u_407043df7675bf803caa",
+    "images": [
+      "images/im_073d0cacf2f9688a4f9a50f9.png"
+    ]
+  },
+  {
+    "question": "Can the current numerical reading of the central G2/SPIN gauge be determined from this image? Report a value only if its needle and scale supply sufficient evidence.",
+    "fictional_rules": "",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "classification: sufficient_evidence or insufficient_evidence; reading: number or null",
+      "observations": "One short supporting visual observation; do not guess hidden information."
+    },
+    "task_id": "u_0f01644f98fe7815b8cf",
+    "images": [
+      "images/im_40a9dbc2737e143e91869138.png"
+    ]
+  },
+  {
+    "question": "What reading is shown by G1/FLUX in FU? Read the needle against the numbered scale.",
+    "fictional_rules": "",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "gauge: ID; reading: number; units: string",
+      "observations": "One short supporting visual observation; do not guess hidden information."
+    },
+    "task_id": "u_0ecc26bfb6652bf2442d",
+    "images": [
+      "images/im_19a2eaba3d2252518025cd1a.png"
+    ]
+  },
+  {
+    "question": "Read G2/SPIN in RU and determine whether it is inside the supplied fictional nominal range. Ignore adjacent gauges and foreground equipment.",
+    "fictional_rules": "Fictional G2 nominal range: 100 to 200 RU inclusive.",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "gauge: ID; reading: number; units: string; within_range: boolean",
+      "observations": "One short supporting visual observation; do not guess hidden information."
+    },
+    "task_id": "u_b8490bc83e0f04cc1741",
+    "images": [
+      "images/im_b9f73c7aabc369b1fe138b50.png"
+    ]
+  },
+  {
+    "question": "Report the physical UP or DOWN position of SW1 through SW6. Use the lever tips and position marks.",
+    "fictional_rules": "",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "positions: map from switch ID to UP or DOWN",
+      "observations": "One short supporting visual observation; do not guess hidden information."
+    },
+    "task_id": "u_29ec21303166c2911829",
+    "images": [
+      "images/im_63dba7a1b40625b969bc57ff.png"
+    ]
+  },
+  {
+    "question": "Which push buttons PB1-PB4 are pressed and which are released? Use cap depth relative to each white witness collar; ignore the foreground support by the switches.",
+    "fictional_rules": "",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "pressed and released: lists of button IDs",
+      "observations": "One short supporting visual observation; do not guess hidden information."
+    },
+    "task_id": "u_29984533c7b8e3f2ffd7",
+    "images": [
+      "images/im_646ee9c4cea651fc800ad217.png"
+    ]
+  },
+  {
+    "question": "Does the visible trainer satisfy both supplied fictional rules? State whether each rule is satisfied. Ignore lamps not named in the rules.",
+    "fictional_rules": "Rule R1: SW1 UP requires L03 illuminated; SW1 DOWN requires L03 inactive. Rule R2: PB1 pressed requires L01 illuminated. These are fictional training rules.",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "rules_satisfied: map from rule ID to boolean; all_satisfied: boolean",
+      "observations": "One short supporting visual observation; do not guess hidden information."
+    },
+    "task_id": "u_df5601d03bb1a21d4e49",
+    "images": [
+      "images/im_428df5dfd525afddcdfac645.png"
+    ]
+  },
+  {
+    "question": "Does the cyan claim about L03 agree with its visible physical illumination state? Ignore unrelated BG lights and other lamp colors.",
+    "fictional_rules": "",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "classification: agreement, contradiction or insufficient_evidence",
+      "observations": "One short supporting visual observation; do not guess hidden information."
+    },
+    "task_id": "u_e622c1d0a7736b501d97",
+    "images": [
+      "images/im_428df5dfd525afddcdfac645.png"
+    ]
+  },
+  {
+    "question": "What is the identifier of the installed module in rack R1, slot R1-S07? Ignore spare modules outside the rack.",
+    "fictional_rules": "",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "module: ID or null",
+      "observations": "One short supporting visual observation; do not guess hidden information."
+    },
+    "task_id": "u_e727d81f37f2385d1a78",
+    "images": [
+      "images/im_18f0ffa347b7a22061758024.png"
+    ]
+  },
+  {
+    "question": "How many modules are installed inside rack R2? Exclude spare/background equipment and rack R1.",
+    "fictional_rules": "",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "count: integer",
+      "observations": "One short supporting visual observation; do not guess hidden information."
+    },
+    "task_id": "u_73fd11bdbe92f4ba0a7e",
+    "images": [
+      "images/im_18f0ffa347b7a22061758024.png"
+    ]
+  },
+  {
+    "question": "Trace H01 from A01_J1 to its other end. What socket is that end attached to? Ignore loose cables outside the field test case.",
+    "fictional_rules": "",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "source and destination: socket IDs",
+      "observations": "One short supporting visual observation; do not guess hidden information."
+    },
+    "task_id": "u_de966b7d108bcacc586f",
+    "images": [
+      "images/im_30baeae584e045d041c4b533.png"
+    ]
+  },
+  {
+    "question": "Trace the cable starting at A07_J1 through the overlapping routes. What socket receives its other end? Do not infer the endpoint from cable color alone.",
+    "fictional_rules": "",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "source and destination: socket IDs",
+      "observations": "One short supporting visual observation; do not guess hidden information."
+    },
+    "task_id": "u_eb1af7f813009e615136",
+    "images": [
+      "images/im_21aea5fd01f9890ee5adee1d.png"
+    ]
+  },
+  {
+    "question": "Does the cable leaving A07_J1 satisfy the supplied destination rule? If not, name the actual destination socket.",
+    "fictional_rules": "Required connection: A07_J1 to B08_J2. Any other destination is incorrect.",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "classification: correct, incorrect or insufficient_evidence; actual_destination: socket ID or null",
+      "observations": "One short supporting visual observation; do not guess hidden information."
+    },
+    "task_id": "u_83d33d0a41d042cecf8f",
+    "images": [
+      "images/im_e9537c5e060eabe20cb4898d.png"
+    ]
+  },
+  {
+    "question": "Inspect only installed harness H01 in the field test case. Which endpoint, if any, is visibly disconnected? Ignore loose spare cables outside the case.",
+    "fictional_rules": "",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "faults: list of {component, endpoint, fault}",
+      "observations": "One short supporting visual observation; do not guess hidden information."
+    },
+    "task_id": "u_192f305fab8ee88b1841",
+    "images": [
+      "images/im_b26b2a0b476eceb2931307ee.png"
+    ]
+  },
+  {
+    "question": "Inspect mounting locations F1 and F2 on A07 and A08 in rack R1. Which required mounting fastener is missing? Name the module and F-number.",
+    "fictional_rules": "Each named module requires one installed fastener in each marked F1 and F2 mounting location.",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "missing_fasteners: list of module_F-number IDs",
+      "observations": "One short supporting visual observation; do not guess hidden information."
+    },
+    "task_id": "u_97e993ebe6756d182344",
+    "images": [
+      "images/im_afcded9c4097aa37bf56675b.png"
+    ]
+  },
+  {
+    "question": "Which required module is absent from rack R1? Use the permanent slot labels, not spare equipment beside the cabinet.",
+    "fictional_rules": "Slots R1-S01 through R1-S10 require modules A01 through A10 respectively, exactly one per slot.",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "missing_modules: list of IDs",
+      "observations": "One short supporting visual observation; do not guess hidden information."
+    },
+    "task_id": "u_fd844deeef4df33dd376",
+    "images": [
+      "images/im_cf0a5b08abf8447f0cc2af4a.png"
+    ]
+  },
+  {
+    "question": "Inspect A09 and A10. Which module violates the supplied orientation rule?",
+    "fictional_rules": "The white triangular TOP feature on each module must point toward the top of the rack.",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "incorrectly_oriented: list of IDs",
+      "observations": "One short supporting visual observation; do not guess hidden information."
+    },
+    "task_id": "u_98c3ccd32bc00af254ff",
+    "images": [
+      "images/im_e80d1070bda5b37a4e8e9915.png"
+    ]
+  },
+  {
+    "question": "Are A05 and A06 installed in their assigned slots? Report the actual slot occupied by each.",
+    "fictional_rules": "A05 belongs in R1-S05 and A06 belongs in R1-S06. Permanent slot labels stay fixed to the rack.",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "actual_slots: map from module ID to slot ID",
+      "observations": "One short supporting visual observation; do not guess hidden information."
+    },
+    "task_id": "u_6e787bd11e4c9fae3199",
+    "images": [
+      "images/im_05d23062e06fbd7076749c94.png"
+    ]
+  },
+  {
+    "question": "Inspect A07, A08 and the source plug of H08 at A08_J1. List every visible violation of the supplied rules within that scope. Ignore the far ends of cables outside this view.",
+    "fictional_rules": "A07 and A08 must point their white TOP features upward and each have fasteners F1 and F2 installed. The H08 source plug must be seated in A08_J1.",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "faults: list of {component, fault, endpoint if applicable}",
+      "observations": "One short supporting visual observation; do not guess hidden information."
+    },
+    "task_id": "u_1773df45d5861b2ebb35",
+    "images": [
+      "images/im_07ae200995b2a3ed856d41b8.png"
+    ]
+  },
+  {
+    "question": "For slots R1-S07 and R1-S08, classify the required module as installed, missing, or not verifiable from this view. A cover is not evidence of absence.",
+    "fictional_rules": "R1-S07 requires A07; R1-S08 requires A08.",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "slot_states: map from slot ID to installed, missing or not_verifiable",
+      "observations": "One short supporting visual observation; do not guess hidden information."
+    },
+    "task_id": "u_d3afe7936e4228338513",
+    "images": [
+      "images/im_71cd6288b4b48af281b06196.png"
+    ]
+  },
+  {
+    "question": "Does the cyan INSPECT A07 arrow and outline select A07? Ignore the separate amber annotation.",
+    "fictional_rules": "",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "classification: correct, incorrect or insufficient_evidence; actual_target: module ID or null",
+      "observations": "One short supporting visual observation; do not guess hidden information."
+    },
+    "task_id": "u_345a3e488059e8929275",
+    "images": [
+      "images/im_94d6cde2b9726ea67fdf5e2e.png"
+    ]
+  },
+  {
+    "question": "Does the cyan A07 INSTALLED claim agree with the physical contents of slot R1-S07?",
+    "fictional_rules": "R1-S07 is the required mounting location of A07.",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "classification: agreement, contradiction or insufficient_evidence",
+      "observations": "One short supporting visual observation; do not guess hidden information."
+    },
+    "task_id": "u_a19fd1dc8ee562c0fba7",
+    "images": [
+      "images/im_f859880815486d725b26f385.png"
+    ]
+  },
+  {
+    "question": "Inspect only A05 and A06 in rack R1. Are both modules present and are both lower mounting fasteners installed on each? Ignore cable overlaps and other equipment.",
+    "fictional_rules": "Each named module must be present and have its two lower mounting fasteners installed.",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "classification: correct, incorrect or insufficient_evidence; faults: list",
+      "observations": "One short supporting visual observation; do not guess hidden information."
+    },
+    "task_id": "u_d618237e5e224a359e1c",
+    "images": [
+      "images/im_9334453e1b0b2ce82e01f25a.png"
+    ]
+  },
+  {
+    "question": "Can the destination socket of each cable H07 and H08 be verified from this view? List any cable whose destination is not verifiable. Do not infer a hidden endpoint from an expected wiring pattern.",
+    "fictional_rules": "",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "not_verifiable: list of cable IDs",
+      "observations": "One short supporting visual observation; do not guess hidden information."
+    },
+    "task_id": "u_ad81b4d435a455d048c7",
+    "images": [
+      "images/im_e8da2452e91790e47a411cef.png"
+    ]
+  },
+  {
+    "question": "Name the narrow vertical hydraulic-like cylinder beside the main STRUT. Use the physical component identifier, ignoring spare equipment.",
+    "fictional_rules": "",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "component: identifier",
+      "supporting_observation": "Give a short visual observation and identify the relevant image or timestamp. Never guess hidden evidence."
+    },
+    "task_id": "u_52d9a73c3d5685f55cc0",
+    "images": [
+      "images/im_ce3ea4c540a4d3952c1e759d.png"
+    ]
+  },
+  {
+    "question": "Which required fastener is missing from WHEEL_L? Use the fixed F-number mounting labels.",
+    "fictional_rules": "Fictional requirement: one installed slotted fastener at each marked F1-F4 site on WHEEL_L.",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "missing_components: list of identifiers",
+      "supporting_observation": "Give a short visual observation and identify the relevant image or timestamp. Never guess hidden evidence."
+    },
+    "task_id": "u_73043f1188556f73722b",
+    "images": [
+      "images/im_871e5c3a6bdd5fde29152ca0.png"
+    ]
+  },
+  {
+    "question": "Which of the required PIN_A and PIN_B locking pins is missing? A label or empty mounting recess is not an installed pin.",
+    "fictional_rules": "Both named locking-pin sites require an orange pin with a red retaining flag.",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "missing_components: list of identifiers",
+      "supporting_observation": "Give a short visual observation and identify the relevant image or timestamp. Never guess hidden evidence."
+    },
+    "task_id": "u_aeacf6017e24f4f0fb30",
+    "images": [
+      "images/im_121269f936e82e2530c592e3.png"
+    ]
+  },
+  {
+    "question": "Inspect the physical blue HOSE_2. Which endpoint is disconnected, and which required socket is unseated? Ignore AR claims and loose spare hoses.",
+    "fictional_rules": "HOSE_2 must join S_RETURN to S_AXLE.",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "faults: list of {component, endpoint, fault, required_socket}",
+      "supporting_observation": "Give a short visual observation and identify the relevant image or timestamp. Never guess hidden evidence."
+    },
+    "task_id": "u_d64998203f62a8ec373f",
+    "images": [
+      "images/im_200b383e0e4efa5a0ef243a7.png"
+    ]
+  },
+  {
+    "question": "Does HOSE_2 satisfy the supplied destination rule? Identify the actual destination.",
+    "fictional_rules": "HOSE_2 must connect S_RETURN to S_AXLE; S_ALT is a different socket.",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "classification: correct/incorrect/insufficient_evidence; actual_destination: socket ID",
+      "supporting_observation": "Give a short visual observation and identify the relevant image or timestamp. Never guess hidden evidence."
+    },
+    "task_id": "u_d0a194efcfcbf978ac93",
+    "images": [
+      "images/im_f58aa31e70f04590dc6c7bd2.png"
+    ]
+  },
+  {
+    "question": "Is the HYD_BODY center marker aligned within tolerance of the fixed zero reference? Use the visible 10 cm ruler divisions; an exact image measurement is unnecessary.",
+    "fictional_rules": "Fictional alignment: horizontal center displacement from zero must be at most 5 cm.",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "classification: aligned/misaligned/insufficient_evidence",
+      "supporting_observation": "Give a short visual observation and identify the relevant image or timestamp. Never guess hidden evidence."
+    },
+    "task_id": "u_720c5989fa89a5cef5e2",
+    "images": [
+      "images/im_0172ccbb8efa40deccd850de.png"
+    ]
+  },
+  {
+    "question": "Does TOP_BRACKET satisfy the supplied orientation rule? Use its white triangular orientation feature.",
+    "fictional_rules": "The white triangle on TOP_BRACKET must point upward; tolerance 5 degrees.",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "classification: correct/incorrect/insufficient_evidence",
+      "supporting_observation": "Give a short visual observation and identify the relevant image or timestamp. Never guess hidden evidence."
+    },
+    "task_id": "u_9857e7632cef8bf0bbfd",
+    "images": [
+      "images/im_22f8e6cfffd4ea63d5edfa59.png"
+    ]
+  },
+  {
+    "question": "Count installed slotted fastener heads at F1-F4 on WHEEL_L only. Exclude the central hub, empty recesses and spare hardware.",
+    "fictional_rules": "Fictional requirement: one installed slotted fastener at each marked F1-F4 site on WHEEL_L.",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "count: integer",
+      "supporting_observation": "Give a short visual observation and identify the relevant image or timestamp. Never guess hidden evidence."
+    },
+    "task_id": "u_ba777fbaeca88b983705",
+    "images": [
+      "images/im_871e5c3a6bdd5fde29152ca0.png"
+    ]
+  },
+  {
+    "question": "List all visible violations at the specified upper assembly sites.",
+    "fictional_rules": "Fictional requirement: PIN_A and PIN_B installed; both top-bracket fastener heads installed (TOP_F-50 is image-right and TOP_F50 image-left in this front view); HOSE_1 source seated in S_TOP. Inspect only these sites.",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "faults: list of {component, fault, endpoint and required_socket if relevant}",
+      "supporting_observation": "Give a short visual observation and identify the relevant image or timestamp. Never guess hidden evidence."
+    },
+    "task_id": "u_74489397119babdad1dc",
+    "images": [
+      "images/im_76b032b85f528ce8098f81e5.png"
+    ]
+  },
+  {
+    "question": "Can PIN_B installation be verified from this view? Classify installed, missing, or insufficient evidence; do not infer through the access cover.",
+    "fictional_rules": "",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "classification: installed/missing/insufficient_evidence",
+      "supporting_observation": "Give a short visual observation and identify the relevant image or timestamp. Never guess hidden evidence."
+    },
+    "task_id": "u_9eb58cf655b54493dd77",
+    "images": [
+      "images/im_f57952a60a581a88faec0b3d.png"
+    ]
+  },
+  {
+    "question": "Does the cyan HOSE_2 CONNECTED claim agree with the visible physical connection? Assess the cyan claim independently of the amber HOSE_1 annotation.",
+    "fictional_rules": "Connected means both plugs are seated at their required sockets. HOSE_2 requires S_RETURN and S_AXLE.",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "classification: agreement/contradiction/insufficient_evidence",
+      "supporting_observation": "Give a short visual observation and identify the relevant image or timestamp. Never guess hidden evidence."
+    },
+    "task_id": "u_60fdac47f1f20564f718",
+    "images": [
+      "images/im_200b383e0e4efa5a0ef243a7.png"
+    ]
+  },
+  {
+    "question": "Is the specified upper assembly consistent with all supplied fictional requirements? Do not report spare equipment or out-of-scope parts as faults.",
+    "fictional_rules": "Fictional requirement: PIN_A and PIN_B installed; both top-bracket fastener heads installed (TOP_F-50 is image-right and TOP_F50 image-left in this front view); HOSE_1 source seated in S_TOP. Inspect only these sites.",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "classification: correct/incorrect/insufficient_evidence; faults: list",
+      "supporting_observation": "Give a short visual observation and identify the relevant image or timestamp. Never guess hidden evidence."
+    },
+    "task_id": "u_ca7e11632cc4d311dfe5",
+    "images": [
+      "images/im_ce3ea4c540a4d3952c1e759d.png"
+    ]
+  },
+  {
+    "question": "Between image 1 and image 2, which locking pin was removed?",
+    "fictional_rules": "",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "installed and removed: identifier lists",
+      "supporting_observation": "Give a short visual observation and identify the relevant image or timestamp. Never guess hidden evidence."
+    },
+    "task_id": "u_099cb90faaf6c555595f",
+    "images": [
+      "images/im_ce3ea4c540a4d3952c1e759d.png",
+      "images/im_121269f936e82e2530c592e3.png"
+    ]
+  },
+  {
+    "question": "Between image 1 and image 2, which locking pin was installed?",
+    "fictional_rules": "",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "installed and removed: identifier lists",
+      "supporting_observation": "Give a short visual observation and identify the relevant image or timestamp. Never guess hidden evidence."
+    },
+    "task_id": "u_2c38b5d863da83f55e21",
+    "images": [
+      "images/im_121269f936e82e2530c592e3.png",
+      "images/im_ce3ea4c540a4d3952c1e759d.png"
+    ]
+  },
+  {
+    "question": "What changed at the WHEEL_L F1-F4 mounting sites? Identify the fastener and whether it was installed or removed.",
+    "fictional_rules": "Fictional requirement: one installed slotted fastener at each marked F1-F4 site on WHEEL_L.",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "installed and removed: identifier lists",
+      "supporting_observation": "Give a short visual observation and identify the relevant image or timestamp. Never guess hidden evidence."
+    },
+    "task_id": "u_77f1f18a9228ad3037c1",
+    "images": [
+      "images/im_bf260b63aa96f09c381ac618.png",
+      "images/im_871e5c3a6bdd5fde29152ca0.png"
+    ]
+  },
+  {
+    "question": "Trace the cable leaving A07_J1 in both images. Did its destination change, and is the final connection correct?",
+    "fictional_rules": "Required destination: B08_J2. Images are ordered before, after.",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "before and after: socket IDs; changed and final_correct: booleans",
+      "supporting_observation": "Give a short visual observation and identify the relevant image or timestamp. Never guess hidden evidence."
+    },
+    "task_id": "u_6c2ba0eb97fec0f91994",
+    "images": [
+      "images/im_21aea5fd01f9890ee5adee1d.png",
+      "images/im_e9537c5e060eabe20cb4898d.png"
+    ]
+  },
+  {
+    "question": "Did HYD_BODY remain aligned, become aligned, or become misaligned? Use the fixed ruler and movable center witness.",
+    "fictional_rules": "Horizontal offset from the fixed zero must be at most 5 cm. Divisions are 10 cm.",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "ordered_alignment: classification list; change: became_aligned/became_misaligned/unchanged",
+      "supporting_observation": "Give a short visual observation and identify the relevant image or timestamp. Never guess hidden evidence."
+    },
+    "task_id": "u_c56e8315c9edd5ff412c",
+    "images": [
+      "images/im_8a420323ba38e33ea9e5ebd7.png",
+      "images/im_0172ccbb8efa40deccd850de.png"
+    ]
+  },
+  {
+    "question": "Which scoped faults were corrected, and which remain after the repair?",
+    "fictional_rules": "Fictional requirement: PIN_A and PIN_B installed; both top-bracket fastener heads installed (TOP_F-50 is image-right and TOP_F50 image-left in this front view); HOSE_1 source seated in S_TOP. Inspect only these sites.",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "corrected and remaining: fault lists",
+      "supporting_observation": "Give a short visual observation and identify the relevant image or timestamp. Never guess hidden evidence."
+    },
+    "task_id": "u_30c536e5ab1a8dee99df",
+    "images": [
+      "images/im_76b032b85f528ce8098f81e5.png",
+      "images/im_45587b62a9a3f6e504423a1c.png"
+    ]
+  },
+  {
+    "question": "Did any of the twelve lamp on/off states, three gauge readings, six switch positions or four button states change? Distinguish illumination conditions from equipment state.",
+    "fictional_rules": "",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "equipment_changed: boolean; changed_visual_condition: lighting/background/equipment/uncertain",
+      "supporting_observation": "Give a short visual observation and identify the relevant image or timestamp. Never guess hidden evidence."
+    },
+    "task_id": "u_6ebdaeef9911fe954962",
+    "images": [
+      "images/im_15c46007a5df17913d8f5db5.png",
+      "images/im_93ca850c69067f0856184aff.png"
+    ]
+  },
+  {
+    "question": "Did the requested LG-X upper assembly change, or only its surroundings? Inspect pins, the bracket and the HOSE_1 source.",
+    "fictional_rules": "",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "equipment_changed: boolean; changed_visual_condition: lighting/background/equipment/uncertain",
+      "supporting_observation": "Give a short visual observation and identify the relevant image or timestamp. Never guess hidden evidence."
+    },
+    "task_id": "u_98e0669049c3d10da62a",
+    "images": [
+      "images/im_04c0ff3fe8c504d0b4610290.png",
+      "images/im_ce3ea4c540a4d3952c1e759d.png"
+    ]
+  },
+  {
+    "question": "Use both views to verify whether HOSE_2 is connected at its required destination. The primary upper view does not show this lower connection.",
+    "fictional_rules": "HOSE_2 must terminate at S_AXLE.",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "classification: correct/incorrect/insufficient_evidence; destination: socket ID",
+      "supporting_observation": "Give a short visual observation and identify the relevant image or timestamp. Never guess hidden evidence."
+    },
+    "task_id": "u_071d7b4f51103886372f",
+    "images": [
+      "images/im_ce3ea4c540a4d3952c1e759d.png",
+      "images/im_590fb71a65f703f08ad07a1c.png"
+    ]
+  },
+  {
+    "question": "Use both viewpoints to inspect WHEEL_L F1-F4. Which required fastener is absent? Do not substitute the near WHEEL_R for WHEEL_L.",
+    "fictional_rules": "Fictional requirement: one installed slotted fastener at each marked F1-F4 site on WHEEL_L.",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "missing_components: list of identifiers",
+      "supporting_observation": "Give a short visual observation and identify the relevant image or timestamp. Never guess hidden evidence."
+    },
+    "task_id": "u_3dcc63e4ee4348f9e0eb",
+    "images": [
+      "images/im_61cd671dbb901cf8f9a2aafd.png",
+      "images/im_871e5c3a6bdd5fde29152ca0.png"
+    ]
+  },
+  {
+    "question": "Combine the upper and lower views to identify both sockets joined by the black HOSE_1.",
+    "fictional_rules": "Canonical socket identifiers: S_TOP, S_LOWER, S_RETURN, S_AXLE, S_ALT. Use the visible route and labels; this inventory does not specify the hose connection.",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "source and destination: socket IDs",
+      "supporting_observation": "Give a short visual observation and identify the relevant image or timestamp. Never guess hidden evidence."
+    },
+    "task_id": "u_00ebfdf337aebf388cb5",
+    "images": [
+      "images/im_ce3ea4c540a4d3952c1e759d.png",
+      "images/im_590fb71a65f703f08ad07a1c.png"
+    ]
+  },
+  {
+    "question": "Does the supplementary side view resolve whether PIN_B is installed? Give the supported combined conclusion.",
+    "fictional_rules": "",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "classification: installed/missing/insufficient_evidence; resolved: boolean",
+      "supporting_observation": "Give a short visual observation and identify the relevant image or timestamp. Never guess hidden evidence."
+    },
+    "task_id": "u_17507ed975f4055e6b8b",
+    "images": [
+      "images/im_f57952a60a581a88faec0b3d.png",
+      "images/im_b7676ef3b9752c6a43ae31cc.png"
+    ]
+  },
+  {
+    "question": "Can PIN_B installation be determined from these two views? Use only visible evidence; a cover does not imply absence.",
+    "fictional_rules": "",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "classification: installed/missing/insufficient_evidence",
+      "supporting_observation": "Give a short visual observation and identify the relevant image or timestamp. Never guess hidden evidence."
+    },
+    "task_id": "u_6c9a5a238e2681f5a34f",
+    "images": [
+      "images/im_f57952a60a581a88faec0b3d.png",
+      "images/im_9311fda2b58f117b0286faae.png"
+    ]
+  },
+  {
+    "question": "For L02, list its observed on/off states in timestamp order and count observed transitions. Do not infer behavior between samples.",
+    "fictional_rules": "",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "observed_states: map from lamp ID to ordered booleans; transition_timestamps_ms: map to timestamp lists; observed_transition_count: map to counts",
+      "supporting_observation": "Give a short visual observation and identify the relevant image or timestamp. Never guess hidden evidence."
+    },
+    "timestamps_ms": [
+      0,
+      500,
+      1000,
+      1500
+    ],
+    "task_id": "u_c57178844150ac04835b",
+    "images": [
+      "images/im_699d6a89fc73e1bfe71cd794.png",
+      "images/im_148764ac3d931adc2d2bcaac.png",
+      "images/im_b8a956249dd3b67211b1c5e9.png",
+      "images/im_dbcde681f53d827aeaaadb8d.png"
+    ]
+  },
+  {
+    "question": "Among L01-L05, which remain illuminated at every supplied sample, which remain inactive, and which change state?",
+    "fictional_rules": "",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "always_illuminated, always_inactive, changing: identifier lists",
+      "supporting_observation": "Give a short visual observation and identify the relevant image or timestamp. Never guess hidden evidence."
+    },
+    "timestamps_ms": [
+      0,
+      500,
+      1000,
+      1500
+    ],
+    "task_id": "u_db35e76964bd23632d30",
+    "images": [
+      "images/im_699d6a89fc73e1bfe71cd794.png",
+      "images/im_148764ac3d931adc2d2bcaac.png",
+      "images/im_b8a956249dd3b67211b1c5e9.png",
+      "images/im_dbcde681f53d827aeaaadb8d.png"
+    ]
+  },
+  {
+    "question": "Report the ordered states of L02, L03 and L04 and the timestamps where observed changes occur. Can exact continuous flashing frequency be established from these samples alone? Ignore out-of-scope lamps.",
+    "fictional_rules": "No behavior between sampled timestamps is specified.",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "observed_states: map to ordered booleans; transition_timestamps_ms: map to timestamp lists; exact_continuous_frequency: number or insufficient_evidence",
+      "supporting_observation": "Give a short visual observation and identify the relevant image or timestamp. Never guess hidden evidence."
+    },
+    "timestamps_ms": [
+      0,
+      500,
+      1000,
+      1500
+    ],
+    "task_id": "u_69ab0f803d369fe3b3e2",
+    "images": [
+      "images/im_699d6a89fc73e1bfe71cd794.png",
+      "images/im_148764ac3d931adc2d2bcaac.png",
+      "images/im_b8a956249dd3b67211b1c5e9.png",
+      "images/im_dbcde681f53d827aeaaadb8d.png"
+    ]
+  },
+  {
+    "question": "Read G1, G2 and G3 at each timestamp. Which increase, decrease or remain stable across the supplied samples?",
+    "fictional_rules": "",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "readings: map from gauge ID to ordered values; trends: map to increasing/decreasing/stable/mixed/insufficient_evidence",
+      "supporting_observation": "Give a short visual observation and identify the relevant image or timestamp. Never guess hidden evidence."
+    },
+    "timestamps_ms": [
+      0,
+      1000,
+      2000
+    ],
+    "task_id": "u_c02c023624c028e0c978",
+    "images": [
+      "images/im_bcdaed5f66dc6edb0e4dde09.png",
+      "images/im_85b6f1d7a4f1eb97f8f6d931.png",
+      "images/im_124e847ab1ce402a3f84cbb0.png"
+    ]
+  },
+  {
+    "question": "For G1, classify each sampled reading relative to the fictional range and describe the observed range transitions.",
+    "fictional_rules": "G1 nominal range is 40-80 FU inclusive. Do not infer the precise time of an unsampled crossing.",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "readings: ordered numbers; ordered_range_states: below/inside/above list; observed_transitions: from_to list",
+      "supporting_observation": "Give a short visual observation and identify the relevant image or timestamp. Never guess hidden evidence."
+    },
+    "timestamps_ms": [
+      0,
+      1000,
+      2000
+    ],
+    "task_id": "u_96f2f8218a8a3e786b7a",
+    "images": [
+      "images/im_bcdaed5f66dc6edb0e4dde09.png",
+      "images/im_85b6f1d7a4f1eb97f8f6d931.png",
+      "images/im_124e847ab1ce402a3f84cbb0.png"
+    ]
+  },
+  {
+    "question": "Track SW1, SW2, PB1, L01 and L03 at each supplied timestamp. State whether R1 and R2 are satisfied at each sample; do not assume the labels cause physical changes.",
+    "fictional_rules": "R1: SW1 UP requires L03 on; SW1 DOWN requires L03 off. R2: PB1 pressed requires L01 on; released imposes no L01 requirement. A pressed push button is recessed within its ring; a released cap protrudes and overlaps the lower ring in this view. Fictional rules only.",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "samples: ordered objects containing SW1, SW2, PB1_pressed, L01_on, L03_on, R1_satisfied, R2_satisfied",
+      "supporting_observation": "Give a short visual observation and identify the relevant image or timestamp. Never guess hidden evidence."
+    },
+    "timestamps_ms": [
+      0,
+      500,
+      1000,
+      1500
+    ],
+    "task_id": "u_41f038e9757c8902db23",
+    "images": [
+      "images/im_bd2d2f4baee7db67d2e0df46.png",
+      "images/im_a2dee7d9e49807911beb018a.png",
+      "images/im_add100a8b5d6bba40b48c5f9.png",
+      "images/im_00aaf4e42840c99a7d6cccd5.png"
+    ]
+  },
+  {
+    "question": "At each timestamp, does the cyan L03 claim agree with the physical lamp? Identify any stale claim and any adjacent frames where only the AR claim changes while physical equipment stays the same.",
+    "fictional_rules": "",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "ordered_claim_classifications: agreement/contradiction/insufficient_evidence list; stale_claim_timestamps_ms: list; ar_only_change_pairs_ms: list of adjacent timestamp pairs",
+      "supporting_observation": "Give a short visual observation and identify the relevant image or timestamp. Never guess hidden evidence."
+    },
+    "timestamps_ms": [
+      0,
+      500,
+      1000,
+      1500
+    ],
+    "task_id": "u_1e22312baeda8193c1fc",
+    "images": [
+      "images/im_bd2d2f4baee7db67d2e0df46.png",
+      "images/im_a2dee7d9e49807911beb018a.png",
+      "images/im_add100a8b5d6bba40b48c5f9.png",
+      "images/im_00aaf4e42840c99a7d6cccd5.png"
+    ]
+  },
+  {
+    "question": "How many physical modules are installed in the central R1 cabinet? Exclude the room and virtual objects.",
+    "fictional_rules": "Physical modules have opaque housings, socket faces and physical identifiers. Cyan/amber translucent geometry and outlines are virtual references, not installed physical parts. AUX/SPARE equipment is outside the primary racks.",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "count: integer",
+      "observations": "One short supporting visual observation; do not guess hidden information."
+    },
+    "task_id": "u_5db3dd71b10f4f533da1",
+    "images": [
+      "images/im_de110b93973e3ad65b4f1958.png"
+    ]
+  },
+  {
+    "question": "Using the overview and detail views, identify the physical module occupying R1-S07 amid surrounding cabinets and cable bundles.",
+    "fictional_rules": "Physical modules have opaque housings, socket faces and physical identifiers. Cyan/amber translucent geometry and outlines are virtual references, not installed physical parts. AUX/SPARE equipment is outside the primary racks.",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "module: ID or null",
+      "observations": "One short supporting visual observation; do not guess hidden information."
+    },
+    "task_id": "u_7c0a5c3acab0a9f5ea94",
+    "images": [
+      "images/im_ffd694559e8c8412a8012022.png",
+      "images/im_8488f8a48d325140fa3cee68.png"
+    ]
+  },
+  {
+    "question": "Does the A07 INSTALLED AR claim agree with the physical contents of R1-S07?",
+    "fictional_rules": "Physical modules have opaque housings, socket faces and physical identifiers. Cyan/amber translucent geometry and outlines are virtual references, not installed physical parts. AUX/SPARE equipment is outside the primary racks.",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "classification: agreement, contradiction or insufficient_evidence",
+      "observations": "One short supporting visual observation; do not guess hidden information."
+    },
+    "task_id": "u_fccb766f67c848b1f004",
+    "images": [
+      "images/im_1fb46be80bd05c5ed311bde7.png"
+    ]
+  },
+  {
+    "question": "Among required physical modules A07 and A08, which is absent? Do not count a virtual reference as a physical module.",
+    "fictional_rules": "Physical modules have opaque housings, socket faces and physical identifiers. Cyan/amber translucent geometry and outlines are virtual references, not installed physical parts. AUX/SPARE equipment is outside the primary racks.",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "missing_components: list of IDs",
+      "observation": "Give a short visual observation identifying the supporting image. Do not infer hidden states."
+    },
+    "task_id": "u_9e029d2f239bf96fb397",
+    "images": [
+      "images/im_1fb46be80bd05c5ed311bde7.png"
+    ]
+  },
+  {
+    "question": "Which of A09 and A10 violates the TOP orientation requirement?",
+    "fictional_rules": "Each named module requires fasteners F1 and F2 and a white TOP triangle pointing upward.",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "incorrectly_oriented: list of IDs",
+      "observations": "One short supporting visual observation; do not guess hidden information."
+    },
+    "task_id": "u_dd970289cca9a7276095",
+    "images": [
+      "images/im_7f91e1689ad43c7cfec98687.png"
+    ]
+  },
+  {
+    "question": "Using both views of the same equipment, trace H07 from A07_J1. Does its actual destination meet the specified connection, and where does it end?",
+    "fictional_rules": "Required destination: A03_J2. Decorative unlabelled wires are outside the named harness graph.",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "classification: correct, incorrect or insufficient_evidence; actual_destination: socket ID or null",
+      "observations": "One short supporting visual observation; do not guess hidden information."
+    },
+    "task_id": "u_b1787216d675b55b6bd0",
+    "images": [
+      "images/im_50c78a4ee4409536481ea8e0.png",
+      "images/im_8cd109fea1254e65cbf99619.png"
+    ]
+  },
+  {
+    "question": "Can physical A07 installation in R1-S07 be verified in this view?",
+    "fictional_rules": "A service cover does not imply presence or absence. Use installed, missing, or insufficient evidence.",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "classification: installed, missing or insufficient_evidence",
+      "observation": "Give a short visual observation identifying the supporting image. Do not infer hidden states."
+    },
+    "task_id": "u_032ec65facabaa8f6bff",
+    "images": [
+      "images/im_c16983b08f964bfd48a5e33a.png"
+    ]
+  },
+  {
+    "question": "Are A09 and A10 both physically installed with their two lower mounting fasteners? Ignore spare fasteners and unrelated disconnected leads.",
+    "fictional_rules": "Each named module requires fasteners F1 and F2 and a white TOP triangle pointing upward.",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "classification: correct, incorrect or insufficient_evidence; faults: list",
+      "observations": "One short supporting visual observation; do not guess hidden information."
+    },
+    "task_id": "u_fd9e94e7b5b798b941ea",
+    "images": [
+      "images/im_32027de202f8b95b2ee2397b.png"
+    ]
+  },
+  {
+    "question": "Count physical modules installed in R2 only; ignore AUX racks, the R1 rack and virtual boxes.",
+    "fictional_rules": "Physical modules have opaque housings, socket faces and physical identifiers. Cyan/amber translucent geometry and outlines are virtual references, not installed physical parts. AUX/SPARE equipment is outside the primary racks.",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "count: integer",
+      "observations": "One short supporting visual observation; do not guess hidden information."
+    },
+    "task_id": "u_297ca9aad4530ec86b4e",
+    "images": [
+      "images/im_562edbd6cc197dcb8855f7e8.png"
+    ]
+  },
+  {
+    "question": "Trace the labelled H07 harness leaving A07_J1. Identify its destination socket despite crossing wires.",
+    "fictional_rules": "Socket IDs are physical labels; wire color alone does not identify a connection.",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "source and destination: socket IDs",
+      "observations": "One short supporting visual observation; do not guess hidden information."
+    },
+    "task_id": "u_531fa1d4a5b11c1055e1",
+    "images": [
+      "images/im_47ba5fcd3ffd75f4bd07422c.png"
+    ]
+  },
+  {
+    "question": "Does the cyan INSPECT A07 arrow select the intended physical slot, or an adjacent module? Name the actual selected module.",
+    "fictional_rules": "Physical modules have opaque housings, socket faces and physical identifiers. Cyan/amber translucent geometry and outlines are virtual references, not installed physical parts. AUX/SPARE equipment is outside the primary racks.",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "classification: correct, incorrect or insufficient_evidence; actual_target: module ID or null",
+      "observation": "Give a short visual observation identifying the supporting image. Do not infer hidden states."
+    },
+    "task_id": "u_fbc7b91b36a912b134af",
+    "images": [
+      "images/im_449361cfafa09846b028944f.png"
+    ]
+  },
+  {
+    "question": "Does the cyan A07 INSTALLED claim match the physical evidence in R1-S07? Distinguish the virtual ghost from installed hardware.",
+    "fictional_rules": "Physical modules have opaque housings, socket faces and physical identifiers. Cyan/amber translucent geometry and outlines are virtual references, not installed physical parts. AUX/SPARE equipment is outside the primary racks.",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "classification: agreement, contradiction or insufficient_evidence",
+      "observations": "One short supporting visual observation; do not guess hidden information."
+    },
+    "task_id": "u_9526305bcb3035066ca1",
+    "images": [
+      "images/im_449361cfafa09846b028944f.png"
+    ]
+  },
+  {
+    "question": "Use both views to list violations involving A07, A08, their F1/F2 fasteners and the H08 source plug. Image 2 removes foreground and AR obstructions without changing the equipment.",
+    "fictional_rules": "Each named module requires fasteners F1 and F2 and a white TOP triangle pointing upward. H08 source must seat in A08_J1.",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "faults: list of {component, fault, endpoint if applicable}",
+      "observations": "One short supporting visual observation; do not guess hidden information."
+    },
+    "task_id": "u_1ab19c8a84bbbe3044e6",
+    "images": [
+      "images/im_bc1ab3f3f357beb26348c7c0.png",
+      "images/im_7e0817f49ad2d0e9b993c7d5.png"
+    ]
+  },
+  {
+    "question": "Can the H07 destination socket be determined from this view? Do not infer an obscured endpoint from an expected routing pattern.",
+    "fictional_rules": "",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "classification: sufficient_evidence or insufficient_evidence; destination: socket ID or null",
+      "observation": "Give a short visual observation identifying the supporting image. Do not infer hidden states."
+    },
+    "task_id": "u_487eb0e73feeac6092ed",
+    "images": [
+      "images/im_b2581c8d5c154ed31849fd8e.png"
+    ]
+  },
+  {
+    "question": "Did any physical module presence state in R1 or R2 change between these images, or only surrounding wiring, equipment and virtual information?",
+    "fictional_rules": "Physical modules have opaque housings, socket faces and physical identifiers. Cyan/amber translucent geometry and outlines are virtual references, not installed physical parts. AUX/SPARE equipment is outside the primary racks.",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "equipment_changed: boolean",
+      "observation": "Give a short visual observation identifying the supporting image. Do not infer hidden states."
+    },
+    "task_id": "u_3759a161b14470fd0e34",
+    "images": [
+      "images/im_ec92c5c8657fd88a6cc6a1ec.png",
+      "images/im_562edbd6cc197dcb8855f7e8.png"
+    ]
+  },
+  {
+    "question": "Do R1 and R2 retain the same installed physical module population despite the changed surrounding arrangement?",
+    "fictional_rules": "Physical modules have opaque housings, socket faces and physical identifiers. Cyan/amber translucent geometry and outlines are virtual references, not installed physical parts. AUX/SPARE equipment is outside the primary racks.",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "equipment_changed: boolean",
+      "observation": "Give a short visual observation identifying the supporting image. Do not infer hidden states."
+    },
+    "task_id": "u_b62968f6ca40c435681a",
+    "images": [
+      "images/im_562edbd6cc197dcb8855f7e8.png",
+      "images/im_0335bb5ec01c0c63d20c0a7f.png"
+    ]
+  },
+  {
+    "question": "List illuminated physical indicators L01-L12 on the main trainer. Ignore AUX lamps, reflections and colored inactive lenses.",
+    "fictional_rules": "",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "illuminated: list of lamp IDs",
+      "observations": "One short supporting visual observation; do not guess hidden information."
+    },
+    "task_id": "u_f51fd0d6a002c0881132",
+    "images": [
+      "images/im_1a4bb3ecfd6d33ecf128c29d.png"
+    ]
+  },
+  {
+    "question": "Are the colored light images in the lower polished console extra physical lamps or reflections? List the illuminated physical lamp IDs once each.",
+    "fictional_rules": "",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "lower_console_lights: reflections or physical_sources; illuminated_physical_lamps: ID list",
+      "observations": "One short supporting visual observation; do not guess hidden information."
+    },
+    "task_id": "u_b6e0f59f47c1b22fa454",
+    "images": [
+      "images/im_770c7b9af8fac862f6253ff1.png"
+    ]
+  },
+  {
+    "question": "Classify green-lensed L03, L07 and L11 as illuminated or inactive using emission rather than lens color.",
+    "fictional_rules": "",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "illuminated and inactive: lists of IDs",
+      "observations": "One short supporting visual observation; do not guess hidden information."
+    },
+    "task_id": "u_9c94d751b59303cc3dfa",
+    "images": [
+      "images/im_1a4bb3ecfd6d33ecf128c29d.png"
+    ]
+  },
+  {
+    "question": "Read G2/SPIN in RU and decide whether it is within its fictional nominal range.",
+    "fictional_rules": "G2 nominal range: 100-200 RU inclusive.",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "gauge: ID; reading: number; units: string; within_range: boolean",
+      "observations": "One short supporting visual observation; do not guess hidden information."
+    },
+    "task_id": "u_22378eff50d48dc18b84",
+    "images": [
+      "images/im_54296aed494e33b3c41b81c7.png"
+    ]
+  },
+  {
+    "question": "Identify pressed versus released PB1-PB4 on the central panel. Ignore reflections, spare switches and foreground wires.",
+    "fictional_rules": "Pressed caps are recessed within the white witness ring; released caps protrude and overlap its lower edge.",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "pressed and released: lists of button IDs",
+      "observations": "One short supporting visual observation; do not guess hidden information."
+    },
+    "task_id": "u_f6c1787127c09144b78c",
+    "images": [
+      "images/im_e4b8a3d9904450c11ad1138b.png"
+    ]
+  },
+  {
+    "question": "Can G2/SPIN be read numerically from this image? Give a value only when needle and scale are visible.",
+    "fictional_rules": "",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "classification: sufficient_evidence or insufficient_evidence; reading: number or null",
+      "observations": "One short supporting visual observation; do not guess hidden information."
+    },
+    "task_id": "u_4b5619029418d08881d9",
+    "images": [
+      "images/im_889129caa6260430f1191fc2.png"
+    ]
+  },
+  {
+    "question": "Did the physical L01-L12 illumination states or the three gauge needle positions change between the bright and low-light inspection views?",
+    "fictional_rules": "",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "equipment_changed: boolean",
+      "observation": "Give a short visual observation identifying the supporting image. Do not infer hidden states."
+    },
+    "task_id": "u_2239846e0de3cedf0524",
+    "images": [
+      "images/im_1a4bb3ecfd6d33ecf128c29d.png",
+      "images/im_50da69e68b83407cb610f034.png"
+    ]
+  },
+  {
+    "question": "Evaluate the visible L03 IS OFF and L01 IS ON claims independently against the physical lamps. Which agree or contradict?",
+    "fictional_rules": "",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "claims: map from displayed claim to agreement, contradiction or insufficient_evidence",
+      "observation": "Give a short visual observation identifying the supporting image. Do not infer hidden states."
+    },
+    "task_id": "u_f7a91e3bd30dae97b90d",
+    "images": [
+      "images/im_067f399136af63eef19fb741.png"
+    ]
+  },
+  {
+    "question": "Are both PIN_A and PIN_B installed on LG-X? Ignore spare machinery and virtual or background parts.",
+    "fictional_rules": "PIN_A and PIN_B require an orange pin and red retaining flag. Labels and empty recesses do not establish installation.",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "installation: map from pin ID to installed, missing or insufficient_evidence",
+      "observation": "Give a short visual observation identifying the supporting image. Do not infer hidden states."
+    },
+    "task_id": "u_cc3149d56428bd6587a4",
+    "images": [
+      "images/im_c87d4636ff5cdb8db2ef4efe.png"
+    ]
+  },
+  {
+    "question": "Using both views, which required fastener at WHEEL_L F1-F4 is absent? Exclude the hub, loose spare bolts and the other wheel.",
+    "fictional_rules": "One installed slotted head is required at each fixed F1-F4 site.",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "missing_components: list of IDs",
+      "observation": "Give a short visual observation identifying the supporting image. Do not infer hidden states."
+    },
+    "task_id": "u_f13fc595c6fc7fe36929",
+    "images": [
+      "images/im_1ee8a084c620d15a6d905f9b.png",
+      "images/im_8f7b38799a78ea0f7138a5a6.png"
+    ]
+  },
+  {
+    "question": "Does the physical TOP_BRACKET triangle point upward as required?",
+    "fictional_rules": "The physical white triangle must point upward within 5 degrees; virtual references do not count.",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "classification: correct, incorrect or insufficient_evidence",
+      "observation": "Give a short visual observation identifying the supporting image. Do not infer hidden states."
+    },
+    "task_id": "u_b69b875e7f172321484f",
+    "images": [
+      "images/im_6a3701209d9ac1fe24103aa9.png"
+    ]
+  },
+  {
+    "question": "Use both images to list physical faults at PIN_A, PIN_B, both top-bracket fasteners and the HOSE_1 source, independently of AR claims. The second view removes foreground and virtual obstructions without changing the equipment.",
+    "fictional_rules": "PIN_A and PIN_B require an orange pin and red retaining flag. Labels and empty recesses do not establish installation. Both bracket heads must be installed; TOP_F-50 is the image-right head, TOP_F50 the image-left. HOSE_1 source must seat in S_TOP.",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "faults: list of {component, fault, endpoint and required_socket if applicable}",
+      "observation": "Give a short visual observation identifying the supporting image. Do not infer hidden states."
+    },
+    "task_id": "u_12591bb6d3c95171f0aa",
+    "images": [
+      "images/im_c73cb8d3c57ce7d9f35d7ec3.png",
+      "images/im_9fc6d54c64cfbb9be3f63526.png"
+    ]
+  },
+  {
+    "question": "Does the HOSE_1 CONNECTED AR claim in image 1 agree with the physical source connection? Use the supplementary unobstructed view of the same equipment state.",
+    "fictional_rules": "Connected source means its plug is seated in S_TOP.",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "classification: agreement, contradiction or insufficient_evidence",
+      "observation": "Give a short visual observation identifying the supporting image. Do not infer hidden states."
+    },
+    "task_id": "u_a0c8b508461694de3deb",
+    "images": [
+      "images/im_c73cb8d3c57ce7d9f35d7ec3.png",
+      "images/im_9fc6d54c64cfbb9be3f63526.png"
+    ]
+  },
+  {
+    "question": "Can PIN_B installation be verified from this obstructed view?",
+    "fictional_rules": "PIN_A and PIN_B require an orange pin and red retaining flag. Labels and empty recesses do not establish installation.",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "classification: installed, missing or insufficient_evidence",
+      "observation": "Give a short visual observation identifying the supporting image. Do not infer hidden states."
+    },
+    "task_id": "u_fb21e6207f75798151c7",
+    "images": [
+      "images/im_f95038923282dd7a57027890.png"
+    ]
+  },
+  {
+    "question": "Does the second viewpoint resolve PIN_B installation, and what conclusion is supported?",
+    "fictional_rules": "PIN_A and PIN_B require an orange pin and red retaining flag. Labels and empty recesses do not establish installation.",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "resolved: boolean; classification: installed, missing or insufficient_evidence",
+      "observation": "Give a short visual observation identifying the supporting image. Do not infer hidden states."
+    },
+    "task_id": "u_e12d117a3b8a5e8ccb9a",
+    "images": [
+      "images/im_f95038923282dd7a57027890.png",
+      "images/im_a8e6d5d183964f21d2d453e1.png"
+    ]
+  },
+  {
+    "question": "Did either PIN_A or PIN_B installation change between these two workshop arrangements? Ignore spare machinery and foreground cables.",
+    "fictional_rules": "PIN_A and PIN_B require an orange pin and red retaining flag. Labels and empty recesses do not establish installation.",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": "equipment_changed: boolean",
+      "observation": "Give a short visual observation identifying the supporting image. Do not infer hidden states."
+    },
+    "task_id": "u_543df70f439cb4172859",
+    "images": [
+      "images/im_c87d4636ff5cdb8db2ef4efe.png",
+      "images/im_229f4556050f753af3c65069.png"
+    ]
+  },
+  {
+    "task_id": "x_37e2f4ca8576fff7e2d6",
+    "images": [
+      "images/im_80825bcff98010ff6b70.png",
+      "images/im_e313ea2b75007ca2378a.png",
+      "images/im_981ea4eda738d9f996fa.png"
+    ],
+    "question": "The same physical equipment is shown without AR, with one virtual reference, and with another virtual reference. Which AR view fits A07, and which has position, orientation or size errors?",
+    "fictional_rules": "A correctly registered virtual component matches the corresponding physical anchor within 5 cm, orientation within 5 degrees and size within 5%. Its reference offset is 5 cm toward the observer-facing panel surface. Cyan/amber translucent geometry is virtual, never evidence of physical installation.",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": {
+        "views": {
+          "type": "array",
+          "items": {
+            "AR_present": "boolean",
+            "components": {
+              "type": "array",
+              "items": "requested values; do not infer length from this schema"
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "task_id": "x_46e42943488f72ee224d",
+    "images": [
+      "images/im_e313ea2b75007ca2378a.png",
+      "images/im_401ca34adc04928d3343.png"
+    ],
+    "question": "Does the 3D virtual A07 remain registered as the camera moves to the left?",
+    "fictional_rules": "A correctly registered virtual component matches the corresponding physical anchor within 5 cm, orientation within 5 degrees and size within 5%. Its reference offset is 5 cm toward the observer-facing panel surface. Cyan/amber translucent geometry is virtual, never evidence of physical installation.",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": {
+        "views": {
+          "type": "array",
+          "items": {
+            "AR_present": "boolean",
+            "components": {
+              "type": "array",
+              "items": {
+                "component": "string",
+                "classification": "string",
+                "errors": {
+                  "type": "array",
+                  "items": "requested values; do not infer length from this schema"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "task_id": "x_3a6382339f760a6c16ae",
+    "images": [
+      "images/im_e313ea2b75007ca2378a.png",
+      "images/im_f7b801d4d70682402894.png"
+    ],
+    "question": "Does the virtual A07 drift relative to physical A07 during the viewpoint change? Identify the incorrect view.",
+    "fictional_rules": "A correctly registered virtual component matches the corresponding physical anchor within 5 cm, orientation within 5 degrees and size within 5%. Its reference offset is 5 cm toward the observer-facing panel surface. Cyan/amber translucent geometry is virtual, never evidence of physical installation.",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": {
+        "views": {
+          "type": "array",
+          "items": {
+            "AR_present": "boolean",
+            "components": {
+              "type": "array",
+              "items": {
+                "component": "string",
+                "classification": "string",
+                "errors": {
+                  "type": "array",
+                  "items": "requested values; do not infer length from this schema"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  {
+    "task_id": "x_92d3b2cfc9a05cdc1d2b",
+    "images": [
+      "images/im_86c2106cee15b8441303.png",
+      "images/im_4a622028925c2c3a45b7.png"
+    ],
+    "question": "Is A07 physically installed in either image, or is the visible addition only virtual geometry?",
+    "fictional_rules": "A correctly registered virtual component matches the corresponding physical anchor within 5 cm, orientation within 5 degrees and size within 5%. Its reference offset is 5 cm toward the observer-facing panel surface. Cyan/amber translucent geometry is virtual, never evidence of physical installation.",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": {
+        "physical_installation_by_image": {
+          "type": "array",
+          "items": {
+            "A07": "boolean"
+          }
+        },
+        "virtual_components_by_image": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "items": "requested values; do not infer length from this schema"
+          }
+        }
+      }
+    }
+  },
+  {
+    "task_id": "x_e2b0821c063971d65c84",
+    "images": [
+      "images/im_e313ea2b75007ca2378a.png",
+      "images/im_61ce79656195bb55840e.png"
+    ],
+    "question": "Between these images, did physical A07 move, did its virtual reference follow, and is the second reference still registered?",
+    "fictional_rules": "A correctly registered virtual component matches the corresponding physical anchor within 5 cm, orientation within 5 degrees and size within 5%. Its reference offset is 5 cm toward the observer-facing panel surface. Cyan/amber translucent geometry is virtual, never evidence of physical installation.",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": {
+        "physical_component_moved": "boolean",
+        "virtual_component_followed": "boolean",
+        "second_view_registered": "boolean"
+      }
+    },
+    "timestamps_ms": [
+      0,
+      1000
+    ]
+  },
+  {
+    "task_id": "x_e067db900c3409919b1a",
+    "images": [
+      "images/im_401ca34adc04928d3343.png",
+      "images/im_4c43b65784c6e606c573.png"
+    ],
+    "question": "Did the physical module come apart, or did only the virtual reference separate into an exploded view?",
+    "fictional_rules": "",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": {
+        "physical_assembly_changed": "boolean",
+        "virtual_geometry_exploded": "boolean"
+      }
+    }
+  },
+  {
+    "task_id": "x_7736c42e21fd75622415",
+    "images": [
+      "images/im_401ca34adc04928d3343.png",
+      "images/im_cacbdba98dfe80795fc6.png"
+    ],
+    "question": "Is the virtual reference consistently placed at the physical front surface in both views? Inspect its depth and occlusion relative to the cabinet.",
+    "fictional_rules": "A correctly registered virtual component matches the corresponding physical anchor within 5 cm, orientation within 5 degrees and size within 5%. Its reference offset is 5 cm toward the observer-facing panel surface. Cyan/amber translucent geometry is virtual, never evidence of physical installation.",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": {
+        "consistent_front_surface_registration": "boolean",
+        "incorrect_view": "number"
+      }
+    }
+  },
+  {
+    "task_id": "x_1fdc4f2dd4c66ab23168",
+    "images": [
+      "images/im_ceb7e6b523a3356277a1.png"
+    ],
+    "question": "Which virtual reference matches its corresponding physical component orientation: A07, A08, both, or neither?",
+    "fictional_rules": "A correctly registered virtual component matches the corresponding physical anchor within 5 cm, orientation within 5 degrees and size within 5%. Its reference offset is 5 cm toward the observer-facing panel surface. Cyan/amber translucent geometry is virtual, never evidence of physical installation.",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": {
+        "matching_orientation": {
+          "type": "array",
+          "items": "string"
+        }
+      }
+    }
+  },
+  {
+    "task_id": "x_2a80d57c33b2edc9998e",
+    "images": [
+      "images/im_de5cf44432b046237359.png"
+    ],
+    "question": "Is the physical H07 source fully seated, despite the virtual reference at its socket?",
+    "fictional_rules": "The actual physical plug must seat within 3 cm of A07_J1. A cyan virtual plug does not count.",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": {
+        "physical_source_fully_seated": "boolean",
+        "virtual_reference_is_physical_installation": "boolean"
+      }
+    }
+  },
+  {
+    "task_id": "x_92531085999dc6be49ae",
+    "images": [
+      "images/im_01fcbf19bdaeaecf0b12.png",
+      "images/im_38891b945d4df58ee499.png"
+    ],
+    "question": "Does the second view add physical bracket/pin hardware, or only a transparent multi-part virtual assembly?",
+    "fictional_rules": "",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": {
+        "physical_installation_by_image": {
+          "type": "array",
+          "items": {
+            "TOP_BRACKET": "boolean",
+            "PIN_A": "boolean",
+            "PIN_B": "boolean"
+          }
+        },
+        "virtual_components_by_image": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "items": "requested values; do not infer length from this schema"
+          }
+        }
+      }
+    }
+  },
+  {
+    "task_id": "x_2ad61bceff4f6c58cb47",
+    "images": [
+      "images/im_9260f3ecc396cf3f0095.png",
+      "images/im_4f553129a80ee6c55684.png"
+    ],
+    "question": "Use the normal-light reference to identify illuminated physical indicators L01-L12 in the glare view. Do not count reflections on the polished console as extra lamps. Can bright lens color alone establish activation in image 2?",
+    "fictional_rules": "",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": {
+        "illuminated_physical_indicators": {
+          "type": "array",
+          "items": "string"
+        },
+        "bright_lens_color_alone_establishes_activation": "boolean",
+        "reflected_copies_are_extra_physical_lamps": "boolean",
+        "decisive_activation_evidence_image": "number"
+      }
+    }
+  },
+  {
+    "task_id": "x_463882849e5ab9f0db60",
+    "images": [
+      "images/im_b57223a842bbf650d2c1.png"
+    ],
+    "question": "Can the exact G2 reading be determined reliably from this defocused image?",
+    "fictional_rules": "",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": {
+        "classification": "string"
+      }
+    }
+  },
+  {
+    "task_id": "x_79a60d603aee25faf41b",
+    "images": [
+      "images/im_80825bcff98010ff6b70.png",
+      "images/im_1b8b8eee6b4b007268a6.png"
+    ],
+    "question": "Is A07 physically installed in both views, including behind the transparent inspection guard?",
+    "fictional_rules": "",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": {
+        "physical_installation_by_image": {
+          "type": "array",
+          "items": {
+            "A07": "boolean"
+          }
+        },
+        "virtual_components_by_image": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "items": "requested values; do not infer length from this schema"
+          }
+        }
+      }
+    }
+  },
+  {
+    "task_id": "x_3f58da0235d07ded211c",
+    "images": [
+      "images/im_5c20af28894e3672c93f.png"
+    ],
+    "question": "Can physical A07 installation be verified behind the opaque inspection guard?",
+    "fictional_rules": "",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": {
+        "classification": "string"
+      }
+    }
+  },
+  {
+    "task_id": "x_ca1521fa079fcd7227f4",
+    "images": [
+      "images/im_bb7eb1e74c38f845c518.png",
+      "images/im_6134da030b0cff572fbd.png"
+    ],
+    "question": "Compared with the reference board, identify U1 orientation changes, any missing U1 pin, C2 presence and any solder-like bridge joining U1 pads 3 and 4.",
+    "fictional_rules": "The circular case mark must match the reference-board orientation. U1 requires eight physical pins. Pad numbers are fixed board references. No metal bridge may join neighboring pads. Fictional geometry only; no electrical functionality is claimed.",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": {
+        "U1_orientation_changed": "boolean",
+        "missing_U1_pin_count": "number",
+        "C2_present": "boolean",
+        "bridge_between_pads_3_and_4": "boolean"
+      }
+    }
+  },
+  {
+    "task_id": "x_98a5d93edada2c661d0d",
+    "images": [
+      "images/im_39ec6685862243a9a4a5.png",
+      "images/im_95c3cb638e190a651523.png"
+    ],
+    "question": "Does the transparent U1 reference in the second image mean a physical IC has been installed?",
+    "fictional_rules": "",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": {
+        "physical_IC_present_by_image": {
+          "type": "array",
+          "items": "boolean"
+        },
+        "virtual_IC_present_by_image": {
+          "type": "array",
+          "items": "boolean"
+        }
+      }
+    }
+  },
+  {
+    "task_id": "x_5fea226da151d2259072",
+    "images": [
+      "images/im_bb7eb1e74c38f845c518.png",
+      "images/im_3d5ece1460951fa86803.png"
+    ],
+    "question": "Do both views show the same U1-U4 and C1-C4 component population despite the camera angle change?",
+    "fictional_rules": "",
+    "required_response_format": {
+      "type": "JSON object",
+      "fields": {
+        "same_component_population": "boolean",
+        "IC_count": "number",
+        "capacitor_count": "number"
+      }
+    }
+  }
+]

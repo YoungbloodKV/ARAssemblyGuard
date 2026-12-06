@@ -1,0 +1,27 @@
+{
+  "public_tasks": 128,
+  "public_images": 134,
+  "images_bytes": 280020826,
+  "stage_counts": {
+    "3": 4,
+    "4D": 14,
+    "6A": 12,
+    "6B": 16,
+    "6C": 12,
+    "6D": 20,
+    "6E": 32,
+    "AR4": 17,
+    "GEN": 1
+  },
+  "multi_image_tasks": 45,
+  "temporal_tasks": 8,
+  "AR_audited": {
+    "None": 110,
+    "True": 12,
+    "False": 6
+  },
+  "presentation_groups": 7,
+  "presentation_originals": 16,
+  "new_renders": 0,
+  "new_tasks": 0
+}

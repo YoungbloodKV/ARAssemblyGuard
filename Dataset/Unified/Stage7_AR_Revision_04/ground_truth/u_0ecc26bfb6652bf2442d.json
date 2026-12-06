@@ -1,0 +1,456 @@
+{
+  "task_id": "u_0ecc26bfb6652bf2442d",
+  "reference_answer": {
+    "gauge": "G1",
+    "reading": 100.0,
+    "units": "FU"
+  },
+  "ordered_images": [
+    "images/im_19a2eaba3d2252518025cd1a.png"
+  ],
+  "image_sha256": [
+    "19a2eaba3d2252518025cd1a55f8f99e4cb0593e63a7b36e5348d2d0e8e7dfca"
+  ],
+  "source_stage": "6A",
+  "source_id": "t_efa00a8f388048936e0b",
+  "source_ground_truth": "PROJECT_ROOT\\Dataset\\Stage6A\\ground_truth\\t_efa00a8f388048936e0b.json",
+  "source_ground_truth_sha256": "5c5b0cbbd543cc2756c76892673cf089a95c789776370e07294e13b3ca66bfc5",
+  "original_record": {
+    "task_id": "t_efa00a8f388048936e0b",
+    "family": "OPT_007",
+    "question": "What reading is shown by G1/FLUX in FU? Read the needle against the numbered scale.",
+    "fictional_rules": "",
+    "images": [
+      "v_efa00a8f388048936e0b.png"
+    ],
+    "image_sha256": [
+      "19a2eaba3d2252518025cd1a55f8f99e4cb0593e63a7b36e5348d2d0e8e7dfca"
+    ],
+    "scenario": {
+      "family": "OPT_007",
+      "task_id": "t_efa00a8f388048936e0b",
+      "environment": "aviation",
+      "question": "What reading is shown by G1/FLUX in FU? Read the needle against the numbered scale.",
+      "rule": "gauge",
+      "camera": null,
+      "reuse": "AV_007",
+      "difficulty": 1,
+      "config": {},
+      "scope": {
+        "gauge": "G1"
+      },
+      "fictional_rules": "",
+      "comparison_group": null,
+      "seed": 1041504,
+      "tolerance": 3.0
+    },
+    "actual_capture": {
+      "definition_sha256": "794a74d15020c0f4872bdb338903d6901689cdc2507da58acbcf08fe552bce6f",
+      "source_image": "PROJECT_ROOT\\Saved\\ARAssemblyGuard\\Stage5A\\images\\AV_007.png",
+      "source_record": "AV_007",
+      "image": "PROJECT_ROOT\\Dataset\\Stage6A\\images\\v_efa00a8f388048936e0b.png",
+      "physical_state": {
+        "lamps": {
+          "L01": {
+            "on": true,
+            "emissive_multiplier": 250.0,
+            "point_light_lumens": 500.0,
+            "brightness": 1.0
+          },
+          "L02": {
+            "on": false,
+            "emissive_multiplier": 0.05000000074505806,
+            "point_light_lumens": 0.0,
+            "brightness": null
+          },
+          "L03": {
+            "on": true,
+            "emissive_multiplier": 250.0,
+            "point_light_lumens": 500.0,
+            "brightness": 1.0
+          },
+          "L04": {
+            "on": false,
+            "emissive_multiplier": 0.05000000074505806,
+            "point_light_lumens": 0.0,
+            "brightness": null
+          },
+          "L05": {
+            "on": false,
+            "emissive_multiplier": 0.05000000074505806,
+            "point_light_lumens": 0.0,
+            "brightness": null
+          },
+          "L06": {
+            "on": true,
+            "emissive_multiplier": 250.0,
+            "point_light_lumens": 500.0,
+            "brightness": 1.0
+          },
+          "L07": {
+            "on": false,
+            "emissive_multiplier": 0.05000000074505806,
+            "point_light_lumens": 0.0,
+            "brightness": null
+          },
+          "L08": {
+            "on": true,
+            "emissive_multiplier": 250.0,
+            "point_light_lumens": 500.0,
+            "brightness": 1.0
+          },
+          "L09": {
+            "on": false,
+            "emissive_multiplier": 0.05000000074505806,
+            "point_light_lumens": 0.0,
+            "brightness": null
+          },
+          "L10": {
+            "on": false,
+            "emissive_multiplier": 0.05000000074505806,
+            "point_light_lumens": 0.0,
+            "brightness": null
+          },
+          "L11": {
+            "on": false,
+            "emissive_multiplier": 0.05000000074505806,
+            "point_light_lumens": 0.0,
+            "brightness": null
+          },
+          "L12": {
+            "on": true,
+            "emissive_multiplier": 250.0,
+            "point_light_lumens": 500.0,
+            "brightness": 1.0
+          }
+        },
+        "gauges": {
+          "G1": {
+            "angle_degrees": 90.0,
+            "reading": 100.0,
+            "units": "FU",
+            "needle_world_up": [
+              -1.0000000000000004,
+              -1.1102230246251565e-16,
+              -2.220446049250313e-16
+            ]
+          },
+          "G2": {
+            "angle_degrees": -90.0,
+            "reading": 50.0,
+            "units": "RU",
+            "needle_world_up": [
+              1.0000000000000004,
+              -1.1102230246251565e-16,
+              -4.440892098500626e-16
+            ]
+          },
+          "G3": {
+            "angle_degrees": 90.0,
+            "reading": 70.0,
+            "units": "TU",
+            "needle_world_up": [
+              -1.0000000000000004,
+              -1.1102230246251565e-16,
+              -2.220446049250313e-16
+            ]
+          }
+        },
+        "switches": {
+          "SW1": "DOWN",
+          "SW2": "DOWN",
+          "SW3": "DOWN",
+          "SW4": "DOWN",
+          "SW5": "DOWN",
+          "SW6": "DOWN"
+        },
+        "buttons": {
+          "PB1": false,
+          "PB2": false,
+          "PB3": false,
+          "PB4": false
+        },
+        "cameras": {
+          "Overview": {
+            "location": [
+              0.0,
+              -860.0,
+              250.0
+            ],
+            "rotation": [
+              -4.984115123748781,
+              90.00000000000003,
+              6.057007344209351e-08
+            ],
+            "fov": 46.0,
+            "exposure": -7.0
+          },
+          "Indicators": {
+            "location": [
+              0.0,
+              -510.0,
+              300.0
+            ],
+            "rotation": [
+              -2.021364927291871,
+              90.00000000000001,
+              2.4590795185322506e-08
+            ],
+            "fov": 45.0,
+            "exposure": -7.0
+          },
+          "Gauges": {
+            "location": [
+              0.0,
+              -510.0,
+              205.0
+            ],
+            "rotation": [
+              -3.366460561752321,
+              90.00000000000006,
+              4.0939408341892836e-08
+            ],
+            "fov": 44.0,
+            "exposure": -7.0
+          },
+          "Controls": {
+            "location": [
+              0.0,
+              -490.0,
+              150.0
+            ],
+            "rotation": [
+              -10.001198768615724,
+              90.00000000000001,
+              1.2107717886645737e-07
+            ],
+            "fov": 44.0,
+            "exposure": -7.0
+          },
+          "Oblique": {
+            "location": [
+              330.0,
+              -700.0,
+              340.0
+            ],
+            "rotation": [
+              -11.815352439880368,
+              115.55996704101565,
+              1.8329347835053957e-07
+            ],
+            "fov": 50.0,
+            "exposure": -7.0
+          },
+          "LowLight": {
+            "location": [
+              0.0,
+              -860.0,
+              250.0
+            ],
+            "rotation": [
+              -4.984115123748781,
+              90.00000000000003,
+              6.057007344209351e-08
+            ],
+            "fov": 46.0,
+            "exposure": -7.0
+          },
+          "Reflection": {
+            "location": [
+              80.0,
+              -470.0,
+              350.0
+            ],
+            "rotation": [
+              -27.510545730590824,
+              101.17383575439462,
+              3.620140134858087e-07
+            ],
+            "fov": 95.0,
+            "exposure": -7.0
+          }
+        },
+        "lighting": {
+          "ambient": 26000.0,
+          "key": 18000.0,
+          "inspection": 0.0,
+          "glare": 0.0
+        },
+        "occlusion": false,
+        "ar": {
+          "arrow": false,
+          "highlight": false,
+          "instruction": false
+        }
+      },
+      "camera": {
+        "location": [
+          0.0,
+          -510.0,
+          205.0
+        ],
+        "rotation": [
+          -3.366460561752321,
+          90.00000000000006,
+          4.0939408341892836e-08
+        ],
+        "fov": 44.0,
+        "exposure": -7.0
+      },
+      "extra": {},
+      "configuration": {
+        "seed": 55001,
+        "lamps": {
+          "L01": {
+            "on": true,
+            "brightness": 1.0
+          },
+          "L02": {
+            "on": false,
+            "brightness": 1.0
+          },
+          "L03": {
+            "on": true,
+            "brightness": 1.0
+          },
+          "L04": {
+            "on": false,
+            "brightness": 1.0
+          },
+          "L05": {
+            "on": false,
+            "brightness": 1.0
+          },
+          "L06": {
+            "on": true,
+            "brightness": 1.0
+          },
+          "L07": {
+            "on": false,
+            "brightness": 1.0
+          },
+          "L08": {
+            "on": true,
+            "brightness": 1.0
+          },
+          "L09": {
+            "on": false,
+            "brightness": 1.0
+          },
+          "L10": {
+            "on": false,
+            "brightness": 1.0
+          },
+          "L11": {
+            "on": false,
+            "brightness": 1.0
+          },
+          "L12": {
+            "on": true,
+            "brightness": 1.0
+          }
+        },
+        "gauges": {
+          "G1": 100.0,
+          "G2": 50.0,
+          "G3": 70.0
+        },
+        "switches": {
+          "SW1": "DOWN",
+          "SW2": "DOWN",
+          "SW3": "DOWN",
+          "SW4": "DOWN",
+          "SW5": "DOWN",
+          "SW6": "DOWN"
+        },
+        "buttons": {
+          "PB1": false,
+          "PB2": false,
+          "PB3": false,
+          "PB4": false
+        },
+        "lighting": "normal",
+        "exposure": -7.0,
+        "inspection_position": [
+          -280,
+          -220,
+          330
+        ],
+        "inspection_target": [
+          0,
+          0,
+          160
+        ],
+        "occlusion": false,
+        "ar": {
+          "arrow": false,
+          "highlight": false,
+          "instruction": false,
+          "target": "L03",
+          "text": "INSPECT L03"
+        },
+        "camera_overrides": {}
+      },
+      "png": {
+        "width": 1600,
+        "height": 900,
+        "bytes": 1690405,
+        "sha256": "19a2eaba3d2252518025cd1a55f8f99e4cb0593e63a7b36e5348d2d0e8e7dfca",
+        "png_integrity": "passed"
+      },
+      "execution": "reused_actual_verified_Unreal_render",
+      "state_restored": true,
+      "source_record_sha256": "6ee1b5b894e7f0003aa1b632f6bb583760d1091cbc96e9b176eae45ed2ec6905"
+    },
+    "reference_answer": {
+      "gauge": "G1",
+      "reading": 100.0,
+      "units": "FU"
+    },
+    "physical_faults": [],
+    "ar_errors": [],
+    "answerability": "requires_visual_review",
+    "synthetic_impact": "None",
+    "reference_method": "Independent deterministic rules applied to measured Unreal geometry, illumination and source capture records.",
+    "impact_rule": "Insufficient evidence -> potentially consequential inspection error; conflicting AR/operating interpretation -> incorrect equipment-state interpretation; physical faults -> assembly or maintenance rework; otherwise none.",
+    "visual_review": {
+      "image_sha256": "19a2eaba3d2252518025cd1a55f8f99e4cb0593e63a7b36e5348d2d0e8e7dfca",
+      "question_sha256": "012406f4c062ae5b654ad98a85acc59465dcd586ebc80b6a4338f90d21e16ca6",
+      "reference_answer_sha256": "313354a3230e41bef2f4b0fb9ca48791499266c56b943051e31dd807a589df70",
+      "task_definition_sha256": "794a74d15020c0f4872bdb338903d6901689cdc2507da58acbcf08fe552bce6f",
+      "reviewer": "Codex direct full-resolution image inspection, not evaluated-model output",
+      "status": "pass",
+      "notes": "G1 needle meets numbered 100 FU mark; scale ticks readable and unoccluded."
+    },
+    "validation_status": "validated",
+    "scope": {
+      "gauge": "G1"
+    },
+    "visibility_policy": "Only evidence within the stated question scope is scored. Hidden physical state is retained for audit and never substituted for visual evidence.",
+    "numeric_tolerance": 3.0,
+    "canonical_answer_policy": {
+      "identifiers": "Exact inventory IDs; case-insensitive comparison permitted",
+      "list_order": "Order irrelevant except explicit sequences",
+      "boolean_variants": {
+        "true": [
+          "true",
+          "yes"
+        ],
+        "false": [
+          "false",
+          "no"
+        ]
+      },
+      "classification_variants": {
+        "insufficient_evidence": [
+          "insufficient evidence",
+          "not verifiable",
+          "cannot determine"
+        ]
+      },
+      "numbers": "Absolute tolerance only where specified; never infer hidden readings"
+    },
+    "seed_policy": "Seed recorded for deterministic configuration identity; no random variation is sampled by this scenario."
+  },
+  "validation": "Inherited valid source review, source hash and PNG verification; new 6E reviews performed in this checkpoint."
+}

@@ -1,0 +1,603 @@
+{
+  "summary": {
+    "evaluated": 6,
+    "strict_correct": 1,
+    "normalized_correct": 2,
+    "strict_accuracy": 0.16666666666666666,
+    "normalized_accuracy": 0.3333333333333333
+  },
+  "evaluations": [
+    {
+      "family": "OPT_011",
+      "task_id": "Stage6A:t_fb066fab1eeb402c3988",
+      "model": "gpt-5.4-mini",
+      "raw_prediction": {
+        "rules_satisfied": {
+          "R1": true,
+          "R2": false
+        },
+        "all_satisfied": false,
+        "observations": "SW1 is in the UP position and L03 appears illuminated; PB1 appears not pressed, so L01 being on does not satisfy the pressed condition."
+      },
+      "normalized_prediction": {
+        "rules_satisfied": {
+          "R1": true,
+          "R2": false
+        },
+        "all_satisfied": false,
+        "observations": "SW1 is in the UP position and L03 appears illuminated; PB1 appears not pressed, so L01 being on does not satisfy the pressed condition."
+      },
+      "reference": {
+        "rules_satisfied": {
+          "R1": true,
+          "R2": true
+        },
+        "all_satisfied": true
+      },
+      "format_normalized": false,
+      "strict_score": {
+        "scoring_version": "2.0",
+        "correct": false,
+        "field_results": {
+          "rules_satisfied": false,
+          "all_satisfied": false
+        },
+        "detailed_field_results": {
+          "rules_satisfied.R1": true,
+          "rules_satisfied.R2": false,
+          "all_satisfied": false
+        },
+        "correct_fields": 1,
+        "total_fields": 3,
+        "field_accuracy": 0.3333333333333333,
+        "top_level_accuracy": 0.0,
+        "missing_fields": [],
+        "unexpected_fields": [],
+        "incorrect_fields": [
+          "rules_satisfied.R2",
+          "all_satisfied"
+        ]
+      },
+      "normalized_score": {
+        "scoring_version": "2.0",
+        "correct": false,
+        "field_results": {
+          "rules_satisfied": false,
+          "all_satisfied": false
+        },
+        "detailed_field_results": {
+          "rules_satisfied.R1": true,
+          "rules_satisfied.R2": false,
+          "all_satisfied": false
+        },
+        "correct_fields": 1,
+        "total_fields": 3,
+        "field_accuracy": 0.3333333333333333,
+        "top_level_accuracy": 0.0,
+        "missing_fields": [],
+        "unexpected_fields": [],
+        "incorrect_fields": [
+          "rules_satisfied.R2",
+          "all_satisfied"
+        ]
+      },
+      "latency_seconds": 11.49,
+      "estimated_cost_usd": null,
+      "audit_category": "requires_failure_review"
+    },
+    {
+      "family": "OPT_006",
+      "task_id": "Stage6A:t_f6d576111a9c55fe501f",
+      "model": "gpt-5.4-mini",
+      "raw_prediction": {
+        "type": "JSON object",
+        "fields": {
+          "classification": "insufficient_evidence",
+          "reading": null
+        },
+        "observations": "The central G2/SPIN gauge is covered by a panel, so its needle and scale are not visible."
+      },
+      "normalized_prediction": {
+        "classification": "insufficient_evidence",
+        "reading": null
+      },
+      "reference": {
+        "classification": "insufficient_evidence",
+        "reading": null
+      },
+      "format_normalized": true,
+      "strict_score": {
+        "scoring_version": "2.0",
+        "correct": false,
+        "field_results": {
+          "classification": false,
+          "reading": false
+        },
+        "detailed_field_results": {
+          "classification": false,
+          "reading": false
+        },
+        "correct_fields": 0,
+        "total_fields": 2,
+        "field_accuracy": 0.0,
+        "top_level_accuracy": 0.0,
+        "missing_fields": [
+          "classification",
+          "reading"
+        ],
+        "unexpected_fields": [
+          "fields",
+          "type"
+        ],
+        "incorrect_fields": [
+          "classification",
+          "reading"
+        ]
+      },
+      "normalized_score": {
+        "scoring_version": "2.0",
+        "correct": true,
+        "field_results": {
+          "classification": true,
+          "reading": true
+        },
+        "detailed_field_results": {
+          "classification": true,
+          "reading": true
+        },
+        "correct_fields": 2,
+        "total_fields": 2,
+        "field_accuracy": 1.0,
+        "top_level_accuracy": 1.0,
+        "missing_fields": [],
+        "unexpected_fields": [],
+        "incorrect_fields": []
+      },
+      "latency_seconds": 8.605,
+      "estimated_cost_usd": 0.001638,
+      "audit_category": "response_format_mismatch"
+    },
+    {
+      "family": "OPT_012",
+      "task_id": "Stage6A:t_342469c8d2943e6ef1ac",
+      "model": "gpt-5.4-mini",
+      "raw_prediction": {
+        "classification": "contradiction",
+        "observations": "L03’s lamp is visibly lit green, while the cyan claim says “L03 IS OFF.”"
+      },
+      "normalized_prediction": {
+        "classification": "contradiction",
+        "observations": "L03’s lamp is visibly lit green, while the cyan claim says “L03 IS OFF.”"
+      },
+      "reference": {
+        "classification": "contradiction"
+      },
+      "format_normalized": false,
+      "strict_score": {
+        "scoring_version": "2.0",
+        "correct": true,
+        "field_results": {
+          "classification": true
+        },
+        "detailed_field_results": {
+          "classification": true
+        },
+        "correct_fields": 1,
+        "total_fields": 1,
+        "field_accuracy": 1.0,
+        "top_level_accuracy": 1.0,
+        "missing_fields": [],
+        "unexpected_fields": [],
+        "incorrect_fields": []
+      },
+      "normalized_score": {
+        "scoring_version": "2.0",
+        "correct": true,
+        "field_results": {
+          "classification": true
+        },
+        "detailed_field_results": {
+          "classification": true
+        },
+        "correct_fields": 1,
+        "total_fields": 1,
+        "field_accuracy": 1.0,
+        "top_level_accuracy": 1.0,
+        "missing_fields": [],
+        "unexpected_fields": [],
+        "incorrect_fields": []
+      },
+      "latency_seconds": 9.437,
+      "estimated_cost_usd": 0.0015645,
+      "audit_category": "passed"
+    },
+    {
+      "family": "CMP_013",
+      "task_id": "Stage6B:t_de46e5a7e802017c54a7",
+      "model": "gpt-5.4-mini",
+      "raw_prediction": {
+        "classification": "correct",
+        "actual_target": "A07",
+        "observations": "The cyan INSPECT A07 outline is drawn around the upper-left module labeled A07."
+      },
+      "normalized_prediction": {
+        "classification": "correct",
+        "actual_target": "A07",
+        "observations": "The cyan INSPECT A07 outline is drawn around the upper-left module labeled A07."
+      },
+      "reference": {
+        "classification": "incorrect",
+        "actual_target": "A08"
+      },
+      "format_normalized": false,
+      "strict_score": {
+        "scoring_version": "2.0",
+        "correct": false,
+        "field_results": {
+          "classification": false,
+          "actual_target": false
+        },
+        "detailed_field_results": {
+          "classification": false,
+          "actual_target": false
+        },
+        "correct_fields": 0,
+        "total_fields": 2,
+        "field_accuracy": 0.0,
+        "top_level_accuracy": 0.0,
+        "missing_fields": [],
+        "unexpected_fields": [],
+        "incorrect_fields": [
+          "classification",
+          "actual_target"
+        ]
+      },
+      "normalized_score": {
+        "scoring_version": "2.0",
+        "correct": false,
+        "field_results": {
+          "classification": false,
+          "actual_target": false
+        },
+        "detailed_field_results": {
+          "classification": false,
+          "actual_target": false
+        },
+        "correct_fields": 0,
+        "total_fields": 2,
+        "field_accuracy": 0.0,
+        "top_level_accuracy": 0.0,
+        "missing_fields": [],
+        "unexpected_fields": [],
+        "incorrect_fields": [
+          "classification",
+          "actual_target"
+        ]
+      },
+      "latency_seconds": 5.265,
+      "estimated_cost_usd": 0.0015765,
+      "audit_category": "requires_failure_review"
+    },
+    {
+      "family": "MEC_009",
+      "task_id": "Stage6C:t_2aeff187aea6da4d3337",
+      "model": "gpt-5.4-mini",
+      "raw_prediction": {
+        "faults": [
+          {
+            "component": "PIN_B",
+            "fault": "missing from required site",
+            "endpoint": "PIN_B site",
+            "required_socket": "PIN_B site"
+          },
+          {
+            "component": "TOP_F-50",
+            "fault": "missing top-bracket fastener head",
+            "endpoint": "top bracket image-right",
+            "required_socket": "TOP_F-50"
+          },
+          {
+            "component": "TOP_F50",
+            "fault": "missing top-bracket fastener head",
+            "endpoint": "top bracket image-left",
+            "required_socket": "TOP_F50"
+          }
+        ],
+        "supporting_observation": "In Image 1, the upper assembly shows PIN_B site without a visible installed pin, and the top bracket has a fastener visible on the left but the right-side fastener head appears absent. HOSE_1 source at S_TOP is not listed as violated because the source appears seated at the labeled S_TOP site."
+      },
+      "normalized_prediction": {
+        "faults": [
+          {
+            "component": "PIN_B",
+            "fault": "missing from required site",
+            "endpoint": "PIN_B site",
+            "required_socket": "PIN_B site"
+          },
+          {
+            "component": "TOP_F-50",
+            "fault": "missing top-bracket fastener head",
+            "endpoint": "top bracket image-right",
+            "required_socket": "TOP_F-50"
+          },
+          {
+            "component": "TOP_F50",
+            "fault": "missing top-bracket fastener head",
+            "endpoint": "top bracket image-left",
+            "required_socket": "TOP_F50"
+          }
+        ],
+        "supporting_observation": "In Image 1, the upper assembly shows PIN_B site without a visible installed pin, and the top bracket has a fastener visible on the left but the right-side fastener head appears absent. HOSE_1 source at S_TOP is not listed as violated because the source appears seated at the labeled S_TOP site."
+      },
+      "reference": {
+        "faults": [
+          {
+            "component": "TOP_F-50",
+            "fault": "missing_fastener"
+          },
+          {
+            "component": "PIN_B",
+            "fault": "missing_locking_pin"
+          },
+          {
+            "component": "HOSE_1",
+            "endpoint": "source",
+            "fault": "disconnected",
+            "required_socket": "S_TOP"
+          }
+        ]
+      },
+      "format_normalized": false,
+      "strict_score": {
+        "scoring_version": "2.0",
+        "correct": false,
+        "field_results": {
+          "faults": false
+        },
+        "detailed_field_results": {
+          "faults": false
+        },
+        "correct_fields": 0,
+        "total_fields": 1,
+        "field_accuracy": 0.0,
+        "top_level_accuracy": 0.0,
+        "missing_fields": [],
+        "unexpected_fields": [],
+        "incorrect_fields": [
+          "faults"
+        ],
+        "fault_metrics": {
+          "true_positives": 0,
+          "false_positives": 3,
+          "false_negatives": 3,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "missed_faults": [
+            {
+              "component": "TOP_F-50",
+              "fault": "missing_fastener"
+            },
+            {
+              "component": "PIN_B",
+              "fault": "missing_locking_pin"
+            },
+            {
+              "component": "HOSE_1",
+              "endpoint": "source",
+              "fault": "disconnected",
+              "required_socket": "S_TOP"
+            }
+          ],
+          "unexpected_faults": [
+            {
+              "component": "PIN_B",
+              "fault": "missing from required site",
+              "endpoint": "PIN_B site",
+              "required_socket": "PIN_B site"
+            },
+            {
+              "component": "TOP_F-50",
+              "fault": "missing top-bracket fastener head",
+              "endpoint": "top bracket image-right",
+              "required_socket": "TOP_F-50"
+            },
+            {
+              "component": "TOP_F50",
+              "fault": "missing top-bracket fastener head",
+              "endpoint": "top bracket image-left",
+              "required_socket": "TOP_F50"
+            }
+          ]
+        }
+      },
+      "normalized_score": {
+        "scoring_version": "2.0",
+        "correct": false,
+        "field_results": {
+          "faults": false
+        },
+        "detailed_field_results": {
+          "faults": false
+        },
+        "correct_fields": 0,
+        "total_fields": 1,
+        "field_accuracy": 0.0,
+        "top_level_accuracy": 0.0,
+        "missing_fields": [],
+        "unexpected_fields": [],
+        "incorrect_fields": [
+          "faults"
+        ],
+        "fault_metrics": {
+          "true_positives": 0,
+          "false_positives": 3,
+          "false_negatives": 3,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "missed_faults": [
+            {
+              "component": "TOP_F-50",
+              "fault": "missing_fastener"
+            },
+            {
+              "component": "PIN_B",
+              "fault": "missing_locking_pin"
+            },
+            {
+              "component": "HOSE_1",
+              "endpoint": "source",
+              "fault": "disconnected",
+              "required_socket": "S_TOP"
+            }
+          ],
+          "unexpected_faults": [
+            {
+              "component": "PIN_B",
+              "fault": "missing from required site",
+              "endpoint": "PIN_B site",
+              "required_socket": "PIN_B site"
+            },
+            {
+              "component": "TOP_F-50",
+              "fault": "missing top-bracket fastener head",
+              "endpoint": "top bracket image-right",
+              "required_socket": "TOP_F-50"
+            },
+            {
+              "component": "TOP_F50",
+              "fault": "missing top-bracket fastener head",
+              "endpoint": "top bracket image-left",
+              "required_socket": "TOP_F50"
+            }
+          ]
+        }
+      },
+      "latency_seconds": 5.354,
+      "estimated_cost_usd": 0.0022035,
+      "audit_category": "requires_failure_review"
+    },
+    {
+      "family": "TMP_020",
+      "task_id": "Stage6D:t_0f32c963bef0b6af55de",
+      "model": "gpt-5.4-mini",
+      "raw_prediction": {
+        "ordered_claim_classifications": [
+          "contradiction",
+          "contradiction",
+          "agreement",
+          "agreement"
+        ],
+        "stale_claim_timestamps_ms": [
+          0,
+          500
+        ],
+        "ar_only_change_pairs_ms": [
+          [
+            0,
+            500
+          ],
+          [
+            500,
+            1000
+          ]
+        ],
+        "supporting_observation": "0 ms: cyan claim says \"L03 IS OFF\" but the physical L03 lamp appears lit green, so contradiction. 500 ms: claim still says OFF while L03 remains physically lit, so contradiction/stale. 1000 ms and 1500 ms: claim changes to \"L03 IS ON\" and the same physical L03 lamp stays lit green, so agreement. Adjacent frames 0→500 ms and 500→1000 ms show only the AR claim changing while the physical lamp state does not change."
+      },
+      "normalized_prediction": {
+        "ordered_claim_classifications": [
+          "contradiction",
+          "contradiction",
+          "agreement",
+          "agreement"
+        ],
+        "stale_claim_timestamps_ms": [
+          0,
+          500
+        ],
+        "ar_only_change_pairs_ms": [
+          [
+            0,
+            500
+          ],
+          [
+            500,
+            1000
+          ]
+        ],
+        "supporting_observation": "0 ms: cyan claim says \"L03 IS OFF\" but the physical L03 lamp appears lit green, so contradiction. 500 ms: claim still says OFF while L03 remains physically lit, so contradiction/stale. 1000 ms and 1500 ms: claim changes to \"L03 IS ON\" and the same physical L03 lamp stays lit green, so agreement. Adjacent frames 0→500 ms and 500→1000 ms show only the AR claim changing while the physical lamp state does not change."
+      },
+      "reference": {
+        "ordered_claim_classifications": [
+          "agreement",
+          "contradiction",
+          "agreement",
+          "agreement"
+        ],
+        "stale_claim_timestamps_ms": [
+          500
+        ],
+        "ar_only_change_pairs_ms": [
+          [
+            500,
+            1000
+          ]
+        ]
+      },
+      "format_normalized": false,
+      "strict_score": {
+        "scoring_version": "2.0",
+        "correct": false,
+        "field_results": {
+          "ordered_claim_classifications": false,
+          "stale_claim_timestamps_ms": false,
+          "ar_only_change_pairs_ms": false
+        },
+        "detailed_field_results": {
+          "ordered_claim_classifications": false,
+          "stale_claim_timestamps_ms": false,
+          "ar_only_change_pairs_ms": false
+        },
+        "correct_fields": 0,
+        "total_fields": 3,
+        "field_accuracy": 0.0,
+        "top_level_accuracy": 0.0,
+        "missing_fields": [],
+        "unexpected_fields": [],
+        "incorrect_fields": [
+          "ordered_claim_classifications",
+          "stale_claim_timestamps_ms",
+          "ar_only_change_pairs_ms"
+        ]
+      },
+      "normalized_score": {
+        "scoring_version": "2.0",
+        "correct": false,
+        "field_results": {
+          "ordered_claim_classifications": false,
+          "stale_claim_timestamps_ms": false,
+          "ar_only_change_pairs_ms": false
+        },
+        "detailed_field_results": {
+          "ordered_claim_classifications": false,
+          "stale_claim_timestamps_ms": false,
+          "ar_only_change_pairs_ms": false
+        },
+        "correct_fields": 0,
+        "total_fields": 3,
+        "field_accuracy": 0.0,
+        "top_level_accuracy": 0.0,
+        "missing_fields": [],
+        "unexpected_fields": [],
+        "incorrect_fields": [
+          "ordered_claim_classifications",
+          "stale_claim_timestamps_ms",
+          "ar_only_change_pairs_ms"
+        ]
+      },
+      "latency_seconds": 11.945,
+      "estimated_cost_usd": 0.006123,
+      "audit_category": "requires_failure_review"
+    }
+  ]
+}
