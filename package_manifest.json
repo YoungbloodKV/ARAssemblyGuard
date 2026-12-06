@@ -2499,8 +2499,8 @@
       "sha256": "06a88dc5cf14c749eb6a1593474ce1751f9f2cc81a3bcb7f3d3307bca82148e6"
     },
     "README.md": {
-      "bytes": 8202,
-      "sha256": "2f4820ab0dc08b45d17d2190fc634d2174e7add3ee2800a72eb0f7541d1082fb"
+      "bytes": 41870,
+      "sha256": "24ee4170a7b79fdb83247105d1c1443ff27f9723a09d344b8f70943f6eba5ab4"
     },
     "Reports/application_tests_04.json": {
       "bytes": 386,
@@ -3797,7 +3797,63 @@
     "Reports/local_inference_fix_20261207.json": {
       "bytes": 1378,
       "sha256": "1aafc80d4dba3cf77e06885f0fff3826247d4319e6b638c4186114631c84f7d7"
+    },
+    "Documentation/VISUAL_TASK_CATALOG.md": {
+      "bytes": 68594,
+      "sha256": "189b5b71319a22e0e0cb29e731b992682a38d8729f7d42ccc31fcd86c14b58d0"
+    },
+    "Documentation/SHOWCASE_FINDINGS.md": {
+      "bytes": 13335,
+      "sha256": "0a2bd29893cf8331e36d28339f95b97bcc39773c743f58c629e4e65f5ede5891"
+    },
+    "Documentation/showcase_inventory.json": {
+      "bytes": 23461,
+      "sha256": "e4700c1194c2ba750ddebdb86763791fd8f02a71ff28a7d062099297d72d80eb"
+    },
+    "Documentation/showcase_selected_results.json": {
+      "bytes": 18342,
+      "sha256": "239cd9256ce34504b8ed3097f1033f887202a8cf2323e085ec9a807f5c77eba6"
+    },
+    "Documentation/images/studio-explore.jpg": {
+      "bytes": 62249,
+      "sha256": "52f388a649656a72b7d92db16c600a054e8e73864c54d2059aa2e31cfc1511db"
+    },
+    "Documentation/images/studio-factory-preview.jpg": {
+      "bytes": 131261,
+      "sha256": "76362347b47215f75bd4322412614efc4ff1764c3e519d8d9dd245c0f4b05183"
+    },
+    "Documentation/images/studio-history.jpg": {
+      "bytes": 50311,
+      "sha256": "29d185aee5a65830850b011386297ac7c13646aa0aef7276d2ef0dd780a2be74"
+    },
+    "Documentation/images/studio-home.jpg": {
+      "bytes": 187328,
+      "sha256": "cc3986f08542ff9c806bb8401e1db030c4836e427bd7b7deacc620449ec0bdcc"
+    },
+    "Documentation/images/studio-judge-authorization.jpg": {
+      "bytes": 48633,
+      "sha256": "bb146d2896ddd2d97e876f9bb33666aeaabaac2515fc4f890220a6578c9dc628"
+    },
+    "Documentation/images/studio-task-results.jpg": {
+      "bytes": 226932,
+      "sha256": "434850e9e24fa3639c7ba7e7c2b62fb00bbf48c82324e0dce34f7a5cb83347c8"
+    },
+    "Documentation/images/studio-validation.jpg": {
+      "bytes": 45620,
+      "sha256": "c13a5167d6a08aee09aefff09323835169ca43c28c31fbfc7e54ba6abed83550"
+    },
+    "Documentation/images/provenance.json": {
+      "bytes": 2588,
+      "sha256": "a510af569ccbf5780c3923e7988d82a00f6a618b576fbc0e2b4d2baa1a357cea"
+    },
+    "Reports/readme_verification_20261207.json": {
+      "bytes": 1054,
+      "sha256": "f08c053868be6976ee89550ad2cc1d6b4fc07dba36a88fd178472d3611a61ea3"
     }
   },
-  "deployment_hotfix": "2026-12-07; sealed revision 04 ZIPs unchanged"
+  "deployment_hotfix": "2026-12-07; sealed revision 04 ZIPs unchanged",
+  "documentation_update": {
+    "date": "2026-12-07",
+    "scope": "README showcase and library references; sealed archives and benchmark evidence unchanged"
+  }
 }

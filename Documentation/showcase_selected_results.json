@@ -1,0 +1,619 @@
+[
+  {
+    "run_id": "435a35f06e0b48cd81e457456767966d",
+    "timestamp": "2026-12-06T17:06:50.949924+00:00",
+    "model_id": "gemini:gemini-3.8-flash",
+    "task_id": "u_72ca72f69441f8661811",
+    "status": "completed",
+    "prediction": {
+      "illuminated": [
+        "L01",
+        "L03",
+        "L06",
+        "L08",
+        "L12"
+      ],
+      "observations": "Lamps L01 (red), L03 (green), L06 (amber), L08 (blue), and L12 (white) display bright internal glow and visible light emission/radiance halos against the panel, while the others remain unlit."
+    },
+    "reference": {
+      "illuminated": [
+        "L01",
+        "L03",
+        "L06",
+        "L08",
+        "L12"
+      ]
+    },
+    "diagnostics": {
+      "scoring_version": "studio-additive-1",
+      "strict": {
+        "scoring_version": "2.0",
+        "correct": true,
+        "field_results": {
+          "illuminated": true
+        },
+        "detailed_field_results": {
+          "illuminated": true
+        },
+        "correct_fields": 1,
+        "total_fields": 1,
+        "field_accuracy": 1.0,
+        "top_level_accuracy": 1.0,
+        "missing_fields": [],
+        "unexpected_fields": [],
+        "incorrect_fields": []
+      },
+      "normalized": {
+        "scoring_version": "2.0",
+        "correct": true,
+        "field_results": {
+          "illuminated": true
+        },
+        "detailed_field_results": {
+          "illuminated": true
+        },
+        "correct_fields": 1,
+        "total_fields": 1,
+        "field_accuracy": 1.0,
+        "top_level_accuracy": 1.0,
+        "missing_fields": [],
+        "unexpected_fields": [],
+        "incorrect_fields": []
+      },
+      "format_normalized": false,
+      "classification": "passed",
+      "review_note": "Automatic mismatch classification does not diagnose visual perception or image answerability."
+    },
+    "latency_seconds": 7.96,
+    "estimated_cost_usd": 0.002163,
+    "evidence_sha256": "11a181e5f0351556f165167730898d9e1e89e68bdc8af832c4167c6c259edc3d"
+  },
+  {
+    "run_id": "7668cb049d144ed9bbc86c3c78fc0e07",
+    "timestamp": "2026-12-06T17:11:57.804254+00:00",
+    "model_id": "openai:gpt-5.4-mini",
+    "task_id": "x_3a6382339f760a6c16ae",
+    "status": "completed",
+    "prediction": {
+      "views": [
+        {
+          "AR_present": true,
+          "components": [
+            {
+              "component": "A07",
+              "classification": "virtual",
+              "errors": []
+            }
+          ]
+        }
+      ],
+      "observations": "The cyan translucent A07 overlay is present in both views. In image 1 it is aligned over the physical A07 bay, but in image 2 it is shifted right and overlaps A08 instead, indicating drift during the viewpoint change."
+    },
+    "reference": {
+      "views": [
+        {
+          "AR_present": true,
+          "components": [
+            {
+              "component": "A07",
+              "classification": "correct",
+              "errors": []
+            }
+          ]
+        },
+        {
+          "AR_present": true,
+          "components": [
+            {
+              "component": "A07",
+              "classification": "incorrect",
+              "errors": [
+                "position"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "diagnostics": {
+      "scoring_version": "studio-additive-1",
+      "strict": {
+        "scoring_version": "2.0",
+        "correct": false,
+        "field_results": {
+          "views": false
+        },
+        "detailed_field_results": {
+          "views": false
+        },
+        "correct_fields": 0,
+        "total_fields": 1,
+        "field_accuracy": 0.0,
+        "top_level_accuracy": 0.0,
+        "missing_fields": [],
+        "unexpected_fields": [],
+        "incorrect_fields": [
+          "views"
+        ]
+      },
+      "normalized": {
+        "scoring_version": "2.0",
+        "correct": false,
+        "field_results": {
+          "views": false
+        },
+        "detailed_field_results": {
+          "views": false
+        },
+        "correct_fields": 0,
+        "total_fields": 1,
+        "field_accuracy": 0.0,
+        "top_level_accuracy": 0.0,
+        "missing_fields": [],
+        "unexpected_fields": [],
+        "incorrect_fields": [
+          "views"
+        ]
+      },
+      "format_normalized": false,
+      "classification": "answer_mismatch_requires_review",
+      "review_note": "Automatic mismatch classification does not diagnose visual perception or image answerability."
+    },
+    "latency_seconds": 7.182,
+    "estimated_cost_usd": 0.00318375,
+    "evidence_sha256": "98241ca63809ede2fa26dbbcdf02a2aa53df161a7f3dfe23c2ff51fc607d7641"
+  },
+  {
+    "run_id": "0b922d43f7604b0396d60710395d7eb1",
+    "timestamp": "2026-12-06T17:12:55.206776+00:00",
+    "model_id": "openai:gpt-5.4-mini",
+    "task_id": "x_92d3b2cfc9a05cdc1d2b",
+    "status": "completed",
+    "prediction": {
+      "physical_installation_by_image": [
+        {
+          "A07": false
+        },
+        {
+          "A07": false
+        }
+      ],
+      "virtual_components_by_image": [
+        [
+          "A07"
+        ],
+        [
+          "A07"
+        ]
+      ],
+      "observations": "Image 2 shows a cyan translucent overlay labeled VIRTUAL A07, which is virtual geometry. No distinct physical A07 module is visible in either image."
+    },
+    "reference": {
+      "physical_installation_by_image": [
+        {
+          "A07": false
+        },
+        {
+          "A07": false
+        }
+      ],
+      "virtual_components_by_image": [
+        [],
+        [
+          "A07"
+        ]
+      ]
+    },
+    "diagnostics": {
+      "scoring_version": "studio-additive-1",
+      "strict": {
+        "scoring_version": "2.0",
+        "correct": false,
+        "field_results": {
+          "physical_installation_by_image": true,
+          "virtual_components_by_image": false
+        },
+        "detailed_field_results": {
+          "physical_installation_by_image": true,
+          "virtual_components_by_image": false
+        },
+        "correct_fields": 1,
+        "total_fields": 2,
+        "field_accuracy": 0.5,
+        "top_level_accuracy": 0.5,
+        "missing_fields": [],
+        "unexpected_fields": [],
+        "incorrect_fields": [
+          "virtual_components_by_image"
+        ]
+      },
+      "normalized": {
+        "scoring_version": "2.0",
+        "correct": false,
+        "field_results": {
+          "physical_installation_by_image": true,
+          "virtual_components_by_image": false
+        },
+        "detailed_field_results": {
+          "physical_installation_by_image": true,
+          "virtual_components_by_image": false
+        },
+        "correct_fields": 1,
+        "total_fields": 2,
+        "field_accuracy": 0.5,
+        "top_level_accuracy": 0.5,
+        "missing_fields": [],
+        "unexpected_fields": [],
+        "incorrect_fields": [
+          "virtual_components_by_image"
+        ]
+      },
+      "format_normalized": false,
+      "classification": "answer_mismatch_requires_review",
+      "review_note": "Automatic mismatch classification does not diagnose visual perception or image answerability."
+    },
+    "latency_seconds": 8.481,
+    "estimated_cost_usd": 0.0031305,
+    "evidence_sha256": "27f1cc305b5ba10cb19f2d0ba19de1fffa0e394c2724cd283c0bbce363d4add5"
+  },
+  {
+    "run_id": "8c4b33a7af0a403ba78eba4160b4cc20",
+    "timestamp": "2026-12-06T17:10:56.288646+00:00",
+    "model_id": "gemini:gemini-3.8-flash",
+    "task_id": "x_ca1521fa079fcd7227f4",
+    "status": "completed",
+    "prediction": {
+      "U1_orientation_changed": true,
+      "missing_U1_pin_count": 1,
+      "C2_present": false,
+      "bridge_between_pads_3_and_4": false,
+      "observations": "In Image 2, the circular case dot on U1 has moved from top-right to bottom-left, indicating an orientation change. Pin 7 on U1 is missing (leaving an empty pad), capacitor C2 is absent from its position, and no solder bridge is present between pads 3 and 4."
+    },
+    "reference": {
+      "U1_orientation_changed": true,
+      "missing_U1_pin_count": 1,
+      "C2_present": false,
+      "bridge_between_pads_3_and_4": true
+    },
+    "diagnostics": {
+      "scoring_version": "studio-additive-1",
+      "strict": {
+        "scoring_version": "2.0",
+        "correct": false,
+        "field_results": {
+          "U1_orientation_changed": true,
+          "missing_U1_pin_count": true,
+          "C2_present": true,
+          "bridge_between_pads_3_and_4": false
+        },
+        "detailed_field_results": {
+          "U1_orientation_changed": true,
+          "missing_U1_pin_count": true,
+          "C2_present": true,
+          "bridge_between_pads_3_and_4": false
+        },
+        "correct_fields": 3,
+        "total_fields": 4,
+        "field_accuracy": 0.75,
+        "top_level_accuracy": 0.75,
+        "missing_fields": [],
+        "unexpected_fields": [],
+        "incorrect_fields": [
+          "bridge_between_pads_3_and_4"
+        ]
+      },
+      "normalized": {
+        "scoring_version": "2.0",
+        "correct": false,
+        "field_results": {
+          "U1_orientation_changed": true,
+          "missing_U1_pin_count": true,
+          "C2_present": true,
+          "bridge_between_pads_3_and_4": false
+        },
+        "detailed_field_results": {
+          "U1_orientation_changed": true,
+          "missing_U1_pin_count": true,
+          "C2_present": true,
+          "bridge_between_pads_3_and_4": false
+        },
+        "correct_fields": 3,
+        "total_fields": 4,
+        "field_accuracy": 0.75,
+        "top_level_accuracy": 0.75,
+        "missing_fields": [],
+        "unexpected_fields": [],
+        "incorrect_fields": [
+          "bridge_between_pads_3_and_4"
+        ]
+      },
+      "format_normalized": false,
+      "classification": "answer_mismatch_requires_review",
+      "review_note": "Automatic mismatch classification does not diagnose visual perception or image answerability."
+    },
+    "latency_seconds": 14.808,
+    "estimated_cost_usd": 0.00505725,
+    "evidence_sha256": "5f2ac54481fba809c4608315714a72573ec16bdbe8e4e4c8139f337860cf790c"
+  },
+  {
+    "run_id": "0a08bb8e6324437d8fabb3d0b9fa3a9c",
+    "timestamp": "2026-12-06T17:20:42.423428+00:00",
+    "model_id": "openai:gpt-5.4-mini",
+    "task_id": "u_41f038e9757c8902db23",
+    "status": "completed",
+    "prediction": {
+      "samples": [
+        {
+          "SW1": "UP",
+          "SW2": "DOWN",
+          "PB1_pressed": false,
+          "L01_on": false,
+          "L03_on": false,
+          "R1_satisfied": true,
+          "R2_satisfied": true
+        },
+        {
+          "SW1": "UP",
+          "SW2": "DOWN",
+          "PB1_pressed": true,
+          "L01_on": true,
+          "L03_on": true,
+          "R1_satisfied": false,
+          "R2_satisfied": true
+        },
+        {
+          "SW1": "UP",
+          "SW2": "DOWN",
+          "PB1_pressed": true,
+          "L01_on": true,
+          "L03_on": true,
+          "R1_satisfied": true,
+          "R2_satisfied": true
+        },
+        {
+          "SW1": "DOWN",
+          "SW2": "UP",
+          "PB1_pressed": false,
+          "L01_on": false,
+          "L03_on": true,
+          "R1_satisfied": false,
+          "R2_satisfied": true
+        }
+      ],
+      "observations": "SW1 changes from UP to DOWN at the last sample while SW2 changes from DOWN to UP; PB1 appears recessed/pressed only at 500 ms and 1000 ms, and L01 is lit only during those pressed samples."
+    },
+    "reference": {
+      "samples": [
+        {
+          "SW1": "DOWN",
+          "SW2": "DOWN",
+          "PB1_pressed": false,
+          "L01_on": false,
+          "L03_on": false,
+          "R1_satisfied": true,
+          "R2_satisfied": true
+        },
+        {
+          "SW1": "UP",
+          "SW2": "DOWN",
+          "PB1_pressed": true,
+          "L01_on": true,
+          "L03_on": true,
+          "R1_satisfied": true,
+          "R2_satisfied": true
+        },
+        {
+          "SW1": "UP",
+          "SW2": "DOWN",
+          "PB1_pressed": true,
+          "L01_on": true,
+          "L03_on": true,
+          "R1_satisfied": true,
+          "R2_satisfied": true
+        },
+        {
+          "SW1": "DOWN",
+          "SW2": "UP",
+          "PB1_pressed": false,
+          "L01_on": false,
+          "L03_on": true,
+          "R1_satisfied": false,
+          "R2_satisfied": true
+        }
+      ]
+    },
+    "diagnostics": {
+      "scoring_version": "studio-additive-1",
+      "strict": {
+        "scoring_version": "2.0",
+        "correct": false,
+        "field_results": {
+          "samples": false
+        },
+        "detailed_field_results": {
+          "samples": false
+        },
+        "correct_fields": 0,
+        "total_fields": 1,
+        "field_accuracy": 0.0,
+        "top_level_accuracy": 0.0,
+        "missing_fields": [],
+        "unexpected_fields": [],
+        "incorrect_fields": [
+          "samples"
+        ]
+      },
+      "normalized": {
+        "scoring_version": "2.0",
+        "correct": false,
+        "field_results": {
+          "samples": false
+        },
+        "detailed_field_results": {
+          "samples": false
+        },
+        "correct_fields": 0,
+        "total_fields": 1,
+        "field_accuracy": 0.0,
+        "top_level_accuracy": 0.0,
+        "missing_fields": [],
+        "unexpected_fields": [],
+        "incorrect_fields": [
+          "samples"
+        ]
+      },
+      "format_normalized": false,
+      "classification": "answer_mismatch_requires_review",
+      "review_note": "Automatic mismatch classification does not diagnose visual perception or image answerability."
+    },
+    "latency_seconds": 14.196,
+    "estimated_cost_usd": 0.00647325,
+    "evidence_sha256": "7e27f0968e97686fd5ca0d02c821989d4d27facc230048aea34d7d44696f8db3"
+  },
+  {
+    "run_id": "0181ef7e525e4942b145813d2bf8c648",
+    "timestamp": "2026-12-06T17:19:24.659792+00:00",
+    "model_id": "openai:gpt-5.4-mini",
+    "task_id": "u_69ab0f803d369fe3b3e2",
+    "status": "completed",
+    "prediction": {
+      "observed_states": {
+        "L02": [
+          true,
+          false,
+          true,
+          false
+        ],
+        "L03": [
+          false,
+          false,
+          true,
+          true
+        ],
+        "L04": [
+          false,
+          true,
+          false,
+          true
+        ]
+      },
+      "transition_timestamps_ms": {
+        "L02": [
+          500,
+          1000
+        ],
+        "L03": [
+          1000
+        ],
+        "L04": [
+          500,
+          1000,
+          1500
+        ]
+      },
+      "exact_continuous_frequency": "insufficient_evidence",
+      "observations": "L02 changes yellow\u2192off\u2192yellow\u2192off across the four samples; L03 is off in the first two samples then on in the last two; L04 is off at 0 ms, on at 500 ms, off at 1000 ms, and on again at 1500 ms."
+    },
+    "reference": {
+      "observed_states": {
+        "L02": [
+          true,
+          false,
+          true,
+          false
+        ],
+        "L03": [
+          false,
+          false,
+          true,
+          true
+        ],
+        "L04": [
+          false,
+          true,
+          false,
+          true
+        ]
+      },
+      "transition_timestamps_ms": {
+        "L02": [
+          500,
+          1000,
+          1500
+        ],
+        "L03": [
+          1000
+        ],
+        "L04": [
+          500,
+          1000,
+          1500
+        ]
+      },
+      "exact_continuous_frequency": "insufficient_evidence"
+    },
+    "diagnostics": {
+      "scoring_version": "studio-additive-1",
+      "strict": {
+        "scoring_version": "2.0",
+        "correct": false,
+        "field_results": {
+          "observed_states": true,
+          "transition_timestamps_ms": false,
+          "exact_continuous_frequency": true
+        },
+        "detailed_field_results": {
+          "observed_states.L02": true,
+          "observed_states.L03": true,
+          "observed_states.L04": true,
+          "transition_timestamps_ms.L02": false,
+          "transition_timestamps_ms.L03": true,
+          "transition_timestamps_ms.L04": true,
+          "exact_continuous_frequency": true
+        },
+        "correct_fields": 6,
+        "total_fields": 7,
+        "field_accuracy": 0.8571428571428571,
+        "top_level_accuracy": 0.6666666666666666,
+        "missing_fields": [],
+        "unexpected_fields": [],
+        "incorrect_fields": [
+          "transition_timestamps_ms.L02"
+        ]
+      },
+      "normalized": {
+        "scoring_version": "2.0",
+        "correct": false,
+        "field_results": {
+          "observed_states": true,
+          "transition_timestamps_ms": false,
+          "exact_continuous_frequency": true
+        },
+        "detailed_field_results": {
+          "observed_states.L02": true,
+          "observed_states.L03": true,
+          "observed_states.L04": true,
+          "transition_timestamps_ms.L02": false,
+          "transition_timestamps_ms.L03": true,
+          "transition_timestamps_ms.L04": true,
+          "exact_continuous_frequency": true
+        },
+        "correct_fields": 6,
+        "total_fields": 7,
+        "field_accuracy": 0.8571428571428571,
+        "top_level_accuracy": 0.6666666666666666,
+        "missing_fields": [],
+        "unexpected_fields": [],
+        "incorrect_fields": [
+          "transition_timestamps_ms.L02"
+        ]
+      },
+      "format_normalized": false,
+      "classification": "answer_mismatch_requires_review",
+      "review_note": "Automatic mismatch classification does not diagnose visual perception or image answerability."
+    },
+    "latency_seconds": 21.418,
+    "estimated_cost_usd": 0.006036,
+    "evidence_sha256": "b8bcc81fe1d56e8745e7ea99ea5c4b6a64c4e7b904d642547b11ba05b3da15b4"
+  }
+]

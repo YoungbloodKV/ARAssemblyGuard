@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-07",
+  "public_tasks": 128,
+  "original_images": 134,
+  "relative_links_checked": 224,
+  "broken_links": [],
+  "protected_dataset_presentation_evidence_files_verified": 305,
+  "credential_value_scan": "passed",
+  "private_workstation_path_scan": "passed",
+  "new_unreal_renders": 0,
+  "new_paid_requests": 0,
+  "hosted_validation": {
+    "passed": 282,
+    "failed": 0
+  },
+  "documentation_files": [
+    "README.md",
+    "Documentation/VISUAL_TASK_CATALOG.md",
+    "Documentation/SHOWCASE_FINDINGS.md",
+    "Documentation/showcase_inventory.json",
+    "Documentation/showcase_selected_results.json",
+    "Documentation/images/studio-explore.jpg",
+    "Documentation/images/studio-factory-preview.jpg",
+    "Documentation/images/studio-history.jpg",
+    "Documentation/images/studio-home.jpg",
+    "Documentation/images/studio-judge-authorization.jpg",
+    "Documentation/images/studio-task-results.jpg",
+    "Documentation/images/studio-validation.jpg",
+    "Documentation/images/provenance.json"
+  ]
+}

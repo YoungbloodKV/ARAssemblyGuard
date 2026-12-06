@@ -1,0 +1,46 @@
+{
+  "snapshot": "2026-12-07",
+  "benchmark_images": "Relative links to unchanged original permitted library evidence; hashes in showcase_inventory.json. No new renders or AI image edits.",
+  "screenshots": {
+    "studio-explore.jpg": {
+      "source": "https://arassemblyguard.34.47.220.44.sslip.io",
+      "method": "Actual browser screenshot; no token entered; recorded results labeled; factory preview not execution",
+      "sha256": "52f388a649656a72b7d92db16c600a054e8e73864c54d2059aa2e31cfc1511db"
+    },
+    "studio-factory-preview.jpg": {
+      "source": "https://arassemblyguard.34.47.220.44.sslip.io",
+      "method": "Actual browser screenshot; no token entered; recorded results labeled; factory preview not execution",
+      "sha256": "76362347b47215f75bd4322412614efc4ff1764c3e519d8d9dd245c0f4b05183"
+    },
+    "studio-history.jpg": {
+      "source": "https://arassemblyguard.34.47.220.44.sslip.io",
+      "method": "Actual browser screenshot; no token entered; recorded results labeled; factory preview not execution",
+      "sha256": "29d185aee5a65830850b011386297ac7c13646aa0aef7276d2ef0dd780a2be74"
+    },
+    "studio-home.jpg": {
+      "source": "https://arassemblyguard.34.47.220.44.sslip.io",
+      "method": "Actual browser screenshot; no token entered; recorded results labeled; factory preview not execution",
+      "sha256": "cc3986f08542ff9c806bb8401e1db030c4836e427bd7b7deacc620449ec0bdcc"
+    },
+    "studio-judge-authorization.jpg": {
+      "source": "https://arassemblyguard.34.47.220.44.sslip.io",
+      "method": "Actual browser screenshot; no token entered; recorded results labeled; factory preview not execution",
+      "sha256": "bb146d2896ddd2d97e876f9bb33666aeaabaac2515fc4f890220a6578c9dc628"
+    },
+    "studio-task-results.jpg": {
+      "source": "https://arassemblyguard.34.47.220.44.sslip.io",
+      "method": "Actual browser screenshot; no token entered; recorded results labeled; factory preview not execution",
+      "sha256": "434850e9e24fa3639c7ba7e7c2b62fb00bbf48c82324e0dce34f7a5cb83347c8"
+    },
+    "studio-validation.jpg": {
+      "source": "https://arassemblyguard.34.47.220.44.sslip.io",
+      "method": "Actual browser screenshot; no token entered; recorded results labeled; factory preview not execution",
+      "sha256": "c13a5167d6a08aee09aefff09323835169ca43c28c31fbfc7e54ba6abed83550"
+    }
+  },
+  "missing_visuals": [
+    "No newly captured Unreal editor UI",
+    "No staged live-inference progress or paid-confirmation screenshot",
+    "Demo video URL pending owner upload"
+  ]
+}
