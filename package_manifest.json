@@ -75,8 +75,8 @@
       "sha256": "dceaf8f06d027eebf68de78022169d17e13196da6929e080f830d0186950eff8"
     },
     "Backend/public_budget.py": {
-      "bytes": 2153,
-      "sha256": "87da865238cf0b5eba82b1d0bc3673edf97a8adaed5b6e6e0798c585c75754b0"
+      "bytes": 2430,
+      "sha256": "459892f6c4309bd28b8fcaaed7c490582effb8200d97fbf194de28855383a1dc"
     },
     "Backend/scoring.py": {
       "bytes": 9191,
@@ -99,8 +99,8 @@
       "sha256": "c2cf850c60152f25a4d492e6120f213dee7f00ba115cfe929c186af83efc08c4"
     },
     "Backend/test_delivery.py": {
-      "bytes": 3044,
-      "sha256": "716da5813713049c8ad18d26fa22277d11df0ca6c81fd7390aed8405e4bfb58a"
+      "bytes": 3970,
+      "sha256": "3b316fd69b4f3928f80c324c20b3d6fe959f15684b3e50ab46ab5830abdb3c5c"
     },
     "Backend/test_deployment.py": {
       "bytes": 1924,
@@ -1416,7 +1416,7 @@
     },
     "Frontend/studio/dist/index.html": {
       "bytes": 629,
-      "sha256": "affdfb79b7865e7a020f5af824fd68f8f72ea993fa9fbbf3f243906322a1e30e"
+      "sha256": "b32521fe4ca1e3fab92cb03ef571bd8c5c038e307e71fc1f505a401a38cb9f0d"
     },
     "Frontend/studio/dist/thumbnail_manifest.json": {
       "bytes": 58662,
@@ -2395,8 +2395,8 @@
       "sha256": "f0a3f79480dc39c441c03ca2725b7de24b65d458d080927fd21ae11679258388"
     },
     "Frontend/studio/src/TaskWorkspace.tsx": {
-      "bytes": 10403,
-      "sha256": "f3f7bce967b74bd013ed26bfe44864f91f83b7b3d342ebd5dff835ff9489e661"
+      "bytes": 10870,
+      "sha256": "87c25cdb8f01f4df0f7cae288fce43cf260a795efd545dadb7124c71b31a4b4e"
     },
     "Frontend/studio/tests/browsing.test.ts": {
       "bytes": 2333,
@@ -2499,8 +2499,8 @@
       "sha256": "06a88dc5cf14c749eb6a1593474ce1751f9f2cc81a3bcb7f3d3307bca82148e6"
     },
     "README.md": {
-      "bytes": 8114,
-      "sha256": "988fe47aaf4d993fec20761382693a12a6f7cf15ce5b89fffe8d135a523ae3b7"
+      "bytes": 8202,
+      "sha256": "2f4820ab0dc08b45d17d2190fc634d2174e7add3ee2800a72eb0f7541d1082fb"
     },
     "Reports/application_tests_04.json": {
       "bytes": 386,
@@ -3777,6 +3777,19 @@
     "VALIDATE.bat": {
       "bytes": 229,
       "sha256": "11e995c756f763e047ce7aac757509cf11c6afe0c5fa565ecc4ae1e6845e8119"
+    },
+    "Frontend/studio/dist/assets/index-Bm7ef94X.js": {
+      "bytes": 269396,
+      "sha256": "dd3236681472f657790a30487b578e21e32eadf3ec8ce3fac0d1db79f0c5fbab"
+    },
+    "Reports/live_deployment_20261207.json": {
+      "bytes": 1616,
+      "sha256": "ba5870e49953ff8e50ba3332d1cfcb64cadc5d86b27aee9db65d7665c978e32f"
+    },
+    "Documentation/LIVE_DEPLOYMENT_20261207.md": {
+      "bytes": 2835,
+      "sha256": "941aa47d0d7efe06f9ed98fd88fd6142bacde7b51340c014bb933eda23f372b0"
     }
-  }
+  },
+  "deployment_hotfix": "2026-12-07; sealed revision 04 ZIPs unchanged"
 }

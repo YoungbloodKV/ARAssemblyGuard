@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-07",
+  "public_url": "https://arassemblyguard.34.47.220.44.sslip.io",
+  "github_url": "https://github.com/YoungbloodKV/ARAssemblyGuard",
+  "tasks": 128,
+  "original_images": 134,
+  "diagnostic_requests": 2,
+  "diagnostic_estimated_cost_usd": 0.0038715,
+  "diagnostics": [
+    {
+      "model": "gpt-5.4-mini",
+      "status": "completed",
+      "run_id": "963d695f4b9d4613a20c953626cde6f3",
+      "strict_correct": false,
+      "estimated_cost_usd": 0.00177225
+    },
+    {
+      "model": "gemini-3.8-flash",
+      "status": "completed",
+      "run_id": "fa033117c7924850987635742f26d0ae",
+      "strict_correct": true,
+      "estimated_cost_usd": 0.00209925
+    }
+  ],
+  "judge_request_cap": 20,
+  "judge_cost_threshold_usd": 2,
+  "rate_limit_per_minute": 6,
+  "budget_reset_on_restart": false,
+  "history_records": 88,
+  "comparison_import": {
+    "records": 79,
+    "completed": 77,
+    "incomplete": 1,
+    "api_errors": 1,
+    "new_requests": 0
+  },
+  "docker_build_and_start_verified": true,
+  "external_https_verified": true,
+  "restart_history_and_ledger_preserved": true,
+  "focused_tests_passed": 19,
+  "budget_tests_passed": 4,
+  "frontend_assertions_passed": 18,
+  "remaining_limitations": [
+    "Seven-day availability is ongoing, not already elapsed",
+    "Two diagnostics used deployed HTTPS evaluation endpoints; browser inspection verified their scored display and replay",
+    "Cost threshold uses estimates and can overshoot by one request",
+    "Full paired comparison is not complete: 79 of 82 planned attempts present"
+  ]
+}

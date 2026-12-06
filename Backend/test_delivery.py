@@ -35,3 +35,14 @@ class DeliveryTests(unittest.TestCase):
         run.assert_not_called()
     evidence=m.evidence({**task,'reference':'DO_NOT_SEND','ground_truth':'DO_NOT_SEND','metadata':'DO_NOT_SEND'})
     self.assertEqual(set(evidence),{'question','rules','format','timestamps','paths'});self.assertNotIn('DO_NOT_SEND',m.ai.build_prompt(evidence))
+ def test_rate_limit_uses_persistent_starts_without_new_provider_call(self):
+    import time
+    task=next(iter(s.catalog.tasks.values()));row={'id':'openai:gpt-5.4-mini'}
+    with tempfile.TemporaryDirectory() as tmp,patch.dict(os.environ,{'AAG_DEPLOYMENT':'public','AAG_LIVE_MAX_REQUESTS':'20','AAG_LIVE_MAX_COST_USD':'2'}):
+        studio=SimpleNamespace(RESULTS=Path(tmp),catalog=s.catalog,save_result=Mock());run=Mock()
+        folder=Path(tmp)/'hosted_budget';folder.mkdir();ledger=folder/'events.jsonl'
+        for i in range(6):
+            append(ledger,{'event':'started','request_id':str(i),'started_at_epoch':time.time()})
+            append(ledger,{'event':'finished','request_id':str(i),'record':{'estimated_cost_usd':.001}})
+        with self.assertRaises(HTTPException) as raised:budget.evaluate_and_store(studio,task,row,run)
+        self.assertEqual(raised.exception.status_code,429);run.assert_not_called()
