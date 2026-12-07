@@ -2499,8 +2499,8 @@
       "sha256": "06a88dc5cf14c749eb6a1593474ce1751f9f2cc81a3bcb7f3d3307bca82148e6"
     },
     "README.md": {
-      "bytes": 41870,
-      "sha256": "24ee4170a7b79fdb83247105d1c1443ff27f9723a09d344b8f70943f6eba5ab4"
+      "bytes": 41595,
+      "sha256": "d10e201f98fc037e1415194df5d77cad26eda7f3e78b032b2069ad1ce2e137a1"
     },
     "Reports/application_tests_04.json": {
       "bytes": 386,
@@ -3843,12 +3843,16 @@
       "sha256": "c13a5167d6a08aee09aefff09323835169ca43c28c31fbfc7e54ba6abed83550"
     },
     "Documentation/images/provenance.json": {
-      "bytes": 2588,
-      "sha256": "a510af569ccbf5780c3923e7988d82a00f6a618b576fbc0e2b4d2baa1a357cea"
+      "bytes": 2740,
+      "sha256": "341fbd672c1f58126d338389626b7a89f68e83b68f0c046886820eacc0810761"
     },
     "Reports/readme_verification_20261207.json": {
-      "bytes": 1054,
-      "sha256": "f08c053868be6976ee89550ad2cc1d6b4fc07dba36a88fd178472d3611a61ea3"
+      "bytes": 1443,
+      "sha256": "3b668ae0ada689c0c3ad3f16c63679f1bf8eb5ff9c290962ff51644161530824"
+    },
+    "Documentation/images/task-factory-lifecycle.svg": {
+      "bytes": 3041,
+      "sha256": "363ddfa8a5ed8821e38f7095c56fed2824d06c007213825f4d87801a9ad52e50"
     }
   },
   "deployment_hotfix": "2026-12-07; sealed revision 04 ZIPs unchanged",

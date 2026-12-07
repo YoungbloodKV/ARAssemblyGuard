@@ -42,5 +42,8 @@
     "No newly captured Unreal editor UI",
     "No staged live-inference progress or paid-confirmation screenshot",
     "Demo video URL pending owner upload"
-  ]
+  ],
+  "diagrams": {
+    "task-factory-lifecycle.svg": "Code-authored explanatory architecture diagram, not Unreal evidence or AI-generated imagery"
+  }
 }

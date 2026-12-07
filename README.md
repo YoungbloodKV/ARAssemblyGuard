@@ -502,18 +502,7 @@ Original reference representation counts: `str`: **15**, `int`: **3**, `dict`: *
 
 ## From scene to validated task
 
-```mermaid
-flowchart LR
-    UE[Unreal Engine 5.6.1] --> C[Seeded scene configuration]
-    C --> V[Independent physical and virtual variation]
-    V --> I[Original image capture]
-    C --> Q[Question and explicit rules]
-    V --> R[Measured state and independent reference]
-    I --> A[Integrity and visual answerability review]
-    Q --> A
-    R --> A
-    A --> P[Eligible task publication and import]
-```
+![Task Factory lifecycle: configuration, original capture, independent reference and review](Documentation/images/task-factory-lifecycle.svg)
 
 ![Current Task Factory: parameters and preview only](Documentation/images/studio-factory-preview.jpg)
 

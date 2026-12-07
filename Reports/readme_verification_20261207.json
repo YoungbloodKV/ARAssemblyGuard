@@ -26,6 +26,14 @@
     "Documentation/images/studio-judge-authorization.jpg",
     "Documentation/images/studio-task-results.jpg",
     "Documentation/images/studio-validation.jpg",
-    "Documentation/images/provenance.json"
-  ]
+    "Documentation/images/provenance.json",
+    "Documentation/images/task-factory-lifecycle.svg"
+  ],
+  "github_browser_verification": {
+    "date": "2026-12-07",
+    "live_url_first": true,
+    "readme_image_references_loaded_before_svg_fix": 48,
+    "mermaid_architecture_rendered": true,
+    "lifecycle_diagram": "Replaced failing embedded Mermaid viewer with repository-hosted SVG; original benchmark images unchanged"
+  }
 }

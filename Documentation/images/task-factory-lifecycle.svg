@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650" role="img" aria-labelledby="title desc">
+  <title id="title">From Unreal scene to independently validated task</title>
+  <desc id="desc">Unreal Engine produces seeded scene configuration and independent physical and virtual variations. Questions, original captures and measured reference answers converge at integrity and visual review before eligible publication.</desc>
+  <defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#42c9bd"/></marker></defs>
+  <rect width="1200" height="650" rx="18" fill="#122d2a"/>
+  <g font-family="Arial, sans-serif" text-anchor="middle">
+    <text x="600" y="48" font-size="27" font-weight="700" fill="#f3f5ef">From scene configuration to reviewed evidence</text>
+    <text x="600" y="77" font-size="16" fill="#b7d1cb">Original Unreal captures · Independently calculated references · Review before publication</text>
+    <g stroke="#42c9bd" stroke-width="3" fill="none" marker-end="url(#arrow)">
+      <path d="M340 153H450"/><path d="M750 153H860"/>
+      <path d="M520 202V228H190V268"/><path d="M1010 202V234H600V268"/>
+      <path d="M1050 202V268"/>
+      <path d="M190 368V414H430V450"/><path d="M600 368V450"/><path d="M1010 368V414H770V450"/>
+      <path d="M600 530V568"/>
+    </g>
+    <g fill="#23443e" stroke="#53776f" stroke-width="2">
+      <rect x="40" y="106" width="300" height="96" rx="12"/>
+      <rect x="450" y="106" width="300" height="96" rx="12"/>
+      <rect x="860" y="106" width="300" height="96" rx="12"/>
+      <rect x="40" y="268" width="300" height="100" rx="12"/>
+      <rect x="450" y="268" width="300" height="100" rx="12"/>
+      <rect x="860" y="268" width="300" height="100" rx="12"/>
+      <rect x="320" y="450" width="560" height="80" rx="12"/>
+      <rect x="320" y="568" width="560" height="56" rx="12" stroke="#e4c778"/>
+    </g>
+    <g fill="#f3f5ef" font-size="22" font-weight="700">
+      <text x="190" y="148">Unreal Engine 5.6.1</text>
+      <text x="600" y="148">Seeded scene configuration</text>
+      <text x="1010" y="142">Physical + virtual</text><text x="1010" y="172">variation</text>
+      <text x="190" y="309">Question generation</text>
+      <text x="600" y="309">Original image capture</text>
+      <text x="1010" y="309">Independent reference</text>
+      <text x="600" y="482">Integrity + visual answerability review</text>
+      <text x="600" y="603">Eligible task publication and Studio import</text>
+    </g>
+    <g fill="#b7d1cb" font-size="17">
+      <text x="190" y="176">Local rendering workstation</text>
+      <text x="600" y="176">Recorded parameters and seed</text>
+      <text x="190" y="340">Explicit fictional rules</text>
+      <text x="600" y="340">Ordered frames and timestamps</text>
+      <text x="1010" y="340">Measured state and transforms</text>
+      <text x="600" y="511">A rendered candidate is not automatically a validated task</text>
+    </g>
+  </g>
+</svg>
